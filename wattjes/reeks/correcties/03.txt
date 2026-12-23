@@ -1,0 +1,6 @@
+148|90|Fig. 233. Bouwput met stek, zolder, straal met wissel en uitlooper, en stort.
+218|90|Fig. 400. Fundeeringsplan voor normale paalfundeering voor plan van fig. 399. Sch. 1 : 100.
+219|90|Fig. 401. Fundeeringsplan voor normale paalfundeering. Details van fig. 400. Sch. 1 : 40.
+226|90|Fig. 410. Fundeeringsplan met spaarbogen en keldervloer boven ’t grondwater. Sch. 1 : 100.
+227|90|Fig. 411. Fundeeringsplan met spaarbogen en keldervloer boven ’t grondwater. Details van fig. 410. Sch. 1 : 40.
+352|90|Fig. 693. Gew.-beton fundatie voor een turbine.

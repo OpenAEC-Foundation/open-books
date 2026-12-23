@@ -1,0 +1,50 @@
+# 1 De hoofdvormen van kappen
+1 Eenvoudige dakvormen
+10 Daken op onregelmatige plattegronden, samengestelde dakvormen
+19 Voor- en nadeelen der verschillende dakvormen
+22 Zichtbare kappen, kappen met en zonder borstwering, overstekende daken
+# 23 Onderdeelen en algemeene samenstelling van kappen
+23 De dakbedekking en de bebording
+26 De gordingen, sporen, nok en muurplaat
+30 De kapspanten
+38 Verschillende spanttypen
+43 Hoek- en kilkeperspanten en hoek- en kilkeperbalken
+68* Spargebinten en sporenkappen met staande en liggende dakjukken
+# 74 Dakbedekkingen
+74 Voor- en nadeelen en toepassingen van metalen dakbedekkingen
+78 Stelsels van zinken dakbedekkingen
+79 Het Hollandsch of Belgisch roevendak
+89* Zinken platten met verdiepte gootjes, gegolfd zink en zinken ruiten of losanges
+97* Dakbedekkingen van lood en koper
+98 Dakbedekking van gegolfd plaatijzer
+101 Het pannendak
+116 Leien, dubbele dekking
+129* Leien, enkele dekking
+132 Rieten dak
+139 Papierachtige dakbedekkingen
+146 Houtcement en Cementmastiek-dakbedekking
+151 Dakbedekkingen van asbest-cement
+153 Dakvlakken van bimsbeton-kassettenplaten, gedekt met Java-vilt
+# 154 De beëindiging en doorbrekingen van dakvlakken
+154 Goten en topgevels
+179 Schoorsteen-doorgangen
+188 Dakramen en dakvensters
+205 Bovenlichten en lichtkappen
+# 233 Kapspanten, staande op de zolderbalklaag
+233 Oud-Hollandsch, Hollandsch en Verbeterd Hollandsch kapspant
+242 Filibert-spanten
+248 Mansart-spanten
+254 Uitgeschoven spanten en onvolledige mansart-spanten
+256* Fransche, Engelsche en Duitsche kapconstructies
+# 260 Hang- en springwerken
+260 Hangkapspanten
+273 Schoor- en springwerken
+285 Springwerken
+# 299 Kapplannen
+299 Kapplannen voor houten zadel- en schilddaken en voor snijdende kappen
+312 Tentdaken
+# 322 Zaagdaken
+322 Houten zaagkappen
+# 330 De uitvoering der bekapping
+330 Het stellen der spanten
+334 Het afwerken van de kap

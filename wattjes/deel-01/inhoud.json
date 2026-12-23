@@ -1,0 +1,51 @@
+[
+  [1, "De architectuur en de constructie", [
+    [1, 1, "De architectuur en de constructie"]
+  ]],
+  [34, "Het matenplan en de steenverbanden", [
+    [2, 34, "Het matenplan"],
+    [3, 39, "Halfsteensverband"],
+    [4, 43, "Staand verband en kruisverband"],
+    [5, 59, "Vlaamsch verband"],
+    [6, 64, "Weinig voorkomende en buitenlandsche steenverbanden"],
+    [7, 67, "Pijlerverbanden"],
+    [8, 69, "Trasraam, rollagen, sierverbanden en siermetselwerken"],
+    [9, 75, "Spouwmuren"]
+  ]],
+  [83, "Natuursteen voor gevels en gevelbekleeding", [
+    [10, 83, "Toepassing en bewerking van natuursteen"],
+    [11, 91, "Natuursteen-verbanden"],
+    [12, 94, "Bijzondere eischen en verankering van natuursteen"],
+    [13, 100, "Het stellen van natuursteen"]
+  ]],
+  [103, "Afdekking van muren", [
+    [14, 103, "Horizontale muur- en gevelafdekkingen"],
+    [15, 112, "Topgevels"]
+  ]],
+  [123, "Overspanning van muuropeningen", [
+    [16, 123, "Rollagen"],
+    [17, 125, "Strekken"],
+    [18, 130, "Bogen"],
+    [null, 132, "Spitsboog. Tudorboog. Florentijnsche boog"],
+    [null, 132, "Segmentboog"],
+    [null, 136, "Rondboog"],
+    [null, 138, "Ellips- en korfbogen"],
+    [19, 148, "Strekken en bogen met sponningen"],
+    [20, 149, "Kettinglijn-boog en parabolische boog"],
+    [21, 152, "Natuursteenen strekken, bogen en lateien en beton lateien"],
+    [22, 159, "Dubbelgebogen bogen"],
+    [23, 161, "Overkragingen en uitkragingen"]
+  ]],
+  [162, "Buitenmuren, binnenmuren en wanden", [
+    [24, 162, "Gevel-detailteekeningen"],
+    [25, 180, "Binnenmuren en wanden"],
+    [26, 190, "Bijzondere muurconstructies en spaarbouwwijzen"]
+  ]],
+  [211, "Schoorsteenen en gebouwen", [
+    [27, 211, "Rook- en Ventilatiekanalen"],
+    [28, 220, "Kamerschoorsteenen"],
+    [29, 240, "Keukenschoorsteenen"],
+    [30, 246, "Dakdoorgangen en afdekkingen der schoorsteenen"],
+    [31, 258, "Rookkanalen voor Centrale Verwarming"]
+  ]]
+]

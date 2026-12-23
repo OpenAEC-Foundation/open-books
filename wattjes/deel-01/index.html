@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muren en aangebouwde schoorsteenen · J.G. Wattjes</title>
+<style id="papier"></style>
+<link rel="stylesheet" href="lezer.css">
+<aside id="paneel">
+  <div class="merk"><div><small><a href="../reeks/" style="color:inherit">Alle delen</a> &nbsp; / &nbsp; Deel I</small><h1>Prof. J.G. Wattjes</h1></div>
+    <button id="instellen" aria-expanded="false" aria-controls="opmaak">Opmaak</button>
+  </div>
+  <div id="opmaak">
+    <fieldset><legend>Uitgave</legend>
+      <label for="deel">Gedeelte</label><select id="deel"><option value="alles">Het hele boek</option></select>
+      <label>Bladformaat<select id="formaat"><option value="B5">B5 · 176 × 250 mm</option><option value="A5">A5 · 148 × 210 mm</option></select></label>
+      <label>Titel en inhoud<input id="voorblad" type="checkbox" checked></label>
+      <label>Afbeeldingen<select id="platen"><option value="foto">Figuren I en II</option><option value="bron" selected>Figuren en bronplaten</option><option value="uit">Geen</option></select></label>
+    </fieldset>
+    <fieldset><legend>Typografie</legend>
+      <label>Lettertype<select id="letter"><option value="serif">Klassiek</option><option value="georgia">Georgia</option><option value="sans">Schreefloos</option></select></label>
+      <label>Korps<input type="range" min="9" max="15" step=".5" value="11.5" id="korps"><output for="korps"></output></label>
+      <label>Interlinie<input type="range" min="1.1" max="1.7" step=".05" value="1.35" id="hoogte"><output for="hoogte"></output></label>
+      <label>Uitvullen<input id="uitvullen" type="checkbox" checked></label>
+    </fieldset>
+    <fieldset><legend>Zetspiegel</legend>
+      <label>Binnen<input type="range" min="12" max="28" value="20" id="binnen"><output for="binnen"></output></label>
+      <label>Buiten<input type="range" min="10" max="26" value="17" id="buiten"><output for="buiten"></output></label>
+      <label>Boven<input type="range" min="14" max="30" value="21" id="boven"><output for="boven"></output></label>
+      <label>Onder<input type="range" min="14" max="32" value="22" id="onder"><output for="onder"></output></label>
+      <label>Hulplijnen<input id="hulplijnen" type="checkbox"></label>
+    </fieldset>
+    <div id="telling" role="status"></div>
+    <button id="afdrukken">Afdrukken / PDF</button>
+    <button id="herstel">Standaardopmaak</button>
+    <p class="tip">Selecteer tekst in het boek en kies Bewerk om een opdracht te geven. Controleer maten en bijschriften op de scan.</p>
+  </div>
+</aside>
+<div id="werk">
+<header>
+  <div><small>Constructie van gebouwen &nbsp; · &nbsp; Digitale proef</small>
+    <h1>Muren en aangebouwde schoorsteenen</h1></div>
+  <div class="zoeken">
+    <input id="zoek" type="search" placeholder="Zoek in dit boek" aria-label="Zoek in dit boek" autocomplete="off">
+    <span id="aantal" role="status"></span>
+    <button id="terug" aria-label="Vorig zoekresultaat">↑</button>
+    <button id="verder" aria-label="Volgend zoekresultaat">↓</button>
+  </div>
+</header>
+<nav aria-label="Bladeren">
+  <select id="inhoud" aria-label="Inhoudsopgave"></select>
+  <div id="standen">
+    <button id="zetwerk" aria-pressed="true">Boek</button>
+    <button id="boekbeeld" aria-pressed="false">Scan</button>
+    <button id="lees" aria-pressed="false">Tekst</button>
+    <button id="wijzig" aria-pressed="false">Bewerk</button>
+  </div>
+  <div>
+    <button id="vorige" aria-label="Vorige bladzijde">←</button>
+    <label>Bron <input id="nummer" aria-label="Bladzijde" maxlength="3"></label> / 263
+    <button id="volgende" aria-label="Volgende bladzijde">→</button>
+  </div>
+</nav>
+<div id="doek" tabindex="0" aria-label="Gezet boek">
+  <div id="vellen"></div>
+</div>
+<main class="boek" hidden>
+  <section>
+    <div class="balk"><b>Origineel</b><button type="button" id="zoom" aria-pressed="false">Vergroot</button><button type="button" id="draai" aria-label="Scan een kwartslag rechtsom draaien">↻ Draai</button><a id="open" target="_blank" rel="noopener">Hele scan ↗</a></div>
+    <div id="kader" tabindex="0" aria-label="Gedrukte bladzijde"><div id="foto"><img id="scan" alt=""><div id="regels"></div></div></div>
+  </section>
+  <section>
+    <div class="balk"><b>Transcriptie</b><span>OCR · nog te controleren</span></div>
+    <article tabindex="0"><small id="kop"></small><h2 id="titel"></h2><div id="tekst"></div></article>
+    <form id="edit" hidden>
+      <label for="bron" id="editkop">Tekst van de bladzijde</label>
+      <textarea id="bron" spellcheck="false"></textarea>
+      <label for="opdracht">Opdracht aan Codex</label>
+      <textarea id="opdracht" rows="2" placeholder="Bijv. Herstel afgebroken woorden en behoud de oude spelling."></textarea>
+      <small id="uitleg">Codex ontvangt de geselecteerde tekst of de hele bladzijde en je opdracht.</small>
+      <div id="acties">
+        <button id="vraag" type="button">Maak voorstel</button>
+        <button id="ongedaan" type="button" disabled>Herstel</button>
+        <button id="bewaar" type="submit" disabled>Opslaan</button>
+      </div>
+      <output id="melding" aria-live="polite"></output>
+    </form>
+  </section>
+</main>
+</div>
+<noscript>Schakel JavaScript in voor de lezer, of open de hoofdstukken in Markdown.</noscript>
+<script src="boek.js"></script>
+<script src="regels.js"></script>
+<script src="lezer.js"></script>
+<script src="zetwerk.js"></script>
+</html>

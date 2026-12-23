@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAD-blad · Open Books</title>
+<link rel="stylesheet" href="../wattjes/reeks/reeks.css">
+<style>
+body{height:100dvh;display:flex;flex-direction:column}
+header{height:auto;min-height:53px;padding:8px 18px;font-size:14px;gap:14px}
+header a{white-space:nowrap}strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#layers,#tools,#foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 16px;font-size:14px}
+#layers{border-top:1px solid var(--line);background:#f4f2e8;gap:15px}
+#layers label{display:flex;align-items:center;gap:5px;cursor:pointer}
+input{accent-color:#245d54}input[type=number]{width:118px}
+#save{margin-left:auto}#tools form{display:flex;gap:5px;align-items:center}
+#stage{flex:1;min-height:90px;position:relative;background:#dce1dc;overflow:hidden}
+canvas{position:absolute;width:100%;height:100%;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+canvas.measure{cursor:crosshair}
+#foot{justify-content:space-between}#hint{font-weight:500}#status{font-variant-numeric:tabular-nums}
+@media(max-width:700px){#tools,#layers,#foot{padding:7px;gap:6px;font-size:12px}button,input{padding:6px}
+header{padding:7px;font-size:12px;min-height:38px}#layers{gap:4px}#layers label{gap:0}#save{margin:0}}
+</style>
+<script src="blad.js" defer></script>
+</head>
+<body>
+<header><a id="index" href="index.html">← Register</a><strong id="titel">CAD-blad</strong><a id="bron" hidden>In boek ↗</a></header>
+<div id="tools">
+<button id="min" aria-label="Uitzoomen">−</button><button id="pas">Passend</button><button id="plus" aria-label="Inzoomen">+</button>
+<button id="kies" aria-pressed="false">Uitsnede</button><button id="alles" hidden>Volledig blad</button>
+<button id="meet" aria-pressed="false">Kalibreer</button>
+<form id="lengte" hidden><label><input id="maat" type="number" step="any" min="0.001" max="1000000000" required aria-label="Werkelijke afstand in mm" placeholder="Afstand"> mm</label><button>Toepassen</button></form>
+<button id="reset" hidden>Herstel schaal</button>
+<button id="save" class="primair" disabled>↓ IFCCAD</button><button id="dxf" disabled>↓ DXF</button>
+</div>
+<div id="layers" aria-label="Zichtbare lagen"></div>
+<div id="stage"><canvas aria-label="CAD-tekening. Sleep om te verschuiven en scrol om te zoomen."></canvas></div>
+<div id="foot"><span id="hint" role="status">Lijnwerk laden…</span><span id="status"></span></div>
+</body></html>

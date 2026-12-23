@@ -1,0 +1,42 @@
+# 1 Binnenbetimmeringen
+1 Materialen voor betimmeringen
+9 Behangbetengeling
+11 Lambrizeeringen
+15 Bekleedingen met isoleerende platen
+18 Kamerbetimmeringen
+30 Zolderbetimmering van een klein woonhuis
+32 Betimmeringen in vestibule en hal
+33 Keuken- en bijkeukenbetimmeringen
+60 Verschillende betimmeringen
+# 64 Buitenbetimmeringen
+64 Gevelbetimmeringen en luifels
+67 Balcon’s, veranda’s, erkers en serres
+79 Kroonlijsten en diverse buitenbetimmeringen
+81 Houten hekwerken
+# 87 Winkelbetimmeringen
+87 Winkelpuien
+110 Uitgevoerde winkelpuien
+111 Winkel-binnenbetimmeringen
+121 Winkel-marquises
+# 124 Electrische Leidingen
+124 Algemeene opmerkingen over verlichting en electrische installatie
+130 Eischen der verlichting
+136 Lampen en armaturen
+143 Normale Woonhuis-installaties
+148 Winkels
+150 Fabrieken en werkplaatsen
+154 Grootere gebouwen en gebouwen van bijzonderen aard
+159 Belichting van gevels en slaglicht
+161 Opschriften
+163 Lichtreclames
+165 Installatie-materiaal
+181 Ontwerp en monteering van normale installaties
+# 186 Waterleiding en Gasleiding
+186 Algemeene inrichting der waterleiding
+187 Zwaarte der leidingen
+188 Materiaal en verbindingen der buizen
+193 Kranen
+196 Brandleiding en hydranten
+199 Beproeving van de leiding en verbetering van storingen
+200 Drukverhooging en particuliere waterwinning
+204 Gasleiding
