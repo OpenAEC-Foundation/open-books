@@ -1,0 +1,46 @@
+# 1 Theoretische Grondvormen van Houten, IJzeren en Gewapend-beton Spanten
+1 Vergelijking van houten, ijzeren en gewapend-beton spanten
+2 Volwand-constructie, vakwerk-constructie, raamwerk- of Vierendeel-constructie, enkelvoudige spanten, scharnierspanten, raamspanten of portalen
+# 10 Moderne Houten Kapconstructies
+10 Houten vakwerk-knooppunten
+55 Vakwerk-boogspanten
+71 Houten Vierendeelspanten
+77 Volwandige houten spanten
+89 Luifeldaken en perron-overkappingen
+93 Spantlooze houten vlechtwerkdaken
+# 97 IJzeren Kappen
+97 Indeeling en Windverband
+99 De gordingen
+104 Enkelvoudige vakwerkspanten
+123 Luifelspanten en spanten met overkragende einden
+126 Vierendeel-spanten
+128 Boogspanten
+142 Volwand-spanten
+154 IJzeren zaagkappen
+156 Spantlooze ijzeren overkappingen
+164 Vakwerken in buis-constructie en electrisch gelaschte vakwerken
+# 165 Gewapend-Beton Kappen
+165 Voor- en nadeelen van gewapend-beton voor kappen
+166 De dakvlakken
+169 Spanten voor kappen met rechte en gebroken dakvlakken
+179 Portaalspanten en boogspanten
+201 Vlakke gebogen dakplaten
+207 Zeiss-Dywidag-tonschaalgewelven
+220 Gew.-beton zaagdaken
+# 227 Kapplannen voor IJzeren en Gewapend-beton Kappen
+227 Kapplannen voor ijzeren overkappingen
+239 Kapplannen voor gew.-beton kappen
+# 240 Tentdaken, Koepeldaken en Torendaken
+240 Tentdaken van hout, van ijzer en van gew.-beton
+244 Koepeldaken met vlakke dakspanten
+256 Ruimtelijke koepelsystemen
+268 Lamellen-koepels
+270 Gew.-beton koepels met dragende dakplaat
+272 Gew.-beton schaalkoepels
+# 279 Torenkappen
+279 Houten torenkappen
+301 IJzeren torenkappen
+312 Gew.-beton torenkappen
+# 314 De Uitvoering van Kapconstructies
+314 Het stellen van houten en ijzeren kappen
+318 Uitvoering van gew.-beton kappen

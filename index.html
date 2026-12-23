@@ -4,6 +4,13 @@
   <script id="openaec-analytics-loader" src="https://open-aec.com/shared/analytics.js?v=20261026" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://open-aec.com/academy/bibliotheek/">
+  <script>
+    // De bestaande scanlezer blijft ook lokaal en via ?klassiek=1 beschikbaar.
+    if (location.hostname === 'open-books.open-aec.com' && !new URLSearchParams(location.search).has('klassiek')) {
+      location.replace('https://open-aec.com/academy/bibliotheek/');
+    }
+  </script>
   <title>OpenBooks - Historische Bouwkundige Literatuur</title>
   <meta name="description" content="Gedigitaliseerde oude bouwkundige boeken - vrij toegankelijk voor ingenieurs, architecten en bouwmeesters.">
   <meta name="keywords" content="bouwkunde, architectuur, constructie, historische boeken, Wattjes, Gugel, OpenAEC">
@@ -104,6 +111,7 @@
   </style>
 </head>
 <body>
+  <noscript><a href="https://open-aec.com/academy/bibliotheek/">Open de bibliotheek met 24 uitgaven</a></noscript>
   <div id="root"></div>
 
   <script type="text/babel">

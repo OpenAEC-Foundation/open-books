@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tekeningenregister · Open Books</title>
+<link rel="stylesheet" href="../wattjes/reeks/reeks.css">
+<style>
+main{width:min(1180px,93%);margin:38px auto}h1{font:clamp(34px,5vw,55px) var(--serif)}
+#stand{margin:8px 0 20px}form,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+form{margin:28px 0 15px}select{max-width:100%;flex:1}nav{justify-content:space-between;margin:16px 0}
+#rijen{list-style:none;padding:0;border-bottom:1px solid var(--line)}
+li{border-top:1px solid var(--line);display:grid;grid-template-columns:87px minmax(0,1fr) auto;align-items:center;gap:16px;padding:12px 0}
+li img{width:85px;height:76px;background:white;object-fit:contain}
+li b,li small{display:block;overflow-wrap:anywhere}li small{color:#485e54}li a{display:inline-block;margin:4px;padding:7px 10px;border:1px solid var(--line);border-radius:4px}
+li a:first-child{color:white;background:var(--accent)}#uitleg{max-width:85ch}#lijststand{font-variant-numeric:tabular-nums}
+@media(max-width:680px){li{grid-template-columns:65px minmax(0,1fr);gap:5px 12px}li img{width:65px}li span:last-child{grid-column:1/-1}li a{font-size:13px}select,input{width:100%;flex-basis:100%}main{margin:18px auto}}
+</style>
+<script defer src="register.js"></script><script defer src="weergave.js"></script>
+</head>
+<body>
+<header><a href="../wattjes/reeks/index.html#collectie" class="brand">← Open Books</a><a href="register.csv" download>Register ↓ CSV</a></header>
+<main><h1>Tekeningenregister</h1>
+<p id="stand"></p>
+<p id="uitleg">Elk bestand bevat de contouren van een volledig blad of een losse figuur. Kies <b>In boek</b> voor tekst en uitsneden. Eén scanpixel is 0,1 mm in CAD. Kalibreer de tekening aan de hand van een bekende maat.</p>
+<form role="search"><select id="band" aria-label="Uitgave"><option value="">Alle uitgaven</option></select>
+<input type="search" placeholder="Nummer, naam of bijschrift…" id="filter" aria-label="Zoek een tekening"></form>
+<nav><button id="vorige">← Vorige</button><span id="lijststand" aria-live="polite"></span><button id="volgende">Volgende →</button></nav>
+<ul id="rijen"></ul>
+</main></body></html>

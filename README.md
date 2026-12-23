@@ -9,9 +9,20 @@ Het is begonnen uit frustratie omdat ik zelf jarenlang gezocht heb naar de boeke
 * Daardoor is de kennis die hierin staat helaas niet meer te gebruiken door Ingenieurs, Architecten en Bouwmeesters. 
 
 # Gebruik
-Bekijk de collectie via de website: https://openaec-foundation.github.io/OpenBooks/
 
-Of bekijk de afbeeldingen via Github. Of download de gehele collectie via deze link: https://github.com/DutchSailor/OpenBooks/archive/refs/heads/main.zip
+Lees de [24 uitgaven in de bibliotheek](https://open-aec.com/academy/bibliotheek/). Je kunt zoeken in de tekst, de opmaak aanpassen en de bronbeelden naast de tekst openen. De digitale versies behouden de historische spelling. Controleer getallen, maten en formules altijd in de scan.
+
+- [Wattjes, deel I, hoofdstuk 2](https://open-aec.com/academy/bibliotheek/lezen/?boek=wattjes-1&p=28&zijde=L) met 150 illustraties
+- [Bronnen en redactie van de tien delen van Wattjes](wattjes/README.md)
+- [Andere boeken en platen](collectie/README.md)
+- [Tekeningenregister en CAD-lagen](ifc-cad/README.md)
+- [Downloads van IFCCAD, SVG en de Wattjes-facsimiles](https://github.com/OpenAEC-Foundation/open-books/releases/tag/boeken-2026-12)
+
+## Lokale bestanden
+
+De scans en de bewerkbare Markdown-bestanden staan in deze repository. Download voor een uitgave het bijbehorende zipbestand van de release en pak dat uit in de hoofdmap van deze repository. De bronpaden blijven zo behouden. De afzonderlijke figuren van deel I en de samengestelde platen van deel X staan in twee aanvullende zipbestanden. Zet voor de lokale PDF-knop de bestanden `Wattjes-01.pdf` tot en met `Wattjes-10.pdf` in `output/pdf/wattjes/`. De PDF's zijn facsimiles met een eerdere zoeklaag. Voor recentere correcties gebruik je de leesuitgave.
+
+De [controlelijst](ifc-cad/register.csv) bevat per bestand een SHA-256-controlesom. Met `python3 Python/collectie_bundels.py output/bundels` kun je de archieven opnieuw maken uit de lokale SVG- en IFCCAD-bestanden. De CAD-bestanden bevatten tweedimensionale contouren van de bronbeelden. Controleer de schaal voor gebruik.
 
 # Rechten
 * Het is soms erg lastig om te achterhalen of er auteursrechten op de boeken zitten.

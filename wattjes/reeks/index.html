@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constructie van gebouwen · Prof. J.G. Wattjes</title>
+<link rel="stylesheet" href="reeks.css">
+<script defer src="catalogus.js"></script>
+<script defer src="../../collectie/catalogus.js"></script>
+<script defer src="../deel-01/boek.js"></script>
+<script defer src="reeks.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#collectie"><b>Open Books</b><span> / </span> Boeken</a>
+  <form role="search" id="zoek"><input id="term" aria-label="Zoek in alle boeken" placeholder="Zoek in alle boeken…" type="search" minlength="2" required><button>Zoek</button></form>
+</header>
+<main id="kast">
+  <nav id="reekskeuze" aria-label="Boekencollecties"><a href="#collectie">Overige boeken</a><a href="#boeken">Wattjes · I–X</a><a href="../../ifc-cad/index.html">Tekeningenregister ↗</a></nav>
+  <div class="mast" id="wattjeskop"><small>Prof. J.G. Wattjes</small><h1>Constructie van gebouwen</h1>
+    <p id="aantal"></p></div>
+  <nav id="delen" aria-label="Alle delen"></nav>
+  <div id="overig" hidden>
+    <div class="mast"><small>Open Books · Bouwkunde</small><h1>Boeken en platen</h1><p id="aantalextra"></p></div>
+    <nav id="meer" aria-label="Overige boeken"></nav>
+    <footer>De nummers volgen de bestanden in de collectie. Gebruik de scan om maatvoering en formules te controleren. De CAD-eenheid is gebaseerd op het scanbeeld. Kalibreer voor gebruik op schaal.</footer>
+  </div>
+  <footer id="wattjesvoet">Deze digitale werkuitgave behoudt de oorspronkelijke spelling. Controleer maten, formules en onduidelijke passages op de scan. In deel III ontbreken bladzijden 64 en 65 in de bron.</footer>
+</main>
+<main id="resultaten" hidden><a href="#collectie">← Alle boeken</a><h1 id="gevonden"></h1><div id="hits"></div></main>
+<main id="lezer" hidden>
+  <nav id="boekbalk">
+    <select id="boekkeuze" aria-label="Boek"></select>
+    <button id="inhoud" aria-haspopup="dialog">Inhoud</button>
+    <form id="ga"><button id="terug" type="button" aria-label="Vorige bladzijde">←</button>
+      <label><span id="eenheid">Blz.</span> <input id="nummer" inputmode="numeric" aria-label="Ga naar bladzijde"></label>
+      <button id="verder" type="button" aria-label="Volgende bladzijde">→</button></form>
+    <div class="groep" id="modi"><button data-mode="samen">Naast elkaar</button><button data-mode="lees">Tekst</button><button data-mode="prent">Beeld</button></div>
+  </nav>
+  <div id="melding" role="status" hidden></div>
+  <div id="werk">
+    <section id="bron">
+      <div class="balk">
+        <div class="groep"><button id="scan">Scan</button><button id="vector">Vector</button></div>
+        <button id="dubbel">Spread</button><button id="draai" title="Draai 90°" aria-label="Draai 90°">↻</button>
+        <div class="groep"><button id="min" aria-label="Verklein">−</button><button id="pas">100%</button><button id="plus" aria-label="Vergroot">+</button></div>
+        <button id="snij" title="Sleep een kader rond de tekening en download als SVG">Uitsnede</button>
+        <a id="lagen" hidden title="Bekijk het CAD-bestand, kies lagen en kalibreer de maatvoering">CAD-lagen</a>
+        <a id="cad" download title="Hele scan in bewerkbare IFCCAD-polylijnen">↓ IFCCAD</a>
+        <a id="dxf" download title="Dezelfde lijnen voor oudere CAD-editors">↓ DXF</a>
+        <button id="cadknip" title="Kader een tekening af voor een apart IFCCAD-bestand">CAD-uitsnede</button>
+        <a id="compleet" target="_blank" rel="noopener" hidden>Hele plaat ↗</a><a id="download" download>↓ SVG</a><a id="origineel" target="_blank" rel="noopener">PNG ↗</a>
+      </div>
+      <div id="vlak"><div id="houder"><div id="kader"><img id="prent" draggable="false" alt=""><div id="selectie" hidden></div></div></div></div>
+      <div class="voet"><span id="broninfo"></span><span id="hint" role="status"></span></div>
+    </section>
+    <section id="tekst">
+      <div class="balk"><span id="titel"></span><button id="klein" aria-label="Kleinere tekst">A−</button><button id="groot" aria-label="Grotere tekst">A+</button><button id="bewerk" class="primair">Bewerk</button></div>
+      <article id="kopij" tabindex="0"></article>
+      <form id="redactie" hidden>
+        <label for="klad">Tekst en bijschriften · selecteer eventueel een passage</label>
+        <textarea id="klad" spellcheck="false"></textarea>
+        <label for="opdracht">Opdracht voor Codex</label>
+        <div class="opdracht"><input id="opdracht" placeholder="Corrigeer OCR, behoud de oude spelling"><button id="vraag" type="button">Voorstel</button></div>
+        <div id="proef" hidden><label for="voorstel">Voorgestelde vervanging</label><textarea id="voorstel"></textarea>
+          <button type="button" id="neem">Overnemen</button><button type="button" id="wijs">Verwerpen</button></div>
+        <div id="status" role="status"></div>
+        <div><button id="bewaar" class="primair">Opslaan</button> <button type="button" id="annuleer">Annuleren</button></div>
+      </form>
+      <div class="voet"><span id="kwaliteit"></span><a id="pdf" title="Facsimile met zoeklaag, momentopname" download hidden>↓ PDF</a><a id="md" download>↓ Markdown</a><a id="zet" href="../deel-01/">Boekopmaak ↗</a></div>
+    </section>
+  </div>
+</main>
+<dialog id="lijst"><form method="dialog"><button>Sluiten</button></form><h2 id="boektitel"></h2><nav id="toc"></nav></dialog>
+</body></html>
