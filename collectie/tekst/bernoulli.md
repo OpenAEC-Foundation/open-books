@@ -44,7 +44,7 @@ J.G. van Gendt jr. en I. Franco · 1902
 
 [Scan 004](../../../Bernoullis%20Vademecum/Bernoullis%20Vademecum-004.png)
 
-Gedrukt bij M. J. PorrieLJe, Spuistraat 249, Amsterdam.
+Gedrukt bij M. J. Portielje, Spuistraat 249, Amsterdam.
 
 ## 004R · Bernoullis Vademecum-004.png · rechts
 
@@ -3838,7 +3838,7 @@ Kwikdamp « « … … 6918 | Zwaveldamp … - 6,654
 
 Volgens proeven van BIor en_ ARAGO weegt droge lucht van 0° C. en 0,16 M. drukking \/z7o van hetzelfde volume aan water; dus weegt
 
-g, De kubiek-inhoud van een Jichaam vindt men door het gewicht te deelen door het gewicht per kub. eenheid.
+g, De kubiek-inhoud van een lichaam vindt men door het gewicht te deelen door het gewicht per kub. eenheid.
 
 Voorbeeld 76. Een zinken plaat pres. 30 K.G. Aangezien de M° zink in bladen of in draad gemiddeld 725 K.G. weegt (zie Tafel 11),
 
@@ -5660,7 +5660,7 @@ gr = 981 × 0 = 0981 M, de snelheid na 20 seconden: 20 × 0,981 = 19,62 M, de in
 
 2. Laat men twee lichamen van het hoogste punt van hellend vlak afvallen, het eene langs het hellend vlak, het an vertikaal naar beneden, 200 zullen die lichamen op gelijke die, ook gelijke snelheden hebben. Dit blijft ook waar, wanneer hellend vlak volgens een gebogen lijn loopt, (daarbij alle ne weerstanden buiten rekening latende).
 
-III. Worpbeweging. 1. Worp in horizontale richting. Wanneer een Jichaam in
+III. Worpbeweging. 1. Worp in horizontale richting. Wanneer een lichaam in
 
 horizontale richting AD (Fig- 83) met eone snelheid AB = CD per seconde wordt voortgeworpen, zal het gelijktijdig
 
@@ -5736,7 +5736,7 @@ x — vl COS. A, y= vtsn a — Uagt?. Schrijft men hierin T in plaats van é, 20
 
 Dus wordt de gansche worpsafstand : 2? sin. 5 2 sin. 2 AB =2.An = er 4 — WT eos. a = 2 5 ze
 
-Bij gelijke oorspronkelijke snelheid v wordtde worpsafstand eel maximum, als sin. 24 — 1, dus 2a = 909, dat is de elevatie hoek a — 450 is. Voor hoeken die evenveel grooter en kleine zijn dan 450, wordt de worpsafstand bij dezelfde snelheid v eve groot.
+Bij gelijke oorspronkelijke snelheid v wordt de worpsafstand eel maximum, als sin. 24 — 1, dus 2a = 909, dat is de elevatie hoek a — 450 is. Voor hoeken die evenveel grooter en kleine zijn dan 450, wordt de worpsafstand bij dezelfde snelheid v eve groot.
 
 De door het lichaam doorloopen baan is een parabool, wie
 
@@ -5988,7 +5988,7 @@ Het product Kt wordt de hoeveelheid van beweging genoemd Deze hoeveelheid wordt 
 
 g= 981 M. te deelen.
 
-Voorbeeld 109. Hoeveel tijd is er noodig om een Jocomotief va 30000 KG. gewicht door een constante drijvende kracht van 1500 K uit den toestand van rust tot een gnelheid van 12 M. te brengen?
+Voorbeeld 109. Hoeveel tijd is er noodig om een Jocomotief va 30000 KG. gewicht door een constante drijvende kracht van 1500 K uit den toestand van rust tot een snelheid van 12 M. te brengen?
 
 Pv 30000 Xx 12 t= Kohn 1500 × 981 — 24,5 seconden. Men noemt de constante verhouding P : 9 tusschen het gewicht van Ì
 
@@ -6002,13 +6002,13 @@ Voorbeeld 110. Wanneer mm de massa van een kanonskogel is e de snelheid, waarmed
 
 heeft men dus: MV = ww.
 
-Is nu b.v. de gnelheid van den kogel 500 M. en de massa van het geschut 300 maal zoo groot als die van den kogel, dan is:
+Is nu b.v. de snelheid van den kogel 500 M. en de massa van het geschut 300 maal zoo groot als die van den kogel, dan is:
 
-MV = 500 × 500, V = 167 M., en dus zal het stuk geschut terugloopen met eene gnelheid van 1,67 ]
+MV = 500 × 500, V = 167 M., en dus zal het stuk geschut terugloopen met eene snelheid van 1,67 ]
 
 Ii. Middelpuntvliedende Kracht.
 
-Wanneer een lichaam zich langs een cirkelomtrek beweegt streeft het voortdurend om zijne beweging in een rechte lij rakende aan den cirkel, voort te zetten Kon het Jichaam een lengte ab de richting der raaklijn volgen, dan zou het
+Wanneer een lichaam zich langs een cirkelomtrek beweegt streeft het voortdurend om zijne beweging in een rechte lij rakende aan den cirkel, voort te zetten Kon het lichaam een lengte ab de richting der raaklijn volgen, dan zou het
 
 daardoor over een afstand be van het middelpunt van den
 
@@ -6082,7 +6082,7 @@ Fig. 89.
 
 0,2: 9,81 = BC : 1,5, 15 Xx 08 — dus BO = “Ter == 0,03 M.
 
-Wanneer de resultante DG verlengd buiten B valt, zal de wagen bij h asseeren der bocht met de gegeven gnelheid omslaan, hetgeen echter nimm n plaats hebben wanneer de buitenrail voldoende verhoogd wordt.
+Wanneer de resultante DG verlengd buiten B valt, zal de wagen bij h asseeren der bocht met de gegeven snelheid omslaan, hetgeen echter nimm n plaats hebben wanneer de buitenrail voldoende verhoogd wordt.
 
 Men draait de wielen der spoorwagens een weinig conisch (1/1o à Ya wanneer derhalve de sporen in de bochten een weinig verder uit elkanc elegd worden, zal de loopeirkel van het buitenwiel iets grooter Z
 
@@ -6100,7 +6100,7 @@ gtraal van 100 M.
 
 “Tafel 43 geeft de waarde van € straal, tevens zijn daarin opgenomen het hoogteverschil der binnenbuitenrail bij die bogen, opdat daardoor veilig met de daarbij opgege
 
-gnelheid gereden kan worden (volgens eene empirische formule van RÜPPE
+snelheid gereden kan worden (volgens eene empirische formule van RÜPPE
 
 aan voor bogen van 1000 tot 100
 
@@ -6300,7 +6300,7 @@ De grootheid 2 e snelhei
 
 is om het lichaam uit den staat van rust tot d
 
-brengen. Deze arbeid is voor de versnelling der massa, Voor de winning der traagheid, doch niet voor de overwinning van tegenstand gebezigd. Hij is in het lichaam opgehoopt als in een bak, en wel zoodanig, dat het lichaam tot over winn eenigen wederstand denzelfden arbeid kan afgeven, waar gnelheid weder O wordt. . @? de levende kracht (for
+brengen. Deze arbeid is voor de versnelling der massa, Voor de winning der traagheid, doch niet voor de overwinning van tegenstand gebezigd. Hij is in het lichaam opgehoopt als in een bak, en wel zoodanig, dat het lichaam tot over winn eenigen wederstand denzelfden arbeid kan afgeven, waar snelheid weder O wordt. . @? de levende kracht (for
 
 Men noemt de grootheid >, $ misschien haar de levend
 
@@ -6416,7 +6416,7 @@ den ring = 0,08 M? is?
 
 Gewicht van den ring 0,03 × 5,6 × 3,14 × 7200 —= 3198 K.G.
 
-3,14 gnelheid van den ring. « = sexaix a = 1172 M.
+3,14 snelheid van den ring. « = sexaix a = 1172 M.
 
 ie Es 9198 x (ULB! — 26589 K.M. 2x 9,81
 
@@ -6622,7 +6622,7 @@ Trekt men de laatste waarde van de eerste af en schrijft mer voor u zijn waarde 
 
 Het bovenste teeken tusschen de haakjes geldt als de lichame: zich in dezelfde richting, en het onderste als zij zich in tegengesteld
 
-richting bewegen. Het arbeidsverlies is dus evenredig aan het vierkant van d betrekkelijke gnelheid der beide lichamen, d. j, van den weg, die in Gén seconde naar elkander komende, afleggen. Dit verli ontstaat doordat er arbeid verbruikt wordt voor de veranderir van de lichamen aan de stootvlakten.
+richting bewegen. Het arbeidsverlies is dus evenredig aan het vierkant van d betrekkelijke snelheid der beide lichamen, d. j, van den weg, die in Gén seconde naar elkander komende, afleggen. Dit verli ontstaat doordat er arbeid verbruikt wordt voor de veranderir van de lichamen aan de stootvlakten.
 
 voorbeeld 131. Een heiblok valle op een paal. Wanneer bij het sla geen arbeid verloren ging, 200 moest de opgehoopte kracht, in het heibl oorhanden, geheel gebruikt worden tot het doen indringen van den pe Nemen wij aan dat do beide stotende lichamen onveerkrachtig zijn, jg er zulk een verlies. Hoe groot is dit?
 
@@ -6734,13 +6734,13 @@ Wrijving en Stramheid van Touwen. L. Glijdende Wrijving.
 
 Deze wrijving ontstaat door het over elkaar schuiven van twee oppervlakken.
 
-Daarbij werken twoe krachten: de drukking die de lichamen op elkaar uitoefenen en de wrijvingsweerstand. De laatste ligt in het wrijvingsvlak en werkt in eene richting, tegengesteld aan die der beweging; de eerste werkt loodrecht daarop, dus ook loodrecht op de deeltjes der vlakken, die over elkaar wrijven, en heet de normale drakking. De wetten voor de glijdende wrijving zijn:
+Daarbij werken twoe krachten: de drukking die de lichamen op elkaar uitoefenen en de wrijvingsweerstand. De laatste ligt in het wrijvingsvlak en werkt in eene richting, tegengesteld aan die der beweging; de eerste werkt loodrecht daarop, dus ook loodrecht op de deeltjes der vlakken, die over elkaar wrijven, en heet de normale drukking. De wetten voor de glijdende wrijving zijn:
 
 1. De wrijving is bij het in beweging brengen veelal grooter dan gedurende de beweging. Dit komt omdat gedurende de beweging de uitstekende deeltjes der oppervlakken niet zoo diep in elkander kunnen grijpen als gedurende de rust.
 
 ®. De wrijving is volgens de oudere onderzoekingen van COULOMB, MORIN en anderen, onafhankelijk van de snelheid der wrijvende lichamen, dat is: glijdt het eene lichaam snel of langzaam over het andere, de wrijving blijft gelijk. Dit geldt intusschen slechts zoo lang als de toestand der oppervlakken niet verandert, bijv. door verhitting. Volgens de nieuwere onderzoekingen van BOCHET, ZOU de wrijving langzaam afnemen, wanneer de snelheid toeneemt.
 
-3. De wrijving is volgens de oudere onderzoekingen onaf hankelijk van de grootte der aanrakingsvlakken; de afslijting geschiedt daarentegen sneller, naarmate onder overigens gelijke omstandig heden, die vlakken kleiner zijn. Het gedeelte van den normaaldruk, dat op een vlakte-eenheid, bijv. 1 cM? wordt uitgeoefend, noemt men de specifieke drakking. Is bijv. de, normaaldruk P gelijkvormig over een wrijvingsoppervlak van 50 cM?, verdeeld, dan is de specifieke drukking —= 1/5, P. Was het wrij vings-oppervlak slechts 10 cM? dan zou de specifieke drukking — ho P, dus vijfmaal grooter worden. In beide gevallen is volgens couLoms de wrijving dezelfde, volgens gocnrr verandert zij een weinig met de specifieke drukking.
+3. De wrijving is volgens de oudere onderzoekingen onaf hankelijk van de grootte der aanrakingsvlakken; de afslijting geschiedt daarentegen sneller, naarmate onder overigens gelijke omstandig heden, die vlakken kleiner zijn. Het gedeelte van den normaaldruk, dat op een vlakte-eenheid, bijv. 1 cM? wordt uitgeoefend, noemt men de specifieke drukking. Is bijv. de, normaaldruk P gelijkvormig over een wrijvingsoppervlak van 50 cM?, verdeeld, dan is de specifieke drukking —= 1/5, P. Was het wrij vings-oppervlak slechts 10 cM? dan zou de specifieke drukking — ho P, dus vijfmaal grooter worden. In beide gevallen is volgens couLoms de wrijving dezelfde, volgens gocnrr verandert zij een weinig met de specifieke drukking.
 
 4. De wrijving wordt geringer, naarmate de wrijvende vlakken harder en gladder zijn. De Wrijving kan daarom verminderd worden door de vlakken met vet, olie, potlood, enz. in te smeren.
 
@@ -8334,7 +8334,7 @@ HENNEPTOUWEN. 201
 
 Kabelkettingen (met dammen) |__ Tuigkettingen (zonder dammen) Dikte zer | ijzer. CPC Afmetingen van schalmen | de schalmen. {Gewicht| Beproevings- | de schalmen. lesmt Beproevings-
 
-d. Per | vermogen. | DEE | vermogen. preedte | str. M. | str. M. zom, | berge Par en za. | tente uee Je nr
+d. Per | vermogen. | DEE | vermogen. breedte | str. M. | str. M. zom, | berge Par en za. | tente uee Je nr
 
 mM. mt | | mat, | mt.
 
@@ -10856,7 +10856,7 @@ De deelen, die op drukking belast worden, worden meest van T- of FT -ijzer gemaa
 
 ning voorkomt, uit vlak of rond ijzer, ook wel “j of "Ji, als dit voor de verbindingen beter uitkomt.
 
-Onderstaande Tafel bevat enkele gegevens voor kapspanten van eene spanning van S tot 26 M. bij een afstand der spanten van 4 M. Zij is gamengesteld voor eene helling van 1 op 1'/, en eene belasting van het dakvlak van 250 K.G. per M? van den platten grond. De belasting draagt alleen in de knooppunten en alle deelen zijn van Tj[-izer door klinknagels verbonden.
+Onderstaande Tafel bevat enkele gegevens voor kapspanten van eene spanning van S tot 26 M. bij een afstand der spanten van 4 M. Zij is samengesteld voor eene helling van 1 op 1'/, en eene belasting van het dakvlak van 250 K.G. per M? van den platten grond. De belasting draagt alleen in de knooppunten en alle deelen zijn van Tj[-izer door klinknagels verbonden.
 
 Voor spanningen van 8—14 M. geldt Fig. 191.
 
@@ -12712,7 +12712,7 @@ c. Het Internationale schroefdraad-systeem (SL), vastgesteld op een Internationa
 
 Men beoogde met het samenstellen van dit stelsel, dat op metrische basis gegrond is, een systeem gereed te hebben om, wanneer eenmaal het metrische systeem van maten algemeen toegepast zal worden, ook eenheid in het schroefdraadstelsel to hebben.
 
-Schroeven, waarop het systeem toetepassen is:
+Schroeven, waarop het systeem toe te passen is:
 
 De door het Congres vastgestelde draad geldt alleen voor bevestigingsbouten in den machinebouw, en wel voor bouten van 6—80 mM. Hij geldt niet voor:
 
@@ -13680,7 +13680,7 @@ schijf op een andere met henneptouw worden overgebracht. De drijvende schij (vli
 
 De middellijn der drijvende gchjfzj «err D= 3,6 M. 3,14 6 Bex co 58 18,
 
-dan is de gnelheid aan den omtrek derzelve
+dan is de snelheid aan den omtrek derzelve
 
 De kracht aan den omtrek der schijf « « « - P= de — 465 KG
 
@@ -14062,7 +14062,7 @@ in beweging zijnde massa’s, schokken bij de verbindingen der spoorstaven, enz.
 
 Over het Evenwicht bij druipvormige Vloeistoffen.
 
-1. Drakking van het water op den bodem van een vat. Wanneer een vat met water gevuld is, wordt er, zoowel op de zijden of wanden als op den bodem van het vat een drukking uitgeoefend.
+1. Drukking van het water op den bodem van een vat. Wanneer een vat met water gevuld is, wordt er, zoowel op de zijden of wanden als op den bodem van het vat een drukking uitgeoefend.
 
 Fig. 266. Deze drukking, ontstaan door —, het gewicht van het water, neemt mm == SSS naar beneden toe als de vertikale
 
@@ -14152,13 +14152,13 @@ De oppervlakte van den bodem bedraagt... 8 × 15 = 4,5 M?; de inhoud der waterko
 
 (daar 1 M? water 1000 K.G. weegt)..... 1000 × 9 —= 9000 K.G.
 
-®. Drakking op den vlakken wand van een vat. De drukking, die loodrecht op de wanden wordt uitgeoefend, hetzij deze vertikaal of scheef zijn, is gelijk aan het gewicht eener waterkolom,” welke dezen wand tot grondvlak heeft, en tot hoogte de loodrechte afstand van het zwaartepunt van den wand tot den waterspiegel.
+®. Drukking op den vlakken wand van een vat. De drukking, die loodrecht op de wanden wordt uitgeoefend, hetzij deze vertikaal of scheef zijn, is gelijk aan het gewicht eener waterkolom,” welke dezen wand tot grondvlak heeft, en tot hoogte de loodrechte afstand van het zwaartepunt van den wand tot den waterspiegel.
 
 Voorbeeld 236, Hoe groot is de drukking tegen een rechthoekige sluisdeur, breed 5 M., wanneer er 3 M. water tegen staat; en hoeveel drukking komt er op eene rechthoekige schuif in die deur, die 0,3 M? oppervlakte heeft, en wier zwaartepunt 0,60 M. van den bodem verwijderd is? Drukking op de sluisdeur 1000 Xx 5 × 3 × 2 = 22500 K.G.
 
 Afstand van het zwaartepunt der schuif tot den waterspiegel 3 — 0,80 — 2,20 M. Dus de drukking op de schuif 1000 × 0,3 × 2,20 = 660 K.G.
 
-3. Drakking op gebogen oppervlakken. Men projecteere den gebogen wand op een vlak loodrecht op de richting der drukking. De drukking op deze projectie is gelijk aan de drukking op het gebogen oppervlak.
+3. Drukking op gebogen oppervlakken. Men projecteere den gebogen wand op een vlak loodrecht op de richting der drukking. De drukking op deze projectie is gelijk aan de drukking op het gebogen oppervlak.
 
 4. Middelpunt van drukking. Op elk vlaktedeel van den wand wordt een drukking uitgeoefend. Deze drukkingen hebben te zamen één resultante. Het aangrijpingspunt dezer resultante heet het middelpunt van drukking. Stelt men zich nu op de enkele vlakte-
 
@@ -14596,7 +14596,7 @@ De grootste snelheid van het water eener rivier of van een kanaal, dat over een 
 
 a. Vlotter. Men plaatse een drijver (een stuk hout, een flesch die gedeeltelijk met zand gevuld en tot den hals ingedompeld, enz.) midden in het water, zoodat hij in korten tijd dezelfde snelheid als het water verkrijgt. Met den secondewijzer van een uurwerk neme men den tijd waar, gedurende welken de drijver een afstand van bekende lengte aflegt.
 
-b. Molentje van Woltman. Dit instrument heeft 2 tot 5 vleugels of wieken, welke schuin op een horizontale as bevestigd zijn. Deze as is met een slagenteller in verband gebracht. Wordt met behulp van een stang de toestel met de wieken in het water gehouden, zoodanig dat de as in de richting der strooming valt, dan gaan de wieken of vleugels aan het draaien en kan uithet aantal omdraaiingen, door den slagenteller aangegeven, de stroomingssnelheid worden bepaald met behulp der formule:
+b. Molentje van Woltman. Dit instrument heeft 2 tot 5 vleugels of wieken, welke schuin op een horizontale as bevestigd zijn. Deze as is met een slagenteller in verband gebracht. Wordt met behulp van een stang de toestel met de wieken in het water gehouden, zoodanig dat de as in de richting der strooming valt, dan gaan de wieken of vleugels aan het draaien en kan uit het aantal omdraaiingen, door den slagenteller aangegeven, de stroomingssnelheid worden bepaald met behulp der formule:
 
 waarin v de gezochte snelheid van het water, w het aantal gelijktijdige omdraaiingen der wieken en a, b, c standvastige grootheden aanduiden, welke voor ieder toestel door proeven moeten bepaald worden.
 
@@ -16188,7 +16188,7 @@ De herleiding dezer schalen geschiedt door de verhoudingen : 10C =40R= 5/9 (F �
 
 Het aantal graden boven O wordt met + en dat onder O met — aangeduid.
 
-Kwikzilver bevriest bij — 39° en gaat in gasvormigen toestand over bij + 3509 C; als vloeistof voor thermometers kan het dus glechts dienen voor temperaturen, binnen die grenzen gelegen.
+Kwikzilver bevriest bij — 39° en gaat in gasvormigen toestand over bij + 3509 C; als vloeistof voor thermometers kan het dus slechts dienen voor temperaturen, binnen die grenzen gelegen.
 
 Alcohol bevriest pasbij — 100%; bij hooger temperatuur dan + 10° zet het zich echter zeer onregelmatig uit; het is dus bij voorkeur als thermometervloeistof geschikt voor lage temperaturen. Het bepalen van hooge temperaturen geschiedt met den Pyrometer. De pyrometer volgens weEDGEWOOD berust op de eigenschap die leem of potaarde heeft, om aan hitte blootgesteld te krimpen; die volgens pANIELL op de ongelijke uitzetting van platina en potlood; die van PETERSEN op de ongelijke uitzetting van platina en iijzer.
 
@@ -18184,7 +18184,7 @@ Tafel 149 is volgens bovenstaand opgemaakt, waarbij de drukking en arbeid van he
 
 “TAFEL 149.
 
-Uitzetting | Volgens =ARIOTTE. Volgens de mechanische warmte-theorie. van de | Stoom droog voor de | Stoom droog voor de | Stoom houdende 0,2 malnte 1 expansie expansie water voor de expansie in de ruimte: | drukking. | arbeid: | drukking. | arbeid. |drakking. | arbeid.
+Uitzetting | Volgens =ARIOTTE. Volgens de mechanische warmte-theorie. van de | Stoom droog voor de | Stoom droog voor de | Stoom houdende 0,2 malnte 1 expansie expansie water voor de expansie in de ruimte: | drukking. | arbeid: | drukking. | arbeid. |drukking. | arbeid.
 
 no 1 0 1 0
 
@@ -18462,7 +18462,7 @@ BX 5 × 5 × 10 = 1250 paardekracht.
 
 Beweegt zich het schip tegenstrooms, zoo neme men voor de snelheid de som der snelheden van het schip en den stroom, en gaat het stroomafwaarts, zoo neme men het verschil dezer snelheden.
 
-Als b.v. een schip een snelheid van 4 M. per seconde moet hebben, zoo verhoudt zich ongeveer de noodige arbeid in rustig water, in den stroom en tegen den stroom, als de gnelheid van den laatsten 2 M. per seconde bedraagt, als: $
+Als b.v. een schip een snelheid van 4 M. per seconde moet hebben, zoo verhoudt zich ongeveer de noodige arbeid in rustig water, in den stroom en tegen den stroom, als de snelheid van den laatsten 2 M. per seconde bedraagt, als: $
 
 48: (4 — PP: (4 HP = 8: 1: 27.
 
@@ -18482,7 +18482,7 @@ Bernoulli’s Vademecum. 82
 
 490 VERMOGEN DER MACHINES.
 
-gchoepen; die ter wederzijde van het schip vertikaal in het water zijn gedompeld. De verhouding tusschen hoogte en preedte van de schoepen
+gchoepen; die ter wederzijde van het schip vertikaal in het water zijn gedompeld. De verhouding tusschen hoogte en breedte van de schoepen
 
 bedraagt }): 3 voor snelvarende zeebooten (meer dan 14 knoopen) bh. = 0,38
 
@@ -18546,7 +18546,7 @@ schroefvlakken, die als vleugels er aan bevestigd zijn (zie Fig. 884).
 
 Te zamen gevoegd vormen zij geen volledigen schroefgang. Zij liggen op korten afstand van elkander om de as, waardoor de noodige lengte verminderd en toch gelijke werking verkregen wordt.
 
-Onder slip verstaat men de verhouding van het verschil in gnelheid van de schroef in de asrichting en die van het schip, tot die schroefsnelheid.
+Onder slip verstaat men de verhouding van het verschil in snelheid van de schroef in de asrichting en die van het schip, tot die schroefsnelheid.
 
 A1. Helling der schroef, enz. Noemt men D de middellijn van de schroef in M., dan varieert de spoed H, ook in M. uitgedrukt, meestal tusschen D en 1,6 D, en is ’t gunstigst voor H=1,5D.
 

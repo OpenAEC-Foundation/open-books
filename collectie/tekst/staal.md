@@ -8,7 +8,7 @@ A.P. Potma en J.E. de Vries
 
 [Scan 001](../../../Ir%20A.P.%20Potma%20en%20Ir%20J.E.%20de%20Vries%20Staalconstructies%2C%20theorie%2C%20berekening%20en%20uitvoering/Ir%20A.P.%20Potma%20en%20Ir%20J.E.%20de%20Vries%20Staalconstructies%2C%20theorie%2C%20berekening%20en%20uitvoering000.png)
 
-Ir AP. POTMA en Ir | E_ DE VRIES
+Ir A. P. POTMA en Ir J. E. DE VRIES
 
 STAALCONSTRUCTIES
 
@@ -126,11 +126,11 @@ den Haag.
 
 [Scan 006](../../../Ir%20A.P.%20Potma%20en%20Ir%20J.E.%20de%20Vries%20Staalconstructies%2C%20theorie%2C%20berekening%20en%20uitvoering/Ir%20A.P.%20Potma%20en%20Ir%20J.E.%20de%20Vries%20Staalconstructies%2C%20theorie%2C%20berekening%20en%20uitvoering005.png)
 
-Hoofdstuk r
+Hoofdstuk 1
 
-OVERZICHT DER STAALCONSTRUGCTIES
+OVERZICHT DER STAALCONSTRUCTIES
 
-ror Inleiding.
+1.01 Inleiding.
 
 Wanneer onder staalconstructies gerangschikt worden alle uitvoeringen in profiel-, plaat- of stripstaal, dan omvat deze benaming een aantal vakgebieden, die wat hun speciale kenmerken betreft, zeer ver uit elkaar liggen. In deze zin behoren tot het terrein der staalconstructies b.v. bruggen, schepen, staalskeletten, baggermolens, transportinrichtingen, kranen, ketels, tanks, spoorwagens, enz.
 
@@ -2742,7 +2742,7 @@ Denkt men zich een dubbelsnedige verbinding als in fig. 8.02.or, dan wordt de kr
 
 Deze waarde van f is voor twee stalen platen niet onwaarschijnlijk, zodat de onderstelling, dat de krimpspanning na het klinken ongeveer gelijk oc, wordt, ook uit dezen hoofde aannemelijk te achten is.
 
-Wanneer de belasting der verbinding dus hoger wordt, treedt glijding op, zodat de verbonden delen tegen de nagels komen aan te liggen en het dan zaak is te rekenen, dat de volle belasting nu witsluitend op de nagels komt, zoals uit de volgende beschouwing kan blijken. De wrijvingskrachten blijven wel is waar gedurende en na de verschuiving aanwezig, maar men-weet niets over hun richting en grootte. Immers, wanneer in een staalconstructie de delen der klinkverbinding door de er op werkende krachten gaan verschuiven, zullen de vertraging bij het einde der glijding en de grote massa van de staalconstructie traagheidskrachten (K — ma) doen ontstaan, waarvan de grootte onbekend is, doch waardoor bij het einde der glijding deformaties van gatwanden en nagelstelen kunnen optreden, die groter zijn dan die bij de rustende volle belasting. De elastische vormveranderingen zullen hierna een verschuiving in omgekeerde richting trachten te veroorzaken waardoor, nadat zeer grote traagheidskrachten gewerkt hebben, de richtingszin der nieuwe wrijvingskrachten zelfs omgekeerd kan wezen. De werkelijke nagelbelasting is dus moeilijk vast te stellen. De berekening van de nagels op afschuiving en op stuik voor de z.g. volle belasting is dus als de goede middenweg te beschouwen.
+Wanneer de belasting der verbinding dus hoger wordt, treedt glijding op, zodat de verbonden delen tegen de nagels komen aan te liggen en het dan zaak is te rekenen, dat de volle belasting nu uitsluitend op de nagels komt, zoals uit de volgende beschouwing kan blijken. De wrijvingskrachten blijven wel is waar gedurende en na de verschuiving aanwezig, maar men-weet niets over hun richting en grootte. Immers, wanneer in een staalconstructie de delen der klinkverbinding door de er op werkende krachten gaan verschuiven, zullen de vertraging bij het einde der glijding en de grote massa van de staalconstructie traagheidskrachten (K — ma) doen ontstaan, waarvan de grootte onbekend is, doch waardoor bij het einde der glijding deformaties van gatwanden en nagelstelen kunnen optreden, die groter zijn dan die bij de rustende volle belasting. De elastische vormveranderingen zullen hierna een verschuiving in omgekeerde richting trachten te veroorzaken waardoor, nadat zeer grote traagheidskrachten gewerkt hebben, de richtingszin der nieuwe wrijvingskrachten zelfs omgekeerd kan wezen. De werkelijke nagelbelasting is dus moeilijk vast te stellen. De berekening van de nagels op afschuiving en op stuik voor de z.g. volle belasting is dus als de goede middenweg te beschouwen.
 
 8.05 Nagels en bouten op trek belast.
 
@@ -4920,7 +4920,7 @@ rotor Bi
 
 pou
 
-u wo wa up 1 ur q Jo Ô upaven Sd =P deon 10 hm PO aw ut 1 woa ut d Jo Ò iseen sld A= Pr u vw) u q Je Ô ‘wo
+u wo wa up 1 ur q Jo Ô upaven Sd =P deon 10 hm PO aw ut 1 woa ut d Jo Ò is een sld A= Pr u vw) u q Je Ô ‘wo
 
 u IJ 2 td 30 Ò ‘wo ur /
 
@@ -10410,7 +10410,7 @@ Een vertikaal geplaatste staaf of staafeonstructie, die dient ter ondersteuning 
 
 Naar de belastingwijze kan men de kolommen onderscheiden in:
 
-a. kolommen, die witsluitend of hoofdzakelijk op druk worden belast, en
+a. kolommen, die uitsluitend of hoofdzakelijk op druk worden belast, en
 
 b. kolommen, die behalve een kleinere of grotere drukkracht een betekenend buigend moment moeten opnemen.
 
@@ -13488,7 +13488,7 @@ Omdat de windbelasting in aanmerking is genomen wordt 5, — 1600 kg/em? en 5, �
 
 kg/em?. De grootste slankheid van CA is X 323,6 EN = 49, zodat 5, = 2036 — 14,52.49 — 1325 kg/em?. Derhalve TT 0,084 + 0,805 —
 
-= 0,889 < r, dus ishet profiel toereiekend.
+= 0,889 < r, dus is het profiel toereiekend.
 
 De spanning ter plaatse van de overgang van lijf in flens kan op de bekende wijze worden gecontroleerd.
 
@@ -15214,7 +15214,7 @@ mules voor de vormverandering worden afgeleid.
 
 19.03 Bepaling van de knoopmomenten, indien alleen draaiïngen van de knopen plaats vinden. Voorbeelden.
 
-a. Voorbeeld 1. Eenvoudige staafconstructie met witsluitend stijve knopen.
+a. Voorbeeld 1. Eenvoudige staafconstructie met uitsluitend stijve knopen.
 
 We zullen thans de vereffeningsmethode toelichten aan de hand van de in fig. 19.03.01 aangegeven staaf-
 

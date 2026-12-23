@@ -62,13 +62,17 @@ DERDE DEEL
 
 BEGINSELEN VAN HET PROJECTEEREN
 
+IN
+
 VIER EN VEERTIG PLATEN
 
 MET BESCHRIJVING
 
 DOOR
 
-E: GU GE aL, HOOGLEERAAR AAN DE POLYTECHNISCHE SCHOOL TE DELFT
+E. GUGEL,
+
+HOOGLEERAAR AAN DE POLYTECHNISCHE SCHOOL TE DELFT
 
 'S-GRAVENHAGE DE GEBROEDERS VAN CLEEF
 
@@ -1220,11 +1224,11 @@ In groote huizen van meerdere verdiepingen behoort in elke woonverdieping een pr
 
 vaten voor de dienstboden aanwezig te zijn.
 
-Volgens een vasten regel, waarvan glechts noode mag worden afgeweken, moeten de in verschillende verdiepingen van eon gebouw aan te leggen privaten juist boven elkander worden geplaatst, omdat alsdan de uitloozing der faecaliën door ééne hoofdpijp in én riool of in één beerput kan plaats hebben.
+Volgens een vasten regel, waarvan slechts noode mag worden afgeweken, moeten de in verschillende verdiepingen van eon gebouw aan te leggen privaten juist boven elkander worden geplaatst, omdat alsdan de uitloozing der faecaliën door ééne hoofdpijp in én riool of in één beerput kan plaats hebben.
 
 Het is zeer wenschelijk, dat aan elk privaat een klein portaal of voorvertrek voorafgaat (Fig- 6 en 7), en wel voornamelijk met het doel, om eene betere afsluiting tegen de verspreiding der privaatlucht in de aangrenzende gangen of vestibulen te verkrijgen. Meestal wordt van deze voorvertrekjes tevens tot het plaatsen van toïlet- en waschgelegenheden partij getrokken. Nagenoeg onmisbaar zijn zulke portalen wanneer meerdere privaten bij elkander moeten worden gangebracht. Het voorvertrek is dan door een enkele deur toegankelijk, terwijl de deuren der verschillende privaatcellen hierop uitkomen (Fig. 4, U 21°).
 
-Terwijl bij op zichzelf staande privaatgebouwen in den regel elke privaatcel van een afzonderlijk klein raampje wordt voorzien, iS deze handelwijze bij privaatinrichtingen in woon- of openbare gen bouwen met het oog OP de puitenordonnantie niet wel doenlijk of althans onvoegzaam; veeleer is het gebruikelijk privaatver. trekken, waarin een groot aantal cellen vereenigd zijn, naar gelang hunner grootte, met een of meer lichtramen van de afmetingen der overige te verlichten. De afscheiding der afzonderlijke pri vaatcellen geschiedt dan doorgaans door houten schotten, die veel tijds niet tot aan de zoldering, maar glechts ter hoogte van 2,02 M. doorloopen- Zoodoende ontvangen alle compartimenten doo
+Terwijl bij op zichzelf staande privaatgebouwen in den regel elke privaatcel van een afzonderlijk klein raampje wordt voorzien, iS deze handelwijze bij privaatinrichtingen in woon- of openbare gen bouwen met het oog OP de puitenordonnantie niet wel doenlijk of althans onvoegzaam; veeleer is het gebruikelijk privaatver. trekken, waarin een groot aantal cellen vereenigd zijn, naar gelang hunner grootte, met een of meer lichtramen van de afmetingen der overige te verlichten. De afscheiding der afzonderlijke pri vaatcellen geschiedt dan doorgaans door houten schotten, die veel tijds niet tot aan de zoldering, maar slechts ter hoogte van 2,02 M. doorloopen- Zoodoende ontvangen alle compartimenten doo
 
 de enkele groote ramen gemeenschappelijk Jicht en lucht. Onz figuren 4, 7, g, 21e en 9 geven voorbeelden van privaten van woor puizen en openbare gebouwen OP deze wijze ingericht en verlich
 
@@ -1546,7 +1550,7 @@ zij niettemin 200 veel mogelijk van elkander afgescheiden te worden.
 
 Wat den grondvorm betreft, is de eenvoudige rechthoek, 200wel met het 008 op den omvang der buitenmuren als met het
 
-oog op de gamenstelling van het dak (meestal een zadeldak) de
+oog op de samenstelling van het dak (meestal een zadeldak) de
 
 meest voordeelige- Ho’ geringsten omvang de
 
@@ -1562,9 +1566,9 @@ peering » pieden vervolgen
 
 groote voordeelen. aan.
 
-Wij geven OP onze plaat eene reeks van typen van spoor wachterswoningen van oudere en nieuwere dagteekening- In Fig: 1 en 2 — peide van de beiersche Staatsspoorwegen — vormt de, keuken, die ook de zolder en keldertrappen bevat, tevens het
+Wij geven OP onze plaat eene reeks van typen van spoor wachterswoningen van oudere en nieuwere dagteekening- In Fig: 1 en 2 — beide van de beiersche Staatsspoorwegen — vormt de, keuken, die ook de zolder en keldertrappen bevat, tevens het
 
-portaal. Fig. 1 is voorts gene schikking, waartoe men soms moet overgaan, wanneer MOL glechts over een zeer beperkt bouwterrein beschikt. Terwijk de bovenverdieping behalve een portaal nog een slaapvertrek bevat, peeft de keuken gemeenschap met den in den achtergevel aangen prachten aanbouw, pevattende een schuurtje en privaat. Á
+portaal. Fig. 1 is voorts gene schikking, waartoe men soms moet overgaan, wanneer MOL slechts over een zeer beperkt bouwterrein beschikt. Terwijk de bovenverdieping behalve een portaal nog een slaapvertrek bevat, peeft de keuken gemeenschap met den in den achtergevel aangen prachten aanbouw, pevattende een schuurtje en privaat. Á
 
 In Fig. 2 is van de ruime zolderverdieping DOS voor een tweede
 
@@ -1610,7 +1614,7 @@ jeveren Fig. 4 en 5. Nog ruimer van aanleg en afmetingen is het engelsche model 
 
 bevattende.
 
-In Fig. 7 en g eindelijk geven wij twee voorbeelden van wachterswoningen der nederlandsche staatsspoorwegen. In beide zijn de woonkamers van fornuizen of kookplaatsen voorzien. Opmerkelijk en voor den nederlandschen woonhuisbouw in ’t algemeen kenmerkend zijn de getimmerde pedsteden en wandkasten, die in beide platte-gronden worden aangetroffen. Voorts vestigen wij de aandacht op den eigenaardigen aanleg van het keldertje in Fig. 6. Met het oog op de hooge kosten van diepliggende watervrije kelders hier te lande, js de zeer lage kelder ongeveer glechts ter halve hoogte onder den grond en overigens boven den grond geplaatst, tot welk einde het slaapvertrek boven den kelder als zoogenaamde „opkamer”, qd, i. met een OM eonige treden verhoogden vloer, is aangelegd.
+In Fig. 7 en g eindelijk geven wij twee voorbeelden van wachterswoningen der nederlandsche staatsspoorwegen. In beide zijn de woonkamers van fornuizen of kookplaatsen voorzien. Opmerkelijk en voor den nederlandschen woonhuisbouw in ’t algemeen kenmerkend zijn de getimmerde pedsteden en wandkasten, die in beide platte-gronden worden aangetroffen. Voorts vestigen wij de aandacht op den eigenaardigen aanleg van het keldertje in Fig. 6. Met het oog op de hooge kosten van diepliggende watervrije kelders hier te lande, js de zeer lage kelder ongeveer slechts ter halve hoogte onder den grond en overigens boven den grond geplaatst, tot welk einde het slaapvertrek boven den kelder als zoogenaamde „opkamer”, qd, i. met een OM eonige treden verhoogden vloer, is aangelegd.
 
 Eene, onzes inziens geheel misplaatste, en. zelfs denkbeeldige zuinigheid verraadt de afwezigheid van plafonds jn de beide kamers. Zoowel met het oog op de verwarming ’s winters als tot wering der lastige en schadelijke zomerwarmte, is eene pehoorlijke afsluiting van woonvertrekken en zolderruimte volstrekt gewenscht. Ook uit een oogpunt van zindelijkheid en zelfs in ’t belang Van pet onderhoud verdienen gestukadoorde plafonds verre de voorkeur boven de eenvoudige geverfde balkenzoldering:
 
@@ -1680,7 +1684,7 @@ Evenals in dit eerste voorbeeld, js ook in het plan Fig. 9 — van het paleis va
 
 Het in Fig 4a afgebeelde plan eener Silla — van baron Pereira te Weenen — heeft met de straks besproken distributies jn zooverre verwantschap, als ook hier het centrum der benedenverdieping door de voornaamste ruimte — de door zuilengangen verdeelde eetzaal d — wordt ingenomen. Deze zaal, die zoowel met de vestibule d, als met de salon b zeer ruime gemeenschap
 
-heeft, ontvangt opmerkelijker wijze licht door eene oper plaats” of tuin, die Jangs de overige zijden alleen door juchtige zuilen
+heeft, ontvangt opmerkelijker wijze licht door eene oper plaats” of tuin, die langs de overige zijden alleen door juchtige zuilen
 
 portieken omringd is, zoodat men zelfs in de zaal een ruim 867
 
@@ -1712,13 +1716,13 @@ Fig. 3 is voor de vestibule a, in Fig. 4 daarentegen voor het pgat, van bovenlic
 
 18
 
-In Fig. 5 en 6 geven wij de zeer opmerkelijke distributies van twee groote en voorname — wederzijds aangebouwde — heeren” huizen (hôtels), waarvan het eerste alleen in de bovenverdieping allicht heeft, terwijl im het tweede eigenlijk, evenals bij vrijgtaande gebouwen, glechts van zijlicht is gebruik gemaakt.
+In Fig. 5 en 6 geven wij de zeer opmerkelijke distributies van twee groote en voorname — wederzijds aangebouwde — heeren” huizen (hôtels), waarvan het eerste alleen in de bovenverdieping allicht heeft, terwijl im het tweede eigenlijk, evenals bij vrijgtaande gebouwen, slechts van zijlicht is gebruik gemaakt.
 
-Even geriefelijk als deftig en grootsch js in het eerste voorbeeld — een peerenhuis te Brussel — vooral de distributie der beneden” verdieping Fig. 5% met haar prachtig entrée. In de povenverdieping ontvangen bet portaal v en de kamer W, pehalve door de trap, licht door de serre $, die hier eene goort van binnenplaats
+Even geriefelijk als deftig en grootsch js in het eerste voorbeeld — een peerenhuis te Brussel — vooral de distributie der beneden” verdieping Fig. 5% met haar prachtig entrée. In de povenverdieping ontvangen bet portaal v en de kamer W, behalve door de trap, licht door de serre $, die hier eene goort van binnenplaats
 
 of lichthof vormt.
 
-Fig. Ged geven eindelijk de distributie der beide hoofdverdiepingen van een peerenhuis te Parijs- Behalve de peide doorritten u, waarvan de eene als inrit, de andere als uitrit dienst doet, bevat de penedenverdieping (Fig. 69) de puishoudelijke vertrekken, eene portierswoning en serre, en een flink entrée (ad) met de groote wachtkamer #» die met beide doorritten gemeenschap heeft. De laatste ontvangt haar jicht door twee driehoekige Jichtkokers aan de zijde der portierswoning: De povenverdieping gb, welke in eenvoudige en doeltreffende groepeering de salons en eenige bijvertrekken bevat, heeft over een. terras, waaronder de portierswoning en serre zich bevinden, gemeenschap pet den tuin.
+Fig. Ged geven eindelijk de distributie der beide hoofdverdiepingen van een peerenhuis te Parijs- Behalve de beide doorritten u, waarvan de eene als inrit, de andere als uitrit dienst doet, bevat de penedenverdieping (Fig. 69) de puishoudelijke vertrekken, eene portierswoning en serre, en een flink entrée (ad) met de groote wachtkamer #» die met beide doorritten gemeenschap heeft. De laatste ontvangt haar jicht door twee driehoekige Jichtkokers aan de zijde der portierswoning: De povenverdieping gb, welke in eenvoudige en doeltreffende groepeering de salons en eenige bijvertrekken bevat, heeft over een. terras, waaronder de portierswoning en serre zich bevinden, gemeenschap pet den tuin.
 
 BUITENHUIZEN MET BIJGEBOUWEN:
 
@@ -1730,7 +1734,7 @@ De drie platte-gronden dezer plaat — alle fransche typen hebben betrekking OP 
 
 omtrent den aanleg van stalgebouwen in ’t algemeen
 
-Voor de staanplaats van een boeren” of werkpaard zijn vereischt: eene Jengte van 222,8 M. en een breedte van 1,25— 1,50 M.; voor een koetspaard: 283,5 M.
+Voor de staanplaats van een boeren” of werkpaard zijn vereischt: eene lengte van 222,8 M. en een breedte van 1,25— 1,50 M.; voor een koetspaard: 283,5 M.
 
 jddengangen — wanneer de paarden in twee rijen zijn geplaatst ber 3,5 M. breed aangelegd. Aan kleine stallen geeft men minstens een
 
@@ -1772,7 +1776,7 @@ een „point de vue” in de hoofdas en tegenover d
 
 van het woonhuis.
 
-In Fig. 3% eindelijk, zijn stal, koetshuis en% Jangs eene bijzondere binnenplaats of stalhof ff gegroepeerd, en vormen zij een. afzonderlijk en eenigszins verborgen geheel. Op voorbeeldige wijze heeft deze binnenplaats door middel van arcaden gemeenschap met de „cour Q'honneur”: van wier onregelmatigen doch sym” metrischen grondvorm 200 geschikt voor de cirkelvormige keerruimte partij getrokken js. Op de overige bijzonderheden der schoone distributie van pet hoofdgebouw jkomen wij bij eene an-
+In Fig. 3% eindelijk, zijn stal, koetshuis en% langs eene bijzondere binnenplaats of stalhof ff gegroepeerd, en vormen zij een. afzonderlijk en eenigszins verborgen geheel. Op voorbeeldige wijze heeft deze binnenplaats door middel van arcaden gemeenschap met de „cour Q'honneur”: van wier onregelmatigen doch sym” metrischen grondvorm 200 geschikt voor de cirkelvormige keerruimte partij getrokken js. Op de overige bijzonderheden der schoone distributie van pet hoofdgebouw jkomen wij bij eene an-
 
 dere gelegenheid terug *)-
 
@@ -1790,7 +1794,7 @@ vatten de stedelijke woonhuizen in de:
 
 1 Bij bespreking van plaat XvIL.
 
-k huis glechts voor een enkele
+k huis slechts voor een enkele
 
 woning in ge richten. In alle andere Janden daarentegen ben regel verschillende woning
 
@@ -1842,13 +1846,13 @@ owel vrijstaande woongebouwen of villa’s, als stedelijke inouwde woonhuizen wo
 
 84
 
-De eerste platte-grond toont links de distributie van de benen genverdiepinge tn en rechts die van de povenverdiepingen van een engelsch dubbel huis, waarin van de kleine gemeenschappelik? pinnenplaats voor de verlichting en ventilatie van de trappen er privaten op zeer doeltreffende wijze is partij getrokken Poor aan elk huis yier vensters in het front te geven, zijn voor de planverdeeling belangrijke voordeelen verkregen, terwijl men daardoor yooral ook in de gamenstelling van de distributie veel vrijer js. In de puitenordonnantie vormen beide huizen een enkel geheel met eene zuïlen-porticus im ’t midden. Het tegen de smalle familiehuizen uit een grchiteetoniseh oogpunt ingebrachte bezwaar: dat voor de gamenstelling van grootsche en monumentale ordonnantiën geene gelegenheid bestaat, Ìs langs dien WES voor een
+De eerste platte-grond toont links de distributie van de benen genverdiepinge tn en rechts die van de povenverdiepingen van een engelsch dubbel huis, waarin van de kleine gemeenschappelik? pinnenplaats voor de verlichting en ventilatie van de trappen er privaten op zeer doeltreffende wijze is partij getrokken Poor aan elk huis yier vensters in het front te geven, zijn voor de planverdeeling belangrijke voordeelen verkregen, terwijl men daardoor yooral ook in de samenstelling van de distributie veel vrijer js. In de puitenordonnantie vormen beide huizen een enkel geheel met eene zuïlen-porticus im ’t midden. Het tegen de smalle familiehuizen uit een grchiteetoniseh oogpunt ingebrachte bezwaar: dat voor de samenstelling van grootsche en monumentale ordonnantiën geene gelegenheid bestaat, Ìs langs dien WES voor een
 
 goed deel weggenomen
 
 Op eenigszins afwijkende manier is het in Fig. 5 voorgestelde qubbele huis — van v. Kayser en Grofsheim fe Berlijn — VOE geeld. Van eene veel grootere, eveneens gemeenschappelijke, binnenplaats is hier rechtstreeks voor de verlichting van vestibules en privaten D middellijk gok ten behoeve van hoofd- en dienste trappen partij getrokken. pe distributies van de penedenverdiepin: gen (rechts) en van de povenverdiepingen (links) worden overigens jn alle bijzonderheden door de platte-gronden verduidelijkt.
 
-De overige teekeningen onzer plaat pebben op huurt huizen betrekking, die op iedere verdieping ééne of meer” gere woningen bevatten. Alle woningen van hetzelfde huis zijn door gen enkele gemeenschappelike poofdtrap toes gankelijk: De platte-gronden zijn alle volgens hetzelfde stelsel 400 gamengesteld, dat een frontgebouw — twee kamers diep — door een achterwaarts gangebouwden middenvleugel js uitgebreid, eene plan” verdeeling, die veeltijds in zulke gevallen wordt toegepast, waar men anders tot den aanleg van twee zijvleugels zoude moeten overgaan (Plaat xv). Onder de voordeelen, welke deze platter gronden boven die met zijvleugels aanbieden, staat eene niet O0 belangrijke besparing van puitenmuren, en meer bepaald van prandmuren, boven aan; bovendien wordt ook de verbindi der vertrekken van vóór- en achterhuis doorgaans eenvoudiger
+De overige teekeningen onzer plaat hebben op huurt huizen betrekking, die op iedere verdieping ééne of meer” gere woningen bevatten. Alle woningen van hetzelfde huis zijn door gen enkele gemeenschappelike poofdtrap toes gankelijk: De platte-gronden zijn alle volgens hetzelfde stelsel 400 samengesteld, dat een frontgebouw — twee kamers diep — door een achterwaarts gangebouwden middenvleugel js uitgebreid, eene plan” verdeeling, die veeltijds in zulke gevallen wordt toegepast, waar men anders tot den aanleg van twee zijvleugels zoude moeten overgaan (Plaat xv). Onder de voordeelen, welke deze platter gronden boven die met zijvleugels aanbieden, staat eene niet O0 belangrijke besparing van puitenmuren, en meer bepaald van prandmuren, boven aan; bovendien wordt ook de verbindi der vertrekken van vóór- en achterhuis doorgaans eenvoudiger
 
 ## 049R · E. Gugel Vormenleer beschrijving-048.png · rechts
 
@@ -1880,7 +1884,7 @@ Plaat XIV.
 
 Met uitzondering Van Nederland, Engeland en Amerika, waar de familiehuizen gebruikelijk zijn, is, gelijk wij reeds opmerkten, in de groote steden van bijna alle andere Janden de bevolking meerendeels in puurhuizen gevestigd, waarvan elke verdieping ééne of meerdere afzonderlijke woningen bevat. Alle woningen zijn doorgaans met dezelfde hoofdtrap te bereiken, terwijl van gen der trapbordessen iedere woning afzonderlijk door een enkele deur toegankelijk en afsluitbaar is. Slechts in grootere of betere woonhuizen worden bovendien n08 neventrappen of. diensttrappen aangetroffen, eveneens tot gemeenschappelijk gebruik bestemd. Zolders en kelders zijn voor de verschil lende partijen in afzonderlijke afdeelingen verdeeld.
 
-Sommige dezer puurhuizen, die met het aangroeien der bevolkingen in Onze moderne hoofdsteden steeds meer reusachtige afmetingen aannemen, zijn alleen voor groote en rijk gestoffeerde woningen ingericht, andere slechts voor kleine en geringe, terwijl eindelijk wel de meeste dezer woonkazernen zoo zijn verdeeld, dat ze in de onderste verdiepingen en Jangs de straat groote en aanzienlijke woningen bevatten, terwijl de bovenste verdiepingen en de van de straat afgelegen gedeelten of „achterhuizen” voor kleine en mindere woningen zijn ingericht.
+Sommige dezer puurhuizen, die met het aangroeien der bevolkingen in Onze moderne hoofdsteden steeds meer reusachtige afmetingen aannemen, zijn alleen voor groote en rijk gestoffeerde woningen ingericht, andere slechts voor kleine en geringe, terwijl eindelijk wel de meeste dezer woonkazernen zoo zijn verdeeld, dat ze in de onderste verdiepingen en langs de straat groote en aanzienlijke woningen bevatten, terwijl de bovenste verdiepingen en de van de straat afgelegen gedeelten of „achterhuizen” voor kleine en mindere woningen zijn ingericht.
 
 Wordt de hierdoor veroorzaakte aanraking en vermenging van jnwoners uit zeer verschillende standen, zooals ze voornamelijls te Parijs en Berlijn worden aangetroffen, 0» A uit een zedelijk oogpunt te recht afgekeurd en veroordeeld, de grootere of kleinere kansen voor eene goede opbrengst zijn ook in dit opzicht alleen
 
@@ -1924,7 +1928,7 @@ gemakken.
 
 In zeer kleine woningen is de voorkamer tevens eetkamer. Daarentegen wordt nooit, zooals in andere Janden veelal gewoonte is, de eetkamer ook als woonv ertrek gebruikt; veeleer dient in beperkte woningen de Vv cornaamste slaapkamer tevens tot woonkamer of salon. „Hier ereenigt men zich even als anders in den salon, rondom bet gezellige haardvuur. pit heeft zeer vaak plaats en zelfs bij toereikende ruimte en in meer aanzienlijke huizen wordt de voornaamste glaapkamer als tweede salon beschouwd, zelfs hebben de kleinere réunions meest altijd in deze kamer plaats, omdat de vrouw des huizes haar got hare gewone verblijfplaats uitgekozen peeft. Derhalve is de slaapkamer overal met zekere coquetterie gestoffeerd en bevat, behalve het sierlijke, vaak zeer rijke Jedekant, niets, det aan zijne eigenlijke bestemming doet denken, terwijl al het gmdere verbannen js naar de — in verhouding tot de woning meer of minder groote — goiletkamer, welke zelfs in de mindere
 
-woningen glechts zeer zelden mA ontbreken.”
+woningen slechts zeer zelden mA ontbreken.”
 
 „In de meest bevolkte wijken zouden de huurprijzen voor de meerderheid der inwoners onbereikbaar zijn, indien de woningen, bij 200 talrijke aan spraken OP comfort, eene uitgebreidheid van eenige beteekenis hadden. Hare oppervlakte js derhalve steeds bekmopter, hoe minder zij voor gegoede families pestemd zijn. pe eischen naar comfort verminderen evenwel niet in dezelfde mate; 2 blijven dezelfde bij alle klassen, welke zich boven den arbeidersstand verheffen en hieraan is het toe te schrijven, dat een groot deel der Parijsche woningen een 209 jilliputsch voorkomen peeft. Om U, 200 zegt een fransch Novellist, een genkbeeld te geven van dat, wat men in Parijs een „Appartement” noemt, moet gü U eene ruimte voorsteller, welke voor honderd jaren nauwelijks groot genoeg ZOU geweest zijn, om er een middelmatig grooten galon van te maken, verdeeld in eene menigte nauwe compartimenten (waarvan men de meeste kamers of zelfs zalen gelieft te noemen), die 200 handig verdeeld, 200 coquet gestoffeerd en tot een 200 gemakkelijk geheel verbonden zijn, dat men het geheel bijna ZOU kunnen vergelijken met eene reïsnéeessaire waarin niets ontbreekt, alles eene 200 beknopt mogelijke ruimte inneemt, alles
 
@@ -1984,7 +1988,7 @@ van @ ngen zeker
 
 De platte-gronden Fig. bed» afgaande beschouwi
 
-huis te Parijs, pebben na 0nZ© voor:
+huis te Parijs, hebben na 0nZ© voor:
 
 geen nadere toelichting noodig. -
 
@@ -1998,7 +2002,7 @@ zonderlijke woning van pmiddelbaren omvang bevat. In de beneden:
 
 verdieping (Fig. 69) verleent een ruim voorportaal, zeer onregelmatig g tot de aan alle woningen gemeon
 
-en onfraai van vorm, toegans „ Deze verdieping pestaat verder uit eene ZeeL g straat en drie slaap:
+en onfraai van vorm, toegans „ Deze verdieping bestaat verder uit eene ZeeL g straat en drie slaap:
 
 5 binnenplaats uitkomen, vleugel verder door eene — badkamer (i), eene provisie (0), de keuken en gene diensttrap is Iedere bovenverdieping (Fig. gr) heeft met de hoofde
 
@@ -2054,7 +2058,7 @@ plaats toegankelijk e in Fig. 2 afgebee
 
 benedeny erdiepi ote winkellokalen in beide fronten, uit een inrit waarop twee koetshuizen en een koetsiersvertr yste gedeelte van den inrit enerzijds door de portiersw derzijds door
 
-de groote vestibule is begrensd. De laatste 5 gteenen hoofdtrap, terwij tegenover paar de eveneens brandyrije NOV gebouw, pehalve deze penedenverdieping, een en
+de groote vestibule is begrensd. De laatste 5 gteenen hoofdtrap, terwij tegenover paar de eveneens brandyrije NOV gebouw, behalve deze penedenverdieping, een en
 
 povenverdiepingen
 
@@ -2068,7 +2072,7 @@ De beide laatste platte-gronden zijn aan © … al heeft het familiehuis nog 89
 
 London ontleend, waar, woonde groote
 
-zijn. D ng pestaat uit zeer SPO nnen plaats, terwijl het achte oning en an geft toegang naar de gelegen kleine gag rigens bevat het tresol en drie
+zijn. D ng bestaat uit zeer SPO nnen plaats, terwijl het achte oning en an geft toegang naar de gelegen kleine gag rigens bevat het tresol en drie
 
 { naar de bi elk uitkomen,
 
@@ -2128,7 +2132,7 @@ De platte-grond der benedenverdieping (Fig. 1?) geeft een overzicht van het omva
 
 94
 
-offices » keukens en7 Van de glechts twee verdiepingen hooge bijgebouwen» die den „Stallhof”” omringen, bevat de voorste vleugel woningen der pofhouding EP van het Aienstpersoneel. pe andere
+offices » keukens en7 Van de slechts twee verdiepingen hooge bijgebouwen» die den „Stallhof”” omringen, bevat de voorste vleugel woningen der pofhouding EP van het Aienstpersoneel. pe andere
 
 kleine voor rijpaarden en een groote voor kootspaarden) en voorts goor Arie goetshuizen ingenomen.» terwijl de verdiepingen daarboven ook gedeeltelijk tot gndergeschikte Aienstwoninger zijn
 
@@ -2146,7 +2150,7 @@ slaat de hoogte van beide povenverdiepingen-
 
 Fig. 2° geeft de verdeeling der poofdverdieping en Fig. 2 die der penedenverdiepins van het „Pp. alais ducal’ te Brussel, 182326 door architect van der Straeten yoor den Prins van Oranje gebouwd. Het gebouw onderscheidt zich door eene bijzonder gorspronkelijke en in vele opzichten grootsche en doeltreffende distributie. Opmerkelk zijn vooral de vele en zeer ruime middelen van gemeenschap en verkeer:
 
-In de ponedenverdieping verdienen te dien opzichte, pehalve de zeer ruime vestibule in » midden, de twee statige, door portieken uitgebreide inritten de aandacht, die met de beide hoofdtrappen rechtstreeks jn verbinding staan. glechts weinige vertrekken dezer verdieping waren bestemd, on deel uit te maken der vorstelijke — woning; de voornaamste woonvertrekken bevatte veeleer de ECH ste bovenverdieping » waar povendien in zeer doelmatige schike king de ontvang: en feestzalen worden aangetroffen — waaronder de groote galerij (p) en de danszaal (h) de gerste plaats pekleeden. Op meesterlijke wijze gevonden js vooral de gemeenschap van de poofdzaal en VAL de aangrenzende salons met de beide hoofdtrap” pen en over deze met de twee doorritten. Â
+In de ponedenverdieping verdienen te dien opzichte, behalve de zeer ruime vestibule in » midden, de twee statige, door portieken uitgebreide inritten de aandacht, die met de beide hoofdtrappen rechtstreeks jn verbinding staan. slechts weinige vertrekken dezer verdieping waren bestemd, on deel uit te maken der vorstelijke — woning; de voornaamste woonvertrekken bevatte veeleer de ECH ste bovenverdieping » waar povendien in zeer doelmatige schike king de ontvang: en feestzalen worden aangetroffen — waaronder de groote galerij (p) en de danszaal (h) de gerste plaats pekleeden. Op meesterlijke wijze gevonden js vooral de gemeenschap van de poofdzaal en VAL de aangrenzende salons met de beide hoofdtrap” pen en over deze met de twee doorritten. Â
 
 Terwijl eene tweede verdieping de kamers bevat, die tot W
 
@@ -2188,7 +2192,7 @@ tegen paaksch oP ge buitenmuren gan te legger.
 
 3. De overblijvende ruimten, die niet tot regelmatige vormen terug te brengen zijn, gebruikt men voor 200 verre mogelijk voor gen aanleg VAL trappen er portalen, of voor puishoudelijke On andere vertrekken van ondergeschikten gard: keukens en pro visies, kleedkamers, boudoirs, privaten eD% waarvoor uit den aard hunner bestemming onregelmatige vormen poch uit eer. aesther tisch noeh uit een praktisch oogpunt bijzonder storend zijn:
 
-Volgens deze beginselen zijn in hoofdzaal al de platte-gronden” onzer plaat gamengesteld, waarvan Fig: 1 de povenverdieping voorstelt van een winkelhuis (met den ingang in de benedenvers dieping bij ©) en Fig. 2 die VAL gen hôtel te Parijs (met de ingang in de penedenverdieping bij 4)- Eveneens van framschen oorsprong zijn de beide opmerkelijke platte-gronden Fig. 42 D gb van een heerenh uis. Bijzonder jeerzaam is gok de eenvon
+Volgens deze beginselen zijn in hoofdzaal al de platte-gronden” onzer plaat samengesteld, waarvan Fig: 1 de povenverdieping voorstelt van een winkelhuis (met den ingang in de benedenvers dieping bij ©) en Fig. 2 die VAL gen hôtel te Parijs (met de ingang in de penedenverdieping bij 4)- Eveneens van framschen oorsprong zijn de beide opmerkelijke platte-gronden Fig. 42 D gb van een heerenh uis. Bijzonder jeerzaam is gok de eenvon
 
 WIRE aan een woonhuis fe Karlstù
 
@@ -2224,7 +2228,7 @@ mededeelen-
 
 Dat bij de uitvoering van gchoolgebouwen op de keuze van een gezonden en drogen pouwgrond in de eerste plaats de aandacht poet worden gevestigd, pehoeft zeker geen verder betoog. Het gebouw gehoort 200 veel mogelijk vrij te staan en gemakkelijk er veilig toegankelijk te zijn. Terwijl eene ligging te midden der woonplaatsen van de meerderheid der leerlingen zeen gewenscht js, moeten echter drukke straten en de nabijheid van werkplaatsen en andere inrichtingen nadeelig voor de gezondheid en belemmerend voor het onderwijs, volstrekt worden vermeden.
 
-Omtrent de meest gewenschte ligging van het schoolgebouw, en van de gchoolvertrekken ten opzichte van de windstreken loopen de inzichten tamelijk uiteen. Terwijl de ligging der leervertrekken op pet Noorden uit het oogpunt eener doeltreffende gelijkmatige verlichting zich aanbeveelt, wordt deze situatie W@r gens de kilheid en gomberheid van alle op het Noorden gelegen \ vertrekken door de meerderheid der deskundigen afgekeurd. De koesterende stralen der zon niet geheel willende missen, geven de meesten de voorkeur aan eene situatie, waarbij de gchoollokalen, althans voor een gedeelte van den dag, door de zon wor den beschenen pienovereenkomstig wordt eene ligging OP he Oosten — met de ochtendzon — doorgaans gls de meest SÛ : stige peschouwd, terwijl het Westen — met de avondzon wegens de te diep invallende zonnestralen over » algemeen WO afgekeurd. Aan de gituatie op het Zuiden wordt, ondanks groote hitte gedurende den zomertijd, door de meerderheid deskundigen in de tweede plaats de voorkeur gegeven 5.
+Omtrent de meest gewenschte ligging van het schoolgebouw, en van de gchoolvertrekken ten opzichte van de windstreken loopen de inzichten tamelijk uiteen. Terwijl de ligging der leervertrekken op pet Noorden uit het oogpunt eener doeltreffende gelijkmatige verlichting zich aanbeveelt, wordt deze situatie W@r gens de kilheid en gomberheid van alle op het Noorden gelegen \ vertrekken door de meerderheid der deskundigen afgekeurd. De koesterende stralen der zon niet geheel willende missen, geven de meesten de voorkeur aan eene situatie, waarbij de gchoollokalen, althans voor een gedeelte van den dag, door de zon wor den beschenen pienovereenkomstig wordt eene ligging OP he Oosten — met de ochtendzon — doorgaans gls de meest SÛ : stige beschouwd, terwijl het Westen — met de avondzon wegens de te diep invallende zonnestralen over » algemeen WO afgekeurd. Aan de gituatie op het Zuiden wordt, ondanks groote hitte gedurende den zomertijd, door de meerderheid deskundigen in de tweede plaats de voorkeur gegeven 5.
 
 In verreweg de meeste gevallen is men inmiddels, èn wat €
 
@@ -2252,13 +2256,13 @@ gnoemde koninld. besluit is voor de gangen eene breedte van ten minste ogte van 
 
 De trappen behooren piet anders gan van steen of van steen
 
-en iijzer te worden gamengesteld. Terwijl wenteltr appen en alle andere goorten van gewon
+en iijzer te worden samengesteld. Terwijl wenteltr appen en alle andere goorten van gewon
 
 pen im alle pouwverordeningen, op den gchoolbouw ber
 
 den trap trekking hebbende, worden afgekeurd en in de plaats daarvan
 
-rechte, steek- of pordestrapper worden voorgeschreven, eischen sommigen, dat iedere traparm gusschen twee muren opgesloten
+rechte, steek- of pordestrapper worden voorgeschreven, eischen sommigen, dat iedere traparm tusschen twee muren opgesloten
 
 1), terwijl anderen met het 008 OP het betere toezicht en het
 
@@ -2272,7 +2276,7 @@ en andere onderdeelen der ordonnantie of inrichting, op mamshoogte alle scherpe 
 
 te vermijden.
 
-Voor de preedte der trappeo stelde de Nederlandsche Commissie een rainie g M. en eischte als verdere bepalingen, dat de hoogte der optreden.
+Voor de breedte der trappeo stelde de Nederlandsche Commissie een rainie g M. en eischte als verdere bepalingen, dat de hoogte der optreden.
 
 piet minder Aan 0,14 en niet meer dan 0,17 M, zou bedragen, terwijl de aans
 
@@ -2588,7 +2592,7 @@ en aanwijzingen, over
 
 ook op de middelbare scholen toepasselijk.
 
-Doorgaans is pet aantal jeerlingen, die op purgerscholen en gym” pasiën in ééne klasse zijn vereenigd, geringer dan op de lagere scholen, zoodat een getal van 50—60 Jeerlingen. per kJasse als maximum mag worden peschouwd. Grootere klassen pleegt MD in het belang van het onderwijs in twee afdeelingen of zoogenaamde par
+Doorgaans is pet aantal jeerlingen, die op purgerscholen en gym” pasiën in ééne klasse zijn vereenigd, geringer dan op de lagere scholen, zoodat een getal van 50—60 Jeerlingen. per kJasse als maximum mag worden beschouwd. Grootere klassen pleegt MD in het belang van het onderwijs in twee afdeelingen of zoogenaamde par
 
 rallelklassen te splitsen: De afmetingen der gewone gchoolvertrek
 
@@ -2634,9 +2638,9 @@ Fig. 8, bladzijde 117.
 
 112
 
-De goekenzalen orden doorgaans ongeveer ter grootte van twee gewone gchoo}vertrekken aangelegd. “Wat de vereischte plaatsruimte betreft, MAS eene oppervlakte rn 20 Mig voor jederen Jeerling als gemiddelde maat worden peschouwd. Alle teekenzalen pehooren Van de noordzijde jicht te ontvangen: De lengte der tafels wordt VOOr een grooter gantal, 4-6 Jeerlingen berekend; hare breedte verschilt tusschen 0,60 en 0,80 M.; de hoogte tusgchen 0,70 en 0,85 M. Tot plaatsing dor voorbeelden moeten de tafels langs den achterkant van 0,5 M-. hoog® leuningen voorzien zijn, gamengesteld git loodrechte ijzeren stijltjes en horizontale ronde staven of dwarsregels- De onderlinge afstand der tafels behoort natuurlijk 200 groot te zijn, dat achter de losse stoeltjes nog een smalle gans peschikbaar vlijft. Kasten tot het bergen van geekenplanken en andere tot het bewaren der voorbeelden maken verdere gnderdeelen van de inrichting dezer lokalen uit. pieistervoorbeelden en modellen worden doelmatig langs de muren geplaatst; zij bieden, in verband met groote wandplaten, het meest geschikte pmiddel aan tot opluistering der zalen. De gymnastiekzalen worden nu eens in het schoolgebouw zelf aangelegd en dan weder worden 2e als op zich zelf staande gebouwen in de nabijheid der school uitgevoerd. Deze laatste handelwijze verdient de voorkeur. wat de grootte betreft, is vOOE jederen leerling of gymnast eene oppervlakte van + 3,0 M?. noodig. In Pruisen geeft men aan gymnastiekzalen voor 50 leer Jingen : 15,7 M. Jengte en 9,5 M. breedte; VOOr 75 leerlingen: 20,4 M. Jengte en 1,0 M breedte; VOOY 100 leerlingen: 22,0 M. Jengt en 12,0 M. diepte, terwijl de hoogte voor allen 5,7 M. moet
+De goekenzalen orden doorgaans ongeveer ter grootte van twee gewone gchoo}vertrekken aangelegd. “Wat de vereischte plaatsruimte betreft, MAS eene oppervlakte rn 20 Mig voor jederen Jeerling als gemiddelde maat worden beschouwd. Alle teekenzalen pehooren Van de noordzijde jicht te ontvangen: De lengte der tafels wordt VOOr een grooter gantal, 4-6 Jeerlingen berekend; hare breedte verschilt tusschen 0,60 en 0,80 M.; de hoogte tusgchen 0,70 en 0,85 M. Tot plaatsing dor voorbeelden moeten de tafels langs den achterkant van 0,5 M-. hoog® leuningen voorzien zijn, samengesteld git loodrechte ijzeren stijltjes en horizontale ronde staven of dwarsregels- De onderlinge afstand der tafels behoort natuurlijk 200 groot te zijn, dat achter de losse stoeltjes nog een smalle gans peschikbaar vlijft. Kasten tot het bergen van geekenplanken en andere tot het bewaren der voorbeelden maken verdere gnderdeelen van de inrichting dezer lokalen uit. pieistervoorbeelden en modellen worden doelmatig langs de muren geplaatst; zij bieden, in verband met groote wandplaten, het meest geschikte pmiddel aan tot opluistering der zalen. De gymnastiekzalen worden nu eens in het schoolgebouw zelf aangelegd en dan weder worden 2e als op zich zelf staande gebouwen in de nabijheid der school uitgevoerd. Deze laatste handelwijze verdient de voorkeur. wat de grootte betreft, is vOOE jederen leerling of gymnast eene oppervlakte van + 3,0 M?. noodig. In Pruisen geeft men aan gymnastiekzalen voor 50 leer Jingen : 15,7 M. lengte en 9,5 M. breedte; VOOr 75 leerlingen: 20,4 M. lengte en 1,0 M breedte; VOOY 100 leerlingen: 22,0 M. Jengt en 12,0 M. diepte, terwijl de hoogte voor allen 5,7 M. moet
 
-bedragen )- Elke gymnastiekzaal pehoort van een voorportaal, van eene kleedkamer (groot £ 20 M?) en, bij eene eenigszins geïsoleerde ligging, natuurlijk ook van privaten en urinoirs voorzien te zjn; wen
+bedragen )- Elke gymnastiekzaal behoort van een voorportaal, van eene kleedkamer (groot £ 20 M?) en, bij eene eenigszins geïsoleerde ligging, natuurlijk ook van privaten en urinoirs voorzien te zjn; wen
 
 1 In Beieren, Oostenrijk en Zwitserland ook aan alle lagere scholen in de a
 
@@ -2818,7 +2822,7 @@ er belangwekkende en opmerkelijke planverdeeling wijzen e-gronden Fig. 24 en 2% 
 
 118
 
-Andreaneum te pgildesheim 1, De pmoeielijkheden, welke git de plaatsing der aula in pet midden van het gebouw somtijds, met het 008 OP de vereischte plaatsruimte voor en de doeltreffende inrichting van de hoofdtrap, voortvloeien, zijn hier door den aanleg van twee trappen ter weerszijden van vestibule en aula weggenomen. Deze moeïelijkheden doen zich voornamelijk dan voor, Wanneer aan de gula zeer groote afmetingen moeten worden gegeven. Hier is overigens de aanleg van twee trappen ook nog daardoor gemotiveerd, gat het gebouw voor twee, in vele opzichten OP zichzelf staande, instellingen js ingericht: voor een gymnasium en eene roaalschool. Met gitzondering van gommige gemeen” schappelijke Jokaten, 18 jeder dezer peide instellingen in een der beide vleugels afzonderlijk gehuisvest.
+Andreaneum te pgildesheim 1, De pmoeielijkheden, welke git de plaatsing der aula in pet midden van het gebouw somtijds, met het 008 OP de vereischte plaatsruimte voor en de doeltreffende inrichting van de hoofdtrap, voortvloeien, zijn hier door den aanleg van twee trappen ter weerszijden van vestibule en aula weggenomen. Deze moeïelijkheden doen zich voornamelijk dan voor, Wanneer aan de gula zeer groote afmetingen moeten worden gegeven. Hier is overigens de aanleg van twee trappen ook nog daardoor gemotiveerd, gat het gebouw voor twee, in vele opzichten OP zichzelf staande, instellingen js ingericht: voor een gymnasium en eene roaalschool. Met gitzondering van gommige gemeen” schappelijke Jokaten, 18 jeder dezer beide instellingen in een der beide vleugels afzonderlijk gehuisvest.
 
 Behalve het 2,34 M. hooge souterrein heeft het gebouw drie verdiepingen, alle 4,09 M. hoog: Terwijl VOOr de gymnastiekzaal en de privaten achter de speelplaats afzonderlijke gebouwen zijn opgericht, bevat het poofdgebouw a schoollokalen : elf leerzalen yoor 50 en zeven voor 40 leerlingen; bovendien eene collegezaal voor natuurkunde, eene zaal voor verzamelingen (w), eene teekenzaal voor 48 jeerlingen, eene bibliotheek, eene kamer voor den directeur en twee voor de leeraren, eene vergaderzaal, en eindelijk een aula voor 500 personen met muziek- en orgelgalerij voor Ons geveer 80 zangers. De woning VAL den concierge (& bÙ) isinde, penedenverdieping zeer doeltreffend achter de vestibule, tegenoven de ingangen, geplaatst. Poor de corridors in beide vleugels op de westzijde te plaatsen, hebben de meeste schoolvertre ken licht uit het Oosten; de overige liggen aan de zaidzij Beide inrichtingen bevatten 830 leerlingen; in de schoolzalen # yoor iederen jeerling eene oppervlakte van 0,98—1,25 M. beschik baar en een Jichamelijke jnhoud van 45,15 MS
 
@@ -2862,7 +2866,7 @@ Onder de algemeen? eischen, welke aan deze gebouwen moeten worden gesteld, gtaat
 
 worden verloren.
 
-Wat den grondvorm en de planverdeeling betreft, kunnen de meeste der bestaande musea in _hoofdtrekken tot twee stelsels worden teruggebracht. Volgens het eene pebben de gebouwen geene binnenplaatsen, volgens het weede daarentegen wel. Terwijl bij het gerstvermelde type de tentoonstellingslokalen onmiddellijk achter en naast elkander kunnen worden gerangschikt en, behalve vestibule of voorzaal en hoofdtrap, geen gangen of andere ruimten van communicatie noodig en gebruikelijk zijn, is in dat geval de indeeling bijzonder gemakkelijk en bekmopt; te meer omdat voor
+Wat den grondvorm en de planverdeeling betreft, kunnen de meeste der bestaande musea in _hoofdtrekken tot twee stelsels worden teruggebracht. Volgens het eene hebben de gebouwen geene binnenplaatsen, volgens het weede daarentegen wel. Terwijl bij het gerstvermelde type de tentoonstellingslokalen onmiddellijk achter en naast elkander kunnen worden gerangschikt en, behalve vestibule of voorzaal en hoofdtrap, geen gangen of andere ruimten van communicatie noodig en gebruikelijk zijn, is in dat geval de indeeling bijzonder gemakkelijk en bekmopt; te meer omdat voor
 
 1 Het woord is afkomstig van het grieksche „Museion”: eigenlijk 8 aan de muzen gewijd cord, hetzij een bosch, een tempel of eene andere ruimte. Het voor paamste gebouw der oudheid, dat dezen naam droeg, was een aan de muzen gewijd tempel te Alexandrië, eene schepping vaa Ptolomeus Philadelpbus, die een def gitmaakte van het koninklijke paleis. Hij bevatte ruime zalen en hallen ten behoes van geleerden, die zich daar aan wetenschappelijke studie en arbeid, met gebruiken
 
@@ -2904,7 +2908,7 @@ Eene der eerste el meest typische pmuseumgebouwen voor schilderijen is de door K
 
 bovenverdieping (links) geven IJ).
 
-Het gebouw beslaat een zeer Jangwerpigen rechthoek, aan de peide uiteinden ger weerszijden door uitspringende vleugels uitge preid. De beide lange fronten zijn naar pet Noorden en het Zuiden gericht. Van zijne beide verdiepingen js de bovenste uitsluitend voor schilderijen bestemd. In de penedenverdieping bevinden zich verschillende andere verzamelingen, waaronder het prenten kabinet en de beroemde verzameling van antieke vazen, de belangrijkste zijn; bovendien bevat deze verdieping eene kopieer. zaal, lokalen voor de gdministratie, bergplaatsen, magazijnen ens. Uit gebrek aan Jicht is een groot gedeelte der penedenverdieping
+Het gebouw beslaat een zeer Jangwerpigen rechthoek, aan de beide uiteinden ger weerszijden door uitspringende vleugels uitge preid. De beide lange fronten zijn naar pet Noorden en het Zuiden gericht. Van zijne beide verdiepingen js de bovenste uitsluitend voor schilderijen bestemd. In de penedenverdieping bevinden zich verschillende andere verzamelingen, waaronder het prenten kabinet en de beroemde verzameling van antieke vazen, de belangrijkste zijn; bovendien bevat deze verdieping eene kopieer. zaal, lokalen voor de gdministratie, bergplaatsen, magazijnen ens. Uit gebrek aan Jicht is een groot gedeelte der penedenverdieping
 
 Rio 4. plaat XxX geeft eene Awarsdoorsnede over het midden van het museu
 
@@ -2988,9 +2992,9 @@ scheiden helften verdeeld door den doorrit (cc), die volgens
 
 126
 
-het bouwprogramma voor eene gtraat moest worden aangelegd, welke midden door het gebouw loopt. De doorrit is overwelfd en door pijlers in drie panden verdeeld, waarvan pet middelste voor rijtuigen en de beide uiterste voor voetgangers zijn pestemd. Deze eigenaardige omstandigheid gaf gok tot den aanleg vat twee hoofdtrapper aanleiding, die, wederzijds van den doorrit, M den voorgevel — welke op pet Noorden gelegen jg — worden aan” getroffen. Beide hoofdtrappen Jeiden naat de groote voorzaal der povenverdieping » die, bij eene Jengte van 40 M. en eené diepte 11,5 Ms et geheele front van den middenbouw inneemt en haar voornaamst gieraad aan vijf groote ramen met gebrandschilderd glas ontleent. In pet midden dezer voorzaal is de toegang tot de „e eregalerij”, die boven den doorrit js gelegen en aan weerszijden vier loges voor schilderijen bevat. Aan pet einde dezer galerij bevindt zich de „Rembrandtraal’, die 14,5 M. breed en 20 M. lang de geheele breedte van den middenvleugel beslaat.
+het bouwprogramma voor eene gtraat moest worden aangelegd, welke midden door het gebouw loopt. De doorrit is overwelfd en door pijlers in drie panden verdeeld, waarvan pet middelste voor rijtuigen en de beide uiterste voor voetgangers zijn pestemd. Deze eigenaardige omstandigheid gaf gok tot den aanleg vat twee hoofdtrapper aanleiding, die, wederzijds van den doorrit, M den voorgevel — welke op pet Noorden gelegen jg — worden aan” getroffen. Beide hoofdtrappen Jeiden naat de groote voorzaal der povenverdieping » die, bij eene lengte van 40 M. en eené diepte 11,5 Ms et geheele front van den middenbouw inneemt en haar voornaamst gieraad aan vijf groote ramen met gebrandschilderd glas ontleent. In pet midden dezer voorzaal is de toegang tot de „e eregalerij”, die boven den doorrit js gelegen en aan weerszijden vier loges voor schilderijen bevat. Aan pet einde dezer galerij bevindt zich de „Rembrandtraal’, die 14,5 M. breed en 20 M. lang de geheele breedte van den middenvleugel beslaat.
 
-Ook de overige zalen der bovenverdieping worden nagenoeg alle door de schilderjenverzameling ingenomen. Met uitzondering der kleine kabinetten in het front van het gebouw, die voor kleine schilderstukken pestemd zijn, pebben alle gchilderijenzalen bovenlicht. Eindelijk zijn in het gebouw de Rijksschool voor kunstnijverheid — op de derde verdieping van den westelijken zijvleugel — en de Normaalschool voor toeken erm Zen op dezelfde verdieping van den oostelijken zijvleugel — gevestigd. Pen in den achtergevel uitgebouwde vleugel bevat eene twee verdiepingen hooge zaal (u) voor de aan beide, instellingen gemeene bibliotheek. Behalve de verwarmingstoestellen en zeer uitgebreide werkplaatsen, bergplaatsen, magazijnen, bevat het souterrein de woning van den concierge: Voor de woning van den directeur js aan den zuid-Oosthoek een afzonderlijk gebouw
+Ook de overige zalen der bovenverdieping worden nagenoeg alle door de schilderjenverzameling ingenomen. Met uitzondering der kleine kabinetten in het front van het gebouw, die voor kleine schilderstukken pestemd zijn, hebben alle gchilderijenzalen bovenlicht. Eindelijk zijn in het gebouw de Rijksschool voor kunstnijverheid — op de derde verdieping van den westelijken zijvleugel — en de Normaalschool voor toeken erm Zen op dezelfde verdieping van den oostelijken zijvleugel — gevestigd. Pen in den achtergevel uitgebouwde vleugel bevat eene twee verdiepingen hooge zaal (u) voor de aan beide, instellingen gemeene bibliotheek. Behalve de verwarmingstoestellen en zeer uitgebreide werkplaatsen, bergplaatsen, magazijnen, bevat het souterrein de woning van den concierge: Voor de woning van den directeur js aan den zuid-Oosthoek een afzonderlijk gebouw
 
 opgericht.
 
@@ -3114,13 +3118,13 @@ te bepalen, en die met eenige wijzigingen voor de bovenlichtzalen van het museum
 
 kapspanten ondersteund, die tevens het plafondlicht mno dragen, dat met matglas jg bezet, en eenigszins grooter js dan de
 
-opening in het plafond. De laatste beslaat 4 M. in de preedte bij-
+opening in het plafond. De laatste beslaat 4 M. in de breedte bij-
 
 11,72 in de lengte:
 
-In Fig. 6% geven wij de Avvarsdoorsnede eener tentoonstelling zaal voor schilderijen van het Rijksmusel te Amsterdam, die in hoofdzaak volgens de poyen omschreven theorie is aangelegd. A wijst pet laagste EM B het hoogste punt AAN, waarop de schilderijen geplaatst worden. Daar de lijnen ACD en AEF 200 goed als recht zijn; zullen ook hier de jichtbundels over den ganschen afstand AB ongeveer gelijk zijn. Teneinde het zonlicht te breken, zijn de dakramen met geribd engelsch glas bezet, terwijl het plafondlicht uit matglas pestaat. De grootte der Jichtopening beslaat meer dan & van het grondvlaks der zaal. De Rembrandtzaal van petzelfde museum, waarvan wij in Fig. 1 den platte-grond en in Fig. 71° de doorsnede over ey mededelen, js op de ons bekende manier van noorderlicht voorzien })- Het plafondlicht beslaat ongeveer de helft van de oppervlakte der zaal.
+In Fig. 6% geven wij de Avvarsdoorsnede eener tentoonstelling zaal voor schilderijen van het Rijksmusel te Amsterdam, die in hoofdzaak volgens de poyen omschreven theorie is aangelegd. A wijst pet laagste EM B het hoogste punt AAN, waarop de schilderijen geplaatst worden. Daar de lijnen ACD en AEF 200 goed als recht zijn; zullen ook hier de jichtbundels over den ganschen afstand AB ongeveer gelijk zijn. Teneinde het zonlicht te breken, zijn de dakramen met geribd engelsch glas bezet, terwijl het plafondlicht uit matglas bestaat. De grootte der Jichtopening beslaat meer dan & van het grondvlaks der zaal. De Rembrandtzaal van petzelfde museum, waarvan wij in Fig. 1 den platte-grond en in Fig. 71° de doorsnede over ey mededelen, js op de ons bekende manier van noorderlicht voorzien })- Het plafondlicht beslaat ongeveer de helft van de oppervlakte der zaal.
 
-Bij kleine kabinetten, die doorgaans met zijlicht worden ingericht, js het verkieslijk en gebruikelijk de tusschenmuren of dwarsr gchotten aan peide zijden eenigszins schuin aan te leggen, zoodat de schilderijen niet evenwijdig aan de invallende Jichtstralen zijn geplaatst, maar door deze onder een zekere pelling worden getroffen. Volgens Fig. 60 zijn dien overeenkomstig de gchilderijenkabinetter
+Bij kleine kabinetten, die doorgaans met zijlicht worden ingericht, js het verkieslijk en gebruikelijk de tusschenmuren of dwarsr gchotten aan beide zijden eenigszins schuin aan te leggen, zoodat de schilderijen niet evenwijdig aan de invallende Jichtstralen zijn geplaatst, maar door deze onder een zekere pelling worden getroffen. Volgens Fig. 60 zijn dien overeenkomstig de gchilderijenkabinetter
 
 van het oude Museum. te Berlijn ingericht. Teneinde VOOr zulke
 
@@ -3186,9 +3190,9 @@ gameengesloten en onafgebroken geheel vormen. Alle zalen zijn overwelfd en hetzi
 
 de hoofdtrap onmiddellijk aansluit. Voor ge bibliotheek en eenige andere verzamelingen (het prentenkabinet, de kabinetten voor jeunstgeschiedenis en natuurlijke historie) is eene reeks van betrekkelijk smalle en zeer langwerpige zalen, alle met zijlicht, in de beide verdiepingen der zijvleugels ingericht. Voor de plaatsing der boeken is het zoogenaamde magazijnstelsel” 1 toegepast Dientengevolge zijn de overdwars geplaatste dubbele boekenrekken — van 48 tot as — OP afstanden van 2,1,M. naast elkander gerangschikt, terwijl de 5,5 en 6,2 M. hooge zalen door een roosterwerk van ijzeren platen, die op de boekenrekken steunen, in twee verdiepingen zijn verdeeld, waardoor het gebruik van ladders wordt vermeden. Volgens de bij andere bibliotheken opgedane ondervinding werd de vereischte plaatsruimte „00 berekend, dat voor telkens 100 poekdeelen eene oppervlakte van 1 M? beschikbaar werd gesteld; voor de statistische berekeningen is VOOr elk boekdeel cen gewicht van ‚ KG. aangenomen De 3,5 M- hooge sokkelverdieping bevat de doublettenverzameling; de boekbinderij, een woning voor den concierge en. eindelijk de privaten en stoolkplaatsen.
 
-Onze beide laatste planteekeningen eindelijk, hebben op Bär gourwetenschappelik? verzamelingen betrekking: Behalve goede verlichting» veilige berging en doeltreffende tentoon” stelling der voorwerpen en preparaten, pehoort tot de hoofdvereischten van deze musea, dat de opstelling der verzameling met de minste uimtoverkwisting mogelijk zij. Op de vervulling der beide Jaatste gischen oefenen, pehalve de vorm en distributie
+Onze beide laatste planteekeningen eindelijk, hebben op Bär gourwetenschappelik? verzamelingen betrekking: Behalve goede verlichting» veilige berging en doeltreffende tentoon” stelling der voorwerpen en preparaten, behoort tot de hoofdvereischten van deze musea, dat de opstelling der verzameling met de minste uimtoverkwisting mogelijk zij. Op de vervulling der beide Jaatste gischen oefenen, behalve de vorm en distributie
 
-1 Vroeger bestonden de bibliotheken vrij algemeen git reeksen van gewone ver trekken of zalen met zijlicht, waarin boekenrekken alleen langs de muren waren opgesteld. Slechte bij uitzondering, of wanneer men van twee zijden licht had, werden ook in het midden der zalen boekenstellen geplaatst. In de soms zeer hooge vertrekken konden de bovenste boekenrijen alleen zeer bezwaarlijk door middel van ladders worden bereikt. De eerste verbetering, die vooral bij groote bibliotheken werd inge voerd, bestond daarin, dat Jangs de muren oP afstanden van tE 2,5 M. ijzeren galerijen worden angebracht, die door kleine (rappen toegankelijk vorden genoa,
+1 Vroeger bestonden de bibliotheken vrij algemeen git reeksen van gewone ver trekken of zalen met zijlicht, waarin boekenrekken alleen langs de muren waren opgesteld. Slechte bij uitzondering, of wanneer men van twee zijden licht had, werden ook in het midden der zalen boekenstellen geplaatst. In de soms zeer hooge vertrekken konden de bovenste boekenrijen alleen zeer bezwaarlijk door middel van ladders worden bereikt. De eerste verbetering, die vooral bij groote bibliotheken werd inge voerd, bestond daarin, dat langs de muren oP afstanden van tE 2,5 M. ijzeren galerijen worden angebracht, die door kleine (rappen toegankelijk vorden genoa,
 
 zoodat het gebruik van ladders overbodig werd. De nieuwste methode van opstelling der boeken is die van ket voe „magazi n-systeem”, volgens petwelk groote en zeer hooge bovenlichtzalen d
 
@@ -3376,7 +3380,7 @@ oowel te Leiden als te Amsterdam zijn er nog verschillende bouwen voor het unive
 
 heid, der geneeskunde, der wis- en natuurkunde eu der fraaie en bespiegelende wijsbegeerte.
 
-niek (van het grieksche woord kline, het bed, afgeleid) beteekent het onderhet ziekbed gegeven.
+niek (van het grieksche woord kline, het bed, afgeleid) beteekent het onder het ziekbed gegeven.
 
 ## 078L · E. Gugel Vormenleer beschrijving-077.png · links
 
@@ -3524,7 +3528,7 @@ zalen zijn voor 1000 (de groote gula, boven de vestibule, % gelegen), voor 500 e
 
 plaatsen, bergplaatsen en depôts-
 
-In de gecombineerde platte-gronden Fig. 3% (benedenverdieping) E one (bovenverdieping) geven wij de distributie van het collegegebouw fo Straatsburg, volgens het bekroonde ontwerp van prof. “Warth te Karlsruhe. Dit oorspronkelijke plan van het in 1884 ingewijde gebouw heeft gedurende de uitvoering slechts zeer ondergeschikte wijzigingen ondergaan. Het monument ligt Ì pet centrum der overige, door onS vroeger genoemde, universiteit gebouwen van meer bijzondere pestemming; alle te zamen vorm gene enkele, als is het ook niet volkomen harmonische groep Dil indrukwekkende bouwwerken: De planverdeeling van het gebo dat in hoofdzaak uit drie vleugels pestaat, waarvan ieder @
+In de gecombineerde platte-gronden Fig. 3% (benedenverdieping) E one (bovenverdieping) geven wij de distributie van het collegegebouw fo Straatsburg, volgens het bekroonde ontwerp van prof. “Warth te Karlsruhe. Dit oorspronkelijke plan van het in 1884 ingewijde gebouw heeft gedurende de uitvoering slechts zeer ondergeschikte wijzigingen ondergaan. Het monument ligt Ì pet centrum der overige, door onS vroeger genoemde, universiteit gebouwen van meer bijzondere pestemming; alle te zamen vorm gene enkele, als is het ook niet volkomen harmonische groep Dil indrukwekkende bouwwerken: De planverdeeling van het gebo dat in hoofdzaak uit drie vleugels bestaat, waarvan ieder @
 
 1 Deze vereeniging der gezamenlijke inrichtingen voor het universitaire onder
 
@@ -3608,7 +3612,7 @@ pe in het gebouw EN
 
 een gmanuensis in de kunde, een portier van de straat toegan
 
-glechts door eene enk
+slechts door eene enk
 
 gewoonlijk gesloten Zuiden te liggen
 
@@ -3658,7 +3662,7 @@ teekenzalen © oor de verzäs
 
 e steunpunten voor
 
-tsen in de collegezalen pehoort 0,60 M., g, 0,85 ML. te bedragen; de tafels of hoogstens voor 3 à + hoorders in te ‚ tusschen de panken bedrage 0,60 Ms gren 0,80 M. en die der gangen 1,6 M. \ den werkmuu
+tsen in de collegezalen behoort 0,60 M., g, 0,85 ML. te bedragen; de tafels of hoogstens voor 3 à + hoorders in te ‚ tusschen de panken bedrage 0,60 Ms gren 0,80 M. en die der gangen 1,6 M. \ den werkmuu
 
 der gange gs de buitenm liggende binnenmuren a der eerste bank van
 
@@ -3808,7 +3812,7 @@ die tot nu toe voor hooger
 
 De meest grootsche inrichting »
 
-technisch onderwijs pestaat, is de VOO gechnisehe Hoogeschool te Berlijn, waarvan Fig. } onzen
+technisch onderwijs bestaat, is de VOO gechnisehe Hoogeschool te Berlijn, waarvan Fig. } onzen
 
 plaat de distributie der penedenverdieping aan wijst. Het gebouw, door professor Luca 9,3 millioen marken be-
 
@@ -3894,7 +3898,7 @@ Schauspielhaus te Berlijn 32,9 | 140 \12,8 Singakademie » ‚7 32,4 | 12,6 \9,8
 
 Gebouw van den Rijksdag ge Berlijn 28,0 |220 15,0 gittingzaal. Raadhuis te Berlijn 31,4 pra 22,6 (Feestzaal. Palmgarten te Frankfort 32,0 | 21,3 [ies | » » Polytechnicum ge Munchen 171,5 | 10,2 10,6 (Aula. 5 5 Dresden. 207 (12,5 | 15 | 2 Architeeten-Verein te Berlijn 18,21) 15,1 8,5 zittingzaal. Aardrijkskundig Genootschap te Parijs) 16,5 13,0 | 80 3) a Hôtel '„Kaïserhof” te Berlijn 32,0 14,0 9,0 Betzaal. vrankturter Hof te Frankfort 23,0 18,0 8,5 |» » Grand Hotel te Weenen 20,2 (2 67 |» »
 
-Wat de CO nstructie der zolderingen en kappen betreft, is het begrijpelijk, dat de vroeger voor groote spanningen algemeen gebruikelijke poutconstructiën — hang: eP gchoorwerken — nu hoe langer 200 meer door ijzerconstructiën worden vervangen: \ Onder de punten, die bij het projecteeren van concertgebouwen steeds, en in de eerste plaats, in nauwkeurige overweging moet® worden genomen, staat de vraag, of de zaal in de benede verdieping of wel op eene povenverdiepins peter geplaa zal zijn, geheel op den voorgrond. Verdient reeds voor het ge mâ! van het publiek de plaatsing van de zaal in de penedenverdiep! de voorkeur, gok met het 008 op de meerdere veiligheid brand of amdere mogelijke catastrophen moet deze distributie algemeen gls de meest wenschelijke worden peschouwd. i
+Wat de CO nstructie der zolderingen en kappen betreft, is het begrijpelijk, dat de vroeger voor groote spanningen algemeen gebruikelijke poutconstructiën — hang: eP gchoorwerken — nu hoe langer 200 meer door ijzerconstructiën worden vervangen: \ Onder de punten, die bij het projecteeren van concertgebouwen steeds, en in de eerste plaats, in nauwkeurige overweging moet® worden genomen, staat de vraag, of de zaal in de benede verdieping of wel op eene povenverdiepins peter geplaa zal zijn, geheel op den voorgrond. Verdient reeds voor het ge mâ! van het publiek de plaatsing van de zaal in de penedenverdiep! de voorkeur, gok met het 008 op de meerdere veiligheid brand of amdere mogelijke catastrophen moet deze distributie algemeen gls de meest wenschelijke worden beschouwd. i
 
 ## 086R · E. Gugel Vormenleer beschrijving-085.png · rechts
 
@@ -4244,13 +4248,13 @@ Onder de vele grondvormer, die zich in de verschillende tijdperken voor de chris
 
 De meest gewone grondvorm js die van het latijnsche kruis,
 
-die daardoor ontstaat, dat fusschen koor en hoofdschip — ook langschip geheeten — een transept of dwarsschip wordt aange-
+die daardoor ontstaat, dat tusschen koor en hoofdschip — ook langschip geheeten — een transept of dwarsschip wordt aange-
 
 bracht (Fig 1° en. 2e).
 
 Het latijnsche kruis — met een langen en drie korte armen —
 
-verandert in het grieksche of pyzantijnsehe kruis, wanneer glle vier kruisarmen gelijk worden van Jengte (Fig. 4 en 7). Andere zeer gewilde grondvormen zijn de cirkel en de achthoek. De meest bevoorrechte plaats voor de torens is het front der kerk, hetzij dat een toren in ’t midden, of twee torens ter weerszijden van den ingang worden aangebracht. Terwijl enkele torens ook met, bijzondere voorkeur boven de kruising der schepen worden geplaatst (Fig. 14), komt het meer zeldzaam voor, dat de toren, zooals in Fig Gat, boven het koor wordt opgetrokken. In pavolging van een in Italië en Engeland van guds meer algemeen voorkomend gebruik, wordt eindelijk jn moderne kerken aan den toren gok somtijds in een der zijgevels zijne standplaats aangewezen. Terwijl men in Engeland gok dan den toren met het kerkgebouw in onmiddellijk verband pleegt te brengen, bleef het in Italië ger woonte, den toren naast de kerk en daarvan gescheiden als een
+verandert in het grieksche of pyzantijnsehe kruis, wanneer glle vier kruisarmen gelijk worden van lengte (Fig. 4 en 7). Andere zeer gewilde grondvormen zijn de cirkel en de achthoek. De meest bevoorrechte plaats voor de torens is het front der kerk, hetzij dat een toren in ’t midden, of twee torens ter weerszijden van den ingang worden aangebracht. Terwijl enkele torens ook met, bijzondere voorkeur boven de kruising der schepen worden geplaatst (Fig. 14), komt het meer zeldzaam voor, dat de toren, zooals in Fig Gat, boven het koor wordt opgetrokken. In pavolging van een in Italië en Engeland van guds meer algemeen voorkomend gebruik, wordt eindelijk jn moderne kerken aan den toren gok somtijds in een der zijgevels zijne standplaats aangewezen. Terwijl men in Engeland gok dan den toren met het kerkgebouw in onmiddellijk verband pleegt te brengen, bleef het in Italië ger woonte, den toren naast de kerk en daarvan gescheiden als een
 
 op zich zelfstaand bouwwerk op te richten. L
 
@@ -4288,7 +4292,7 @@ vereischt £).
 
 Terwijl galerijen in katholieke erken slechts bij uitzondering voorkomen, worden Ze in protestantsche kerken in den regel aangetroffen. Eenerzijds pestaan daarvoor redenen van zuinigheid en ten andere is men daardoor in de gelegenheid, meer zitplaatsen in de nabijheid van den predikstoel aan te brengen Bij den aanleg daarvan behoort er OP te worden gelet, dat zoowel de zitplaatsen onder de galerijen als die op de galerijen het uitzicht aanbieden op den predikstoel. Met het 008 hierop worden de zitbanken OP de galerijen schuins oploopend of trapsgewijze aangelegd. De hoogte der galerijen bedraagt zelden minder dan # 2,15 M. Orgelgalerijen worden veel hooger dan de overige aangelegd. Meerdere galerijen boven elkander te plaatsen js even ondoelmatig als onvoegzaam.
 
-pe overdekking der kerkruimte geschiedt in den regel door middel van steenen gewelven, door geheel of gedeeltelijk open en zichtbare kappen, of door houten balken- of caissonzolderingen; ook houten gewelven vinden in onzen tijd wederom veelvuldige toepassing: Geplafoneerde zolderingen zijn, 2067 terecht, weinig gebruikelijk; zij zijn met de waardigheid van het gebouw evenzeer in strijd als met het degelijke en. monumentale karakter, dat aan kerken pehoort eigen te zijn. Onder de verschillende soorten van gewelven zijn de langwerpige en vierkante kruisgewelven het meest gebruikelijk. Tegen den zijdelingschen druk worden de buitenmuren OP afstanden, die door de preedte der gewelfvakken (der travéeën) worden aangewezen, met contre forten verzwaard, die gewoonlijk buiten, somtijds ook van pinnen worden aangebracht. Groote gewelfde kerken worden door zuilen of pijlers doorgaans in arie beuken verdeeld, waarbij aal
+pe overdekking der kerkruimte geschiedt in den regel door middel van steenen gewelven, door geheel of gedeeltelijk open en zichtbare kappen, of door houten balken- of caissonzolderingen; ook houten gewelven vinden in onzen tijd wederom veelvuldige toepassing: Geplafoneerde zolderingen zijn, 2067 terecht, weinig gebruikelijk; zij zijn met de waardigheid van het gebouw evenzeer in strijd als met het degelijke en. monumentale karakter, dat aan kerken behoort eigen te zijn. Onder de verschillende soorten van gewelven zijn de langwerpige en vierkante kruisgewelven het meest gebruikelijk. Tegen den zijdelingschen druk worden de buitenmuren OP afstanden, die door de breedte der gewelfvakken (der travéeën) worden aangewezen, met contre forten verzwaard, die gewoonlijk buiten, somtijds ook van pinnen worden aangebracht. Groote gewelfde kerken worden door zuilen of pijlers doorgaans in arie beuken verdeeld, waarbij aal
 
 1 Het vereischte aantal plaatsen, p,‚ voor eene gemeente, wier zielental s is, wordt in Pruisen door de formule bepaald: PTS @&— 1 XD z=ij® welke formule op de veronderstelling berust, dat 35 volgens hun jeeftijd als kerkbezoekers in aans merking komen; dat PDC wegens ziekte en Ls wegens huiselijke bezigheden
 
@@ -4322,7 +4326,7 @@ verdieping van den toren een portaal vormt (Fig- 2% 35). Aangezien aan deze zijd
 
 ten. worden.
 
-Zelfs bij zeer groote niet katholieke kerken bepaalt men zich tot een enkelen toren, die doorgaans in het front en in de hoofdas van het gebouw is geplaatst. De meest gebruikelijke grondvorm der torens js het kwadraat, dat veelal in de bovenste ver dieping in den achthoek overgaat. De torendaken (torenhelmen) hebben met weinig uitzonderingen de gedaante van steile pyramiden, zijn van steen, hout of ijzer gamengesteld en in de beide jaatste gevallen in den regel met leien afgedekt.
+Zelfs bij zeer groote niet katholieke kerken bepaalt men zich tot een enkelen toren, die doorgaans in het front en in de hoofdas van het gebouw is geplaatst. De meest gebruikelijke grondvorm der torens js het kwadraat, dat veelal in de bovenste ver dieping in den achthoek overgaat. De torendaken (torenhelmen) hebben met weinig uitzonderingen de gedaante van steile pyramiden, zijn van steen, hout of ijzer samengesteld en in de beide jaatste gevallen in den regel met leien afgedekt.
 
 De onderste torenverdieping is gewoonlijk gewelfd, waarbij het gewelf van gene opening VOOr het opheischen der klokken behoort voorzien te zijn. Terwijl de volgende verdieping meestal een ger geelte uitmaakt van de orgelgalerij, volgt dáárboven als voornaamste, verdieping het klokkenhuis of de klokkenkamer In tegen stelling met de andere torenverdieping, die slechts weinige on kleine vensters hebben, behoort het klokkenhuis uit den aard der zaak met vele en wijde vensteropeningen (bommel- of galmgaten) doorbroken te zijn, die, teneinde het geluid benedenwaarts te kaatsen, met groote jalousiën van metaal, lei of eikenhout worden gesloten.
 
@@ -4614,7 +4618,7 @@ de laatste van twee bedden of van cen tweeslaapsbed zijn ien. De afstanden der v
 
 188
 
-vertrekken gusschen 4,5 en 6,5 M. Steeds is men in grootere hôtels er op bedacht, de logeerkamers, zoowel ten aanzien harer afmetingen, als ten opzichte harer stoffeering, in verschillende groepen
+vertrekken tusschen 4,5 en 6,5 M. Steeds is men in grootere hôtels er op bedacht, de logeerkamers, zoowel ten aanzien harer afmetingen, als ten opzichte harer stoffeering, in verschillende groepen
 
 of klassen te verdeelen f).
 
@@ -4686,7 +4690,7 @@ Voor eene rijke stoffeering van de eettafel jg eone grootere breedte van 125 M. 
 
 buitengewone gevallen met tafels van 0,80 M. breedte, terwijl men met 0,60 M. breede zijgangen en 0,90 M. breede middengangen genoegen neemt.
 
-Wat de huishoudelijke vertrekken betreft, zijn, ber halve eene ruime en goede verlichte keuken, VOOr de bereiding der spijzen, ten minste nog eene spoelkeuken en eene aanrechtkamer noodig, welke ruimten onderlinge gemeenschap MOEten hebben. Beide keukens behooren bij grootere hôtels van voorvertrekken (offices) voorzien te zijn, waar de bedienden de spijzen in ontvangst nemen en het gebruikte tafelgereedschap afgeven. In meer uitgebreide inrichtingen komen hierbij nog afzonderlijke koffiekeukens, bakkerijen en dessertkamers en verschillende vertrekken voor meer ondergeschikte verrichtingen, en eindelijk afzonderlijke bewaarplaatsen (gervieskamers) voor zilver, voor porselein enz. Met de hoofd- of kookkeuken behooren de provisie voor vleesch, groenten en? en andere voorraadkamers eb eindelijk de kelders eene gemakkelijke verbinding te pebben. Behalve afzonderlijke wijn- en bierkelders is een ijskelder meestal onmisbaar, Bergplaatsen VOOr brandstoffen behooren zich in de nabijheid van de keukens en bergplaatsen voor ledige flesschen enz. in de nabijheid der wijnkelders te bevinden. In den regel zijn de keukens en bijbehoorende dienstvertrekken in een souterrein gelegen. Bene uitzondering hierop maakt veelal de koffiekeuken. Doelmatige gE — meenschap van het gouterrein met de eet- en restauratiezalen, of veeleer met de daaraan verbonden aanrecht- of buffetkamers, door gemakkelijke trappen, is alsdan — ook bij toepassing van lifts — EED hoofdvereischte. Afzonderlijke eetkamers voor de dienstboden vab pet hôtel en andere voor de dienstboden der vreemdelingen worden meestal mede in het souterrein geplaatst. De slaapkamers der
+Wat de huishoudelijke vertrekken betreft, zijn, ber halve eene ruime en goede verlichte keuken, VOOr de bereiding der spijzen, ten minste nog eene spoelkeuken en eene aanrechtkamer noodig, welke ruimten onderlinge gemeenschap MOEten hebben. Beide keukens behooren bij grootere hôtels van voorvertrekken (offices) voorzien te zijn, waar de bedienden de spijzen in ontvangst nemen en het gebruikte tafelgereedschap afgeven. In meer uitgebreide inrichtingen komen hierbij nog afzonderlijke koffiekeukens, bakkerijen en dessertkamers en verschillende vertrekken voor meer ondergeschikte verrichtingen, en eindelijk afzonderlijke bewaarplaatsen (gervieskamers) voor zilver, voor porselein enz. Met de hoofd- of kookkeuken behooren de provisie voor vleesch, groenten en? en andere voorraadkamers eb eindelijk de kelders eene gemakkelijke verbinding te hebben. Behalve afzonderlijke wijn- en bierkelders is een ijskelder meestal onmisbaar, Bergplaatsen VOOr brandstoffen behooren zich in de nabijheid van de keukens en bergplaatsen voor ledige flesschen enz. in de nabijheid der wijnkelders te bevinden. In den regel zijn de keukens en bijbehoorende dienstvertrekken in een souterrein gelegen. Bene uitzondering hierop maakt veelal de koffiekeuken. Doelmatige gE — meenschap van het gouterrein met de eet- en restauratiezalen, of veeleer met de daaraan verbonden aanrecht- of buffetkamers, door gemakkelijke trappen, is alsdan — ook bij toepassing van lifts — EED hoofdvereischte. Afzonderlijke eetkamers voor de dienstboden vab pet hôtel en andere voor de dienstboden der vreemdelingen worden meestal mede in het souterrein geplaatst. De slaapkamers der
 
 Petzaal tot restauratie- en ontbijtzaal ingericht.
 
@@ -4722,7 +4726,7 @@ de kleine gebouwen, die nauwelijks afzonderlijke toelichting ischen. De platte g
 
 192
 
-heid geschikt. Fig 4 heeft betrekking op een zoogenaamd „Champre-garnihôtel” volgens een ontwerp van Prof. L. Lange te München. Onze platte-grond stelt de planverdeeling voor van eene der povenverdiepingen, die even eenvoudig als beknopt is. In de penedenverdieping bevindt zich de ingang onder de trap, terwijl in dezelfde verdieping onder AA’, BB’ en CC’ de restauratie en overige uitspanningslokalen zijn gelegen. De voornaamste vertrek ken zijn in alle verdiepingen van it de vestibule ad toegankelijk. Op de vernuftig bedachte en voor de buiten- en binnenordonnantie zeer voordeelige groepeering der vensteropeningen in de vóór- en de beide zijgevels zij nog bijzonder de aandacht gevestigd. Evenals in Fig. 1 en 2, zijn ook hier de huishoudelijke vertrekken in een souterrein geplaatst, terwijl alle logeerkamers van de zoo geriefelijke en gewilde alkoven. zijn voorzien. TA mig. Ser? geven wij voorts de platte-gronden van de sokkel- of kelderverdieping (3), van de benedenverdieping (37) en van eene bovenverdieping (32) van het Strandhôtelte Diepp®: Met het oog OP de bijzondere ligging en bestemming van het gebouw, zijn alleen in den voorgevel en ip beide zijgevels logeerkar mers aangebracht, die alle uitzicht op de zee aanbieden. Voorts js het gebouw glechts eene kamer diep: eene distributie, die niet alleen zeer kostbaar, maar ook alleen op zomer-hôtels toepasselijke en raadzaam is. Terwijl voor het vrije en onbelemmerde genot der zeelucht in alle verdiepingen vóór de kamers breede terrassen Ì en galerijen zijn aangebracht, worden in den achtergevel van den middenbouw alleen trappen en corridors aangetroffen. De verdeeling der beneden verdieping » die geheel door eene reeks van prachtige zalen en salons — de eet- en restauratiezalen eenerzijds, de con versatiezalen, de biljartzaal en de leeszaal anderzijds — wordt ingenomen, is even fraai als doeltreffend. É Bijzondere toelichting vereischt ten slotte Fig. 5, voorstellende, pet rostauratiegebouw der „C uranstalt Gurnigelbad”, SAR ton Bern, Zwitserland. „Teneinde bij eene uitbrekende catastrophe niet alles op het spel te zetten „’ heeft men de oorspronkelijk in et hôtel zelf gelegen restauratiezalen daaruit verwijderd en daar: voor een afzonderlijk gebouw opgericht — een maatregel, die hie te meer aanbeveling verdiende, omdat alle gebouwen hoofdzakelij can hout zjn opgetrokken. Van de drie eetzalen (9) dient
+heid geschikt. Fig 4 heeft betrekking op een zoogenaamd „Champre-garnihôtel” volgens een ontwerp van Prof. L. Lange te München. Onze platte-grond stelt de planverdeeling voor van eene der povenverdiepingen, die even eenvoudig als beknopt is. In de penedenverdieping bevindt zich de ingang onder de trap, terwijl in dezelfde verdieping onder AA’, BB’ en CC’ de restauratie en overige uitspanningslokalen zijn gelegen. De voornaamste vertrek ken zijn in alle verdiepingen van it de vestibule ad toegankelijk. Op de vernuftig bedachte en voor de buiten- en binnenordonnantie zeer voordeelige groepeering der vensteropeningen in de vóór- en de beide zijgevels zij nog bijzonder de aandacht gevestigd. Evenals in Fig. 1 en 2, zijn ook hier de huishoudelijke vertrekken in een souterrein geplaatst, terwijl alle logeerkamers van de zoo geriefelijke en gewilde alkoven. zijn voorzien. TA mig. Ser? geven wij voorts de platte-gronden van de sokkel- of kelderverdieping (3), van de benedenverdieping (37) en van eene bovenverdieping (32) van het Strandhôtelte Diepp®: Met het oog OP de bijzondere ligging en bestemming van het gebouw, zijn alleen in den voorgevel en ip beide zijgevels logeerkar mers aangebracht, die alle uitzicht op de zee aanbieden. Voorts js het gebouw slechts eene kamer diep: eene distributie, die niet alleen zeer kostbaar, maar ook alleen op zomer-hôtels toepasselijke en raadzaam is. Terwijl voor het vrije en onbelemmerde genot der zeelucht in alle verdiepingen vóór de kamers breede terrassen Ì en galerijen zijn aangebracht, worden in den achtergevel van den middenbouw alleen trappen en corridors aangetroffen. De verdeeling der beneden verdieping » die geheel door eene reeks van prachtige zalen en salons — de eet- en restauratiezalen eenerzijds, de con versatiezalen, de biljartzaal en de leeszaal anderzijds — wordt ingenomen, is even fraai als doeltreffend. É Bijzondere toelichting vereischt ten slotte Fig. 5, voorstellende, pet rostauratiegebouw der „C uranstalt Gurnigelbad”, SAR ton Bern, Zwitserland. „Teneinde bij eene uitbrekende catastrophe niet alles op het spel te zetten „’ heeft men de oorspronkelijk in et hôtel zelf gelegen restauratiezalen daaruit verwijderd en daar: voor een afzonderlijk gebouw opgericht — een maatregel, die hie te meer aanbeveling verdiende, omdat alle gebouwen hoofdzakelij can hout zjn opgetrokken. Van de drie eetzalen (9) dient
 
 ## 103R · E. Gugel Vormenleer beschrijving-102.png · rechts
 
@@ -4756,7 +4760,7 @@ git den wintertuin Jicht en lucht ontvangen.
 
 Drie bovenverdie pingen bevatten 318 logeerkamers, terwijl eene langs de binnenplaatsen opgetrokken vierde verdieping voor de huisvesting van 50 huisbedienden is ingericht.
 
-Aangezien de groote uitspanningszalen gh, h de gezamenlijke hoogte der beide onderste verdiepingen beslaan, bevat de eerste bovenverdieping glechts 76 logeerkamers, de tweede daarentegen 114 en de derde 128. Bovendien bevinden zich op de eerste verdieping niet minder dan 34, OP de tweede en derde telkens 28, en in de vierde verdieping 46 dienst- of nevenvertrekken, waaronder te verstaan zijn : closets, baden, aanrechtkamers, knechtskamers, voorts de vertrekken voor de huishoudsters en kamers — meiden, de Jinnenkamers, depôts voor meubels, benevens andere voorraadkamers eZ. :
+Aangezien de groote uitspanningszalen gh, h de gezamenlijke hoogte der beide onderste verdiepingen beslaan, bevat de eerste bovenverdieping slechts 76 logeerkamers, de tweede daarentegen 114 en de derde 128. Bovendien bevinden zich op de eerste verdieping niet minder dan 34, OP de tweede en derde telkens 28, en in de vierde verdieping 46 dienst- of nevenvertrekken, waaronder te verstaan zijn : closets, baden, aanrechtkamers, knechtskamers, voorts de vertrekken voor de huishoudsters en kamers — meiden, de Jinnenkamers, depôts voor meubels, benevens andere voorraadkamers eZ. :
 
 De benedenverdieping js met de bintlaag 6,20 M. hoog, de eerste — verdieping 4,60, de tweede 4,20 en de derde verdieping 3,80 M. 4 Met het oog op het grondwater js de vloer van het demi-souter rein slechts 1,7 M. onder den beganen grond geplaatst.
 
@@ -4984,7 +4988,7 @@ IJ) Uitvoerige teekeningen van het gebouw bevat de Allgemeine Bauzeitung, jaarng
 
 [Scan 109](../../../Prof.%20E.H.%20Gugel%20Architectonische%20Vormenleer%201880%20beschrijving/E.%20Gugel%20Vormenleer%20beschrijving-108.png)
 
-voerd %). Mm pet midden ligt de groote peurszaal (C, c) toegankelijk door de 40 M. lange vestibule (4), waaraan eene porticus, van dezelfde afmeting in de lengte voorafgaat. pe achter deze hoofdzaal uitgebouwde vleugel bevat de Jokalen voor de makelaars en de post- en telegraaf kantoren: Ter weerszijden van deze zaal, die bij 38,8 M. lengte en 28,2 M. preedte, niet minder dan 21,2 M. hoog Ì8, gluiten zich twee zalen van 28,2 M. lengte en 19,0 M. breedte aan, waarvan de eene (p) de effectenbeurs vormt, terwijl de andere (ú) vooralsnog beschikbaar js, en met de aangrenzende bijlokalen afzonderlijk wordt verhuurd. Op de bovenverdieping pevinden zich de lokalen voor de Kamer van Koophandel benevens
+voerd %). Mm pet midden ligt de groote peurszaal (C, c) toegankelijk door de 40 M. lange vestibule (4), waaraan eene porticus, van dezelfde afmeting in de lengte voorafgaat. pe achter deze hoofdzaal uitgebouwde vleugel bevat de Jokalen voor de makelaars en de post- en telegraaf kantoren: Ter weerszijden van deze zaal, die bij 38,8 M. lengte en 28,2 M. breedte, niet minder dan 21,2 M. hoog Ì8, gluiten zich twee zalen van 28,2 M. lengte en 19,0 M. breedte aan, waarvan de eene (p) de effectenbeurs vormt, terwijl de andere (ú) vooralsnog beschikbaar js, en met de aangrenzende bijlokalen afzonderlijk wordt verhuurd. Op de bovenverdieping pevinden zich de lokalen voor de Kamer van Koophandel benevens
 
 gndere bureaux:
 
@@ -5060,7 +5064,7 @@ De beide laatste grondvormen kunnen. alleen bij betrekkelijk kleine zalen met 12
 
 passing vindt. (Fig. 1-)
 
-Teneinde aan de gchouwburgzalen geene te groote oppervlakten ge moeten geven — wat met de eischen van goed-zien OM goed-hooren evenzeer in strijd zoude zijn, — worden de zitplaatsen gjechts voor een gedeelte in het „parterre” (of zoogenaamd „parquet”) ingericht, terwijl voor een ander gedeelte van het publiek — goms het grootste — in verschillende verdiepingen boven elkander logen of galerijen worden aangebracht. In sommige schouwburgen, € bij voorkeur in Italië, zijn de enkele logen door gusschenschotten geheel van elkander gescheiden en als kleine kamertjes, van 1,5—2,0 M. breedte en + 2,5 M. diepte, voor twee of drie goeschouwersplaatsen ingericht. In de meeste theaters echter zijn de Joges grooter, met 4--6 toeschouwersplaatsen, aangelegd en glechts door lage borstweringen onderling gescheiden. Ook zijn in den regel verschillende rangen, of althans de onderste, door middel van vóór- of uitgebouwde balkons uit gebreid. Het is om optische en geustische redenen voordeelig, deze
+Teneinde aan de gchouwburgzalen geene te groote oppervlakten ge moeten geven — wat met de eischen van goed-zien OM goed-hooren evenzeer in strijd zoude zijn, — worden de zitplaatsen gjechts voor een gedeelte in het „parterre” (of zoogenaamd „parquet”) ingericht, terwijl voor een ander gedeelte van het publiek — goms het grootste — in verschillende verdiepingen boven elkander logen of galerijen worden aangebracht. In sommige schouwburgen, € bij voorkeur in Italië, zijn de enkele logen door gusschenschotten geheel van elkander gescheiden en als kleine kamertjes, van 1,5—2,0 M. breedte en + 2,5 M. diepte, voor twee of drie goeschouwersplaatsen ingericht. In de meeste theaters echter zijn de Joges grooter, met 4--6 toeschouwersplaatsen, aangelegd en slechts door lage borstweringen onderling gescheiden. Ook zijn in den regel verschillende rangen, of althans de onderste, door middel van vóór- of uitgebouwde balkons uit gebreid. Het is om optische en geustische redenen voordeelig, deze
 
 1) Deze meer zeldzaam voorkomende sluiting toont b. v- de nieuwe schouwburg te
 
@@ -5374,7 +5378,7 @@ middelen on kunstvormen tot loodrechte verdeeling eener ordonnantie
 
 eene belangrijke rol. De toepassing der lissenen vloeit in den regel, evenals die tE, terwijl ze tot
 
-der contreforten, alleen uit de constructie voor laatselijke verzwaring der muren, pehalve aan de hoeken, voornamelijk dáár worden aangebracht, waar de dwarsscheidingsmuren de buitenmuren ontmoeten, of door gewelven of kapspanten bijzonder zwaar zijn belast. In het laatste geval strekken ze doorgaans tevens tot verdeeling der ordonnantie in gelijkvormige travéën, overeenkomstig de nwendige samenstelling van het ge-
+der contreforten, alleen uit de constructie voor laatselijke verzwaring der muren, behalve aan de hoeken, voornamelijk dáár worden aangebracht, waar de dwarsscheidingsmuren de buitenmuren ontmoeten, of door gewelven of kapspanten bijzonder zwaar zijn belast. In het laatste geval strekken ze doorgaans tevens tot verdeeling der ordonnantie in gelijkvormige travéën, overeenkomstig de nwendige samenstelling van het ge-
 
 bouw. Meer zelden wordt — altoos in verband met de constructie — erdeeling eener ordonnantie in al of niet symme- £ partijen gebruik gemaakt. — Lissenen mogen gen alleen worden toegepast,
 
@@ -5404,7 +5408,7 @@ sierlijker orde door de zwaardere gedragen te worden. Í
 
 g vinden. te andere opzichten bestaat
 
-ming gusschen lissenen,
+ming tusschen lissenen,
 
 een pilaster
 
@@ -5490,7 +5494,7 @@ erdeelen. Ben onzer pstanden — Fig. 9 Pl. XXXIX — mag tusschen een denkbeeld
 
 [Scan 120](../../../Prof.%20E.H.%20Gugel%20Architectonische%20Vormenleer%201880%20beschrijving/E.%20Gugel%20Vormenleer%20beschrijving-119.png)
 
-Renaissance. Tot verrijking van pet silhouet komen bovendien, pehalve de frontons en topgevels — groepen van dakramen of enkele Lucarnes, gchoorsteenen, en eindelijke nokbekleedingen, windyanen en topversieringen gls zeer werkzame middelen in aan-
+Renaissance. Tot verrijking van pet silhouet komen bovendien, behalve de frontons en topgevels — groepen van dakramen of enkele Lucarnes, gchoorsteenen, en eindelijke nokbekleedingen, windyanen en topversieringen gls zeer werkzame middelen in aan-
 
 ## 120R · E. Gugel Vormenleer beschrijving-119.png · rechts
 
@@ -6234,7 +6238,7 @@ Uit het gezegde blijkt reeds, dat de tijstwerken zoowel een deel der constructie
 
 soorten:
 
-1. Sokkel lijsten, welke ten doel hebben, den voorsprong van een sokkel of van een plint af te dekken, of in het algemeen: de drukking of last van een gmaller lichaam naar een breeder (het voetstuk) over te brengen. Zi strekken zoodoende tot bereiding van den grondslag of de basis van een geheel gebouw, of eenig onderdeel, en worden in het cerste geval fusschen den beganen grond en den vloer of de borstwering van de onderverdieping
+1. Sokkel lijsten, welke ten doel hebben, den voorsprong van een sokkel of van een plint af te dekken, of in het algemeen: de drukking of last van een gmaller lichaam naar een breeder (het voetstuk) over te brengen. Zi strekken zoodoende tot bereiding van den grondslag of de basis van een geheel gebouw, of eenig onderdeel, en worden in het eerste geval tusschen den beganen grond en den vloer of de borstwering van de onderverdieping
 
 aangetroffen.
 
@@ -6288,7 +6292,7 @@ h het profiel van cen geheel gebouw, als van de grootere onderdeclen er van, dak
 
 [Scan 130](../../../Prof.%20E.H.%20Gugel%20Architectonische%20Vormenleer%201880%20beschrijving/E.%20Gugel%20Vormenleer%20beschrijving-129.png)
 
-ook gedacht worden qaardoor ontstaan te zijn, dat een gamendrukbaar of elastiek Jichaam onder meer of minder zware drukking een vormverandering ondergaat. Den strijd gusschen last en kracht, tusschen de zwaartekracht en de cohaesie der bouwstoffen te vertolken en het evenwicht als het ware als de uitkomst er van voor te stellen, js mede het doel van alle architectonische vormen-
+ook gedacht worden qaardoor ontstaan te zijn, dat een gamendrukbaar of elastiek lichaam onder meer of minder zware drukking een vormverandering ondergaat. Den strijd tusschen last en kracht, tusschen de zwaartekracht en de cohaesie der bouwstoffen te vertolken en het evenwicht als het ware als de uitkomst er van voor te stellen, js mede het doel van alle architectonische vormen-
 
 spraak in het algemeen.
 
@@ -6306,7 +6310,7 @@ Jeden van pgleine afmetingen:
 
 Het bandje, tint of riempje-
 
-Van de gebogene of kromlijnige bouwkunstige jeden, die bij de gamenstelling der profielen van lijstwerken in verschillende com
+Van de gebogene of kromlijnige bouwkunstige jeden, die bij de samenstelling der profielen van lijstwerken in verschillende com
 
 pinaties voorkomen, onderscheidt men de volgende zes: 1. De rondstaaf of staaf (torus), zijnde een bol of coNvEN id, dat in den regel m doorsnede ongeveer den vorm van een palven. cirkel vertoont. Pl 1 Fig. 1-& Het lid ondergaat ook dikwijls eene wijziging van vorm, doordien het boven een flauwe, gn beneden een scherper buiging vertoont. Zeldzamer neeft de: vervorming ook in omgekeerden zin plaats, b. v. bij grieksch zuïlbasamenten. In kleine afmetingen voorkomende, wordt h
 
@@ -6346,7 +6350,7 @@ pr mW, Fig 10,en ‚1. Een meer samengestelden vorm van het
 
 profiel wijst Fig. 12 aan.
 
-De teekening van de meeste dezer architectonische leden, en der daaruit samengestelde profielen met behulp van den passer is over het algemeen niet verkieselijk, en ook niet gebruikelijk. Om zuiver vloeiende lijnen te bekomen zal men zelfs aan de door constructie verkregen. lijnen altijd nog de verbeterende hand moeten leggen. Evenwel kan de gamenstelling der verschillende geledingen en profielen uit cirkel-segmenten gen onderwerp VOOr teekenoefeningen met den passer voor gerstbeginnenden uitmaken. De ver eischte pekwaamheid in pet trekken dezer lijnen uit de vrije hand kan alleen het resultaat zijn van langdurige en inspannende oefening, en wel voor eerstbeginnenden met behulp van goede voor-
+De teekening van de meeste dezer architectonische leden, en der daaruit samengestelde profielen met behulp van den passer is over het algemeen niet verkieselijk, en ook niet gebruikelijk. Om zuiver vloeiende lijnen te bekomen zal men zelfs aan de door constructie verkregen. lijnen altijd nog de verbeterende hand moeten leggen. Evenwel kan de samenstelling der verschillende geledingen en profielen uit cirkel-segmenten gen onderwerp VOOr teekenoefeningen met den passer voor gerstbeginnenden uitmaken. De ver eischte pekwaamheid in pet trekken dezer lijnen uit de vrije hand kan alleen het resultaat zijn van langdurige en inspannende oefening, en wel voor eerstbeginnenden met behulp van goede voor-
 
 beelden.
 
@@ -6406,7 +6410,7 @@ Evenwel doen zich gevallen voor, waarin zelfs bij niet zeer groote bouwwerken de
 
 diepingen beschouwd.
 
-Fyenals alle soorten van plinten heeft ook de sokkel ten doel, — den voet van een gebouw, of van een onderdeel, tegen vocht te peschutten en tegen beschadigingen van mechanischen aard te vrijwaren. Daarom maakt men voor de gamenstelling ervan: miet alleen van de duurzaamste en pardste steensoorten en specie van uitnemende hoedanigheid, maar gok bij voorkeur van steenen van zeer groote afmetingen gebruik en voegt men deze zeer zorgvul dig aan een. Reeds in de gudheid heeft men de uit baksteen 0 zl
+Fyenals alle soorten van plinten heeft ook de sokkel ten doel, — den voet van een gebouw, of van een onderdeel, tegen vocht te peschutten en tegen beschadigingen van mechanischen aard te vrijwaren. Daarom maakt men voor de samenstelling ervan: miet alleen van de duurzaamste en pardste steensoorten en specie van uitnemende hoedanigheid, maar gok bij voorkeur van steenen van zeer groote afmetingen gebruik en voegt men deze zeer zorgvul dig aan een. Reeds in de gudheid heeft men de uit baksteen 0 zl
 
 1 Door penedenverdieping verstaan wij hier de onderste verdieping boven
 
@@ -6450,7 +6454,7 @@ Bij de meeste bouwwerken DU, die niet een geheel sober en kunsteloos karakter dr
 
 de sokkellijsten gevormd.
 
-Hare gamenstelling is af te leiden uit het tweeledige doel: de drukking of last van een smaller Jichaam naar eeh breeder over te brengen, en tevens de spoedige en onbelemmerde afleiding van
+Hare samenstelling is af te leiden uit het tweeledige doel: de drukking of last van een smaller lichaam naar eeh breeder over te brengen, en tevens de spoedige en onbelemmerde afleiding van
 
 het regenwater te bevorderen.
 
@@ -6738,7 +6742,7 @@ amgezien de sokkel het meest belaste gedeelte eener ordonle uitmaakt, zoo is het
 
 [Scan 139](../../../Prof.%20E.H.%20Gugel%20Architectonische%20Vormenleer%201880%20beschrijving/E.%20Gugel%20Vormenleer%20beschrijving-138.png)
 
-22 meer of minder relief wordt geschonken. Ontegenzeggelijk geeft dit muurwerk, dewijl zijne massa’s zich voller en krachtiger toonen, den indruk van vermeerderde kracht en vastheid. De blokken bestaan uit vierkante, of beter, uit langwerpig rechthoekige parallelopipeda. Door de meerdere of mindere verhevenheid van het voorvlak der steenen, hun fijner of grover bewerking en de meer of minder krachtige profilering langs den omtrek laten zich, zooals onze voorbeelden Fig. 6—10 bewijzen, Zeer uiteenloopende indrukken bereiken. Hoe grooter de afmetingen der steenen zijn, hoe voller het relief, hoe donkerder de tint, des te meer zal over algemeen de indruk van sterkte en wederstandsvermogen verkregen worden. Van het hoogste belang is hierbij de manier van bewerking der steenen in zoo verre, als daardoor hun natuurlijke kleur in verschillende tinten kan gewij zigd worden. On willekeurig toch verbinden wij aan de donkerder gint het begrip van meerder draagvermogen. Bij uitnemendheid oorspronkelijk en krachtig is het offect, wanneer de steenen als het ware als ruw behakte breuksteenen met al hun oneffenheden zijn vermetseld Fig. 7- Hoe meer door schoreeren of prikken der steenen de oneffenheid en de ruwheid van het oppervlals verdwijnen, des te krachteloozer en zachter wordt de indruk — al worden door de verdiepte voegen fusschen de blokken nog krachtige schaduwtinten verkregen. Fig. 8—10. De hoogste — graad van onbeduidendheid, maar tevens de indruk van de meeste lichtheid en sierlijkheid — pier ten ecenenmale misplaatst — wordt door volkomen gladheid der steenen, met glans gepaard, bereikt. „ Prachtig en zwaar zijn de peide sokkels, in Fig. 12 en 13 voor gesteld. Ì
+22 meer of minder relief wordt geschonken. Ontegenzeggelijk geeft dit muurwerk, dewijl zijne massa’s zich voller en krachtiger toonen, den indruk van vermeerderde kracht en vastheid. De blokken bestaan uit vierkante, of beter, uit langwerpig rechthoekige parallelopipeda. Door de meerdere of mindere verhevenheid van het voorvlak der steenen, hun fijner of grover bewerking en de meer of minder krachtige profilering langs den omtrek laten zich, zooals onze voorbeelden Fig. 6—10 bewijzen, Zeer uiteenloopende indrukken bereiken. Hoe grooter de afmetingen der steenen zijn, hoe voller het relief, hoe donkerder de tint, des te meer zal over algemeen de indruk van sterkte en wederstandsvermogen verkregen worden. Van het hoogste belang is hierbij de manier van bewerking der steenen in zoo verre, als daardoor hun natuurlijke kleur in verschillende tinten kan gewij zigd worden. On willekeurig toch verbinden wij aan de donkerder gint het begrip van meerder draagvermogen. Bij uitnemendheid oorspronkelijk en krachtig is het offect, wanneer de steenen als het ware als ruw behakte breuksteenen met al hun oneffenheden zijn vermetseld Fig. 7- Hoe meer door schoreeren of prikken der steenen de oneffenheid en de ruwheid van het oppervlals verdwijnen, des te krachteloozer en zachter wordt de indruk — al worden door de verdiepte voegen tusschen de blokken nog krachtige schaduwtinten verkregen. Fig. 8—10. De hoogste — graad van onbeduidendheid, maar tevens de indruk van de meeste lichtheid en sierlijkheid — pier ten ecenenmale misplaatst — wordt door volkomen gladheid der steenen, met glans gepaard, bereikt. „ Prachtig en zwaar zijn de beide sokkels, in Fig. 12 en 13 voor gesteld. Ì
 
 Fig. 4 eindelijk, geeft de teekening van een, onderbouw of sokkel van een romeinsche basilika, te Palestrina. Het indrukwekkende postament begint met een plint van aanzienlijken voorsprong, el sluit met een betrekkelijk hooge romeinsch-dorische kroonlijst afs Het muurvlak is glad bewerkt. Door het eenigszins lage, M sterk overstekende platvierkant wordt een krachtige gchaduwwets king en daarmede een zeer sprekende afscheiding tusschen gronde slag en opstand verkregen. j
 
@@ -7072,7 +7076,7 @@ Deze insluitende lijstwerken, voornamelijk dienende tot bekleeding of omlijsting
 
 hoofd dezer afdeeling vermeld.
 
-Den naam van architraaflijsten of architraven ontleenen deze lijstwerken aan de omstandigheid, dat hunne profielen zeer dikwijls zijn gevolgd naar die van de architraven of hoofdbalken van het jonische of corinthische hoofdgestel. De Grieken en naar hun voorbeeld de Romeinen plachten namelijk de venster- en deuromlijstingen in overeenstemming met de architraaflijst van pet hoofdgestel te vormen. Deze gelijkvormigheid in de profileeringen en andere détails der verschillende onderdeelen eener ordonpantie werd door hen te recht gezocht en toegepast, ten einde de harmonie en eenheid van het werk te bevorderen. De meesters der Renaissance handelden ook in dit opzicht geheel in navolging van wat hieromtrent in de klassische bouwkunst gebruikelijk was. Voegen wij hier nog bij, dat de naam van „architraaf”” eigenlijk glechts toepasselijk is op een met dit profiel bekleed rechtlijnig
+Den naam van architraaflijsten of architraven ontleenen deze lijstwerken aan de omstandigheid, dat hunne profielen zeer dikwijls zijn gevolgd naar die van de architraven of hoofdbalken van het jonische of corinthische hoofdgestel. De Grieken en naar hun voorbeeld de Romeinen plachten namelijk de venster- en deuromlijstingen in overeenstemming met de architraaflijst van pet hoofdgestel te vormen. Deze gelijkvormigheid in de profileeringen en andere détails der verschillende onderdeelen eener ordonpantie werd door hen te recht gezocht en toegepast, ten einde de harmonie en eenheid van het werk te bevorderen. De meesters der Renaissance handelden ook in dit opzicht geheel in navolging van wat hieromtrent in de klassische bouwkunst gebruikelijk was. Voegen wij hier nog bij, dat de naam van „architraaf”” eigenlijk slechts toepasselijk is op een met dit profiel bekleed rechtlijnig
 
 bouwdeel, zooals de hoofdbalk, terwijl voor de bekleeding van een cirkel- of segmentboog met hetzelfde profiel de naam van archivolte — eigenlijk archivolute — juister en ook meer alge-
 
@@ -7268,7 +7272,7 @@ de eerste plaats zullen wij de samenstelling en de verhoua der hoofdlijsten, die
 
 44
 
-Deze hoofd- of gevellijsten zijn veelal als volledige hoofdgestellen gevormd en bestaan dienovereenkomstig uit kroonlijst, fries en architraaf. Somwijlen ontbreekt de architraaf en is de gevellijst glechts uit kroonlijst en fries samengesteld, welke laatste door een gmallen zoom van den gevelmuur gescheiden is; en, eindelijk, wordt de kroonlijst van het antieke hoofdgestel alléén, in meer of minder getrouwe reproductie, als gevellijst toegepast.
+Deze hoofd- of gevellijsten zijn veelal als volledige hoofdgestellen gevormd en bestaan dienovereenkomstig uit kroonlijst, fries en architraaf. Somwijlen ontbreekt de architraaf en is de gevellijst slechts uit kroonlijst en fries samengesteld, welke laatste door een gmallen zoom van den gevelmuur gescheiden is; en, eindelijk, wordt de kroonlijst van het antieke hoofdgestel alléén, in meer of minder getrouwe reproductie, als gevellijst toegepast.
 
 De antieke kroonlijst in haar meest eenvoudige gedaante bestaat uit een horizontaal buiten het muurvlak voortredenden dekstee® — het platvierkant, — uit een dragend onderlid — draagprofiel — en een kronend bovenlid — neusliijst. PL. XVI, Fig. 14 en 15, Aan het platvierkant is, als eigenlijke dekking of kroning van den geyelmuur, voorts door haar bestemming, om door doeltreffende afleiding van het hemelwater, de daaronder liggende bouwdeelen met haar voorsprong tegen uitwendigen invloed te beschermen, de gewichtigste functie toegewezen. Elke uitbreiding der lijst van deze meest eenvoudige gedaante heeft onderwaarts plaats en heeft ten doel, — om aan den voorsprong van het platvierkant door verbreeding van het draagvlak meerderen steun te geven. Rijker en santen-— gestelder wordt de kroonlijst in de eerste plaats, wanneer het — draagprofiel door eene tandlijst tot dracht van het platvierkant versterkt wordt. pl. XV, Fig. L De rijkste en meest indrukwekkende vorm wordt evenwel daardoor verkregen, dat, al of miet in vereeniging met de tandlijst, meer op zichzelf staande draagsteenen (consolen), met een meer aanzienlijken voorsprong buiten den muur, als steunpunten van het platvierkant optreden. Pl. XV, Fig. 2. }
 
@@ -7292,7 +7296,7 @@ voor de gezamenlijke hoogte der lijst Yio—!is van de hoogte der ordonnantie wo
 
 46
 
-gte der kroonlijst overeen PL. 23; Pl. XVII, Pig 4 7,8, 10 en 11. genen kroonlijsten glechts bij uitzonvan constructie, een minder t altijd in staat, ten aanzien
+gte der kroonlijst overeen PL. 23; Pl. XVII, Pig 4 7,8, 10 en 11. genen kroonlijsten slechts bij uitzonvan constructie, een minder t altijd in staat, ten aanzien
 
 met de hoo 1, 12, 14 en komt bij st
 
@@ -7864,7 +7868,7 @@ in de ondoordachte navolging van rijkere antieke kroonlijsten gaat men zelfs
 
 10
 
-kleeding van het kopshout zoude de constructie belangrijk verbeteren. De gootlijst is eenvoudig uit gootbodem, neuslijst en boeibord gamengesteld. Door een meer sierlijke bewerking der onderdeelen en door beschildering, die voor het behoud van het hout toch noodzakelijk is, kan met betrekkelijk geringe kosten zeer groote rijkdom worden voortgebracht. Deze lijst- en gootvorming Jaat buitendien eene groote verscheidenheid van vormen toe. Bij meer overstek zal eene ondersteuning der dragende blokkeelen door consolen of consolevormige schoren op hare plaats zijn.
+kleeding van het kopshout zoude de constructie belangrijk verbeteren. De gootlijst is eenvoudig uit gootbodem, neuslijst en boeibord samengesteld. Door een meer sierlijke bewerking der onderdeelen en door beschildering, die voor het behoud van het hout toch noodzakelijk is, kan met betrekkelijk geringe kosten zeer groote rijkdom worden voortgebracht. Deze lijst- en gootvorming Jaat buitendien eene groote verscheidenheid van vormen toe. Bij meer overstek zal eene ondersteuning der dragende blokkeelen door consolen of consolevormige schoren op hare plaats zijn.
 
 In Fig. 5 is een genvoudige gootlijst aan de dakbeschieting bevestigd; een constructie, die evenwel alleen voor een geringen voorsprong der lijst berekend is.
 
@@ -8058,7 +8062,7 @@ Fig. 1—3 stellen vensteropeningen voor van lage, gedrukte verhoudingen, die ro
 
 Onder de middelen, dienende om aan de omlijsting of bekleeding
 
-ook in haar eenvoudigste gedaante nog meer rijkdom en verscheidenheid bij te zetten en het „boven” en het „beneden” duidelijk fe doen uitkomen, neemt de toepassing eener kroonlijst of van eene kroonlijst met fronton eene eerste plaats in. De kroonlijst kan onmiddellijk op de chambranle of architraaflijst geplaatst zijn, of ze steunt op eene fries, die, evenals bij een hoofdgestel, architraaf en kroonlijst scheidt. Deze bekroning kan eindelijk eene nog rijkere gedaante verkrijgen door de kroonlijst wederzijds op twee buiten de architraaflijst geplaatste eonsolen te laten dragen, bij in de meeste gevallen de fries wederzijds door deze conwordt begrensd. Fig. 6 vertoont dezelfde schikking als Fig. en 5, met bijvoeging van eene kroonlijst onmiddellijk boven Chambranle, terwijl in Fig. 7 een hoogere en rijkere bekroning ler omlijste opening met fries en kroonlijst is aangewend. Is deze kroning in Fig. 8 door de toevoeging van een fronton nog meer mriijkt, tevens wijst dit voorbeeld tegenover de voorafgaande nog verschil aan, dat de zijdelingsche chambranles niet op een dooropende borstweringslijst, maar op een onderdorpel steunen, le wederom — gelijk ter rechter zijde van het figuur is aange- Ù — aan de uiteinden door eonsolen kan worden onderschraagd gedragen.
+ook in haar eenvoudigste gedaante nog meer rijkdom en verscheidenheid bij te zetten en het „boven” en het „beneden” duidelijk fe doen uitkomen, neemt de toepassing eener kroonlijst of van eene kroonlijst met fronton eene eerste plaats in. De kroonlijst kan onmiddellijk op de chambranle of architraaflijst geplaatst zijn, of ze steunt op eene fries, die, evenals bij een hoofdgestel, architraaf en kroonlijst scheidt. Deze bekroning kan eindelijk eene nog rijkere gedaante verkrijgen door de kroonlijst wederzijds op twee buiten de architraaflijst geplaatste consolen te laten dragen, bij in de meeste gevallen de fries wederzijds door deze conwordt begrensd. Fig. 6 vertoont dezelfde schikking als Fig. en 5, met bijvoeging van eene kroonlijst onmiddellijk boven Chambranle, terwijl in Fig. 7 een hoogere en rijkere bekroning ler omlijste opening met fries en kroonlijst is aangewend. Is deze kroning in Fig. 8 door de toevoeging van een fronton nog meer mriijkt, tevens wijst dit voorbeeld tegenover de voorafgaande nog verschil aan, dat de zijdelingsche chambranles niet op een dooropende borstweringslijst, maar op een onderdorpel steunen, le wederom — gelijk ter rechter zijde van het figuur is aange- Ù — aan de uiteinden door consolen kan worden onderschraagd gedragen.
 
 Fig. 9 steunen de architraaflijsten op eene geheele uit Muurvlak vooruittredende borstwering, waarbij
 
@@ -9566,7 +9570,7 @@ De romeinsch-dorische orde (Fig. 7) heeft niet meer het eenvoudig-strenge en oor
 
 161
 
-derdeel uitmaakt. Wat de fries betreft, verdient in de eerste plaats vermelding, dat de uiterste triglyphen in de assen en van de hoekzuilen worden verplaatst, zoodat de hoeken van de fries niet meer door triglyphen, maar door stukken van metopen worden gevormd. Ben van de Grieksche zeer afwijkende profileering verkrijgt eindelijk de kroonlijst. Terwijl het ondervlak van het platvierkant niet afwaterend is bewerkt maar horizontaal vooruitspringt, nemen de mutulen of viae meer en meer het karakter van eonsolen aan, of vervallen zij, zooals in ons voorbeeld, geheel.
+derdeel uitmaakt. Wat de fries betreft, verdient in de eerste plaats vermelding, dat de uiterste triglyphen in de assen en van de hoekzuilen worden verplaatst, zoodat de hoeken van de fries niet meer door triglyphen, maar door stukken van metopen worden gevormd. Ben van de Grieksche zeer afwijkende profileering verkrijgt eindelijk de kroonlijst. Terwijl het ondervlak van het platvierkant niet afwaterend is bewerkt maar horizontaal vooruitspringt, nemen de mutulen of viae meer en meer het karakter van consolen aan, of vervallen zij, zooals in ons voorbeeld, geheel.
 
 Nauw verwant aan de romeinsch-dorische is de toskaansche orde (Fig. 6) gelijk ze hoofdzakelijk naar de opgaven van Vitruvius door de meesters der Renaissance is samengesteld. Van al hunne leerstelsels, die op deze bouworde betrekking hebben, heeft dat van Vignola den meesten bijval en verreweg de minste toepassing gevonden. Wij geven in Fig. 6 de teekening der toskaansche orde volgens Vignola en voegen er do volgende toelichting bij. De zuil is niet gecanneleerd, de verdunning gering en strekt zich bovendien slechts over het bovenste gedeelte der schacht uit, terwijl het onderste derde gedeelte der schacht zuiver cilindrisch is, Het basement der kolom bestaat uit eene vierkante plint en voorts uit eene ronde staaf, die in dwarsdoorsnede den vorm van een halven cirkel heeft, en van boven door een laag platte-bandje is begrensd, waartegen de zuilschacht door middel van een afloop
 
@@ -10654,7 +10658,7 @@ STIJLEN,
 
 Plaat III.
 
-De bekende eigenschappen van het hout als bouwmateriaal laten volgens onze inleidende beschouwingen bij houtconstructies bijzonder groote spanningen toe: Betrekkelijk korte steunpunten, op groote onderlinge afstanden geplaatst, zijn dan ook voor den houtbouw bijzonder kenschetsend en verleenen aan de meest gewone samenstellingen: horizontale overdekkingen boven vertikale steunpunten, een van den griekschen zuilen- en architraafbouw geheel afwijkend karakter. Bij zeer groote overspanningen of zware belastingen worden de horizontale balken door sleutelstukken, schoren of karbeelen en eonsolen ondersteund, die zoowel afzonderlijk, als vereenigd en op verschillende wijzen gecombineerd toepassing kunnen vinden. Een in het oogloopend verschil tusschen vrijstaande stutten van hout en de overeenkomstige steunpunten van steen of ijzer is eindelijk in de gebruikelijke gedaanten der dwarsdoorsneden gelegen. Terwijl bij loodrechte vrije steunpunten van steen of ijzer de cylinder- of kegelvorm bij uitnemendheid eigenaardig is, isdik — niet het geval bij steunpunten van hout, aangezien voor deze — veeleer de vierkante of veelhoekige dwarsdoorsnede den regel vormt. Zoowel voor de ruwere bewerking van het hout door het behakken of beslaan als voor de fijnere verdeling daar van door het zagen, is de prismatische gedaante de meest voor
+De bekende eigenschappen van het hout als bouwmateriaal laten volgens onze inleidende beschouwingen bij houtconstructies bijzonder groote spanningen toe: Betrekkelijk korte steunpunten, op groote onderlinge afstanden geplaatst, zijn dan ook voor den houtbouw bijzonder kenschetsend en verleenen aan de meest gewone samenstellingen: horizontale overdekkingen boven vertikale steunpunten, een van den griekschen zuilen- en architraafbouw geheel afwijkend karakter. Bij zeer groote overspanningen of zware belastingen worden de horizontale balken door sleutelstukken, schoren of karbeelen en consolen ondersteund, die zoowel afzonderlijk, als vereenigd en op verschillende wijzen gecombineerd toepassing kunnen vinden. Een in het oogloopend verschil tusschen vrijstaande stutten van hout en de overeenkomstige steunpunten van steen of ijzer is eindelijk in de gebruikelijke gedaanten der dwarsdoorsneden gelegen. Terwijl bij loodrechte vrije steunpunten van steen of ijzer de cylinder- of kegelvorm bij uitnemendheid eigenaardig is, isdik — niet het geval bij steunpunten van hout, aangezien voor deze — veeleer de vierkante of veelhoekige dwarsdoorsnede den regel vormt. Zoowel voor de ruwere bewerking van het hout door het behakken of beslaan als voor de fijnere verdeling daar van door het zagen, is de prismatische gedaante de meest voor
 
 ## 240R · E. Gugel Vormenleer beschrijving-239.png · rechts
 
@@ -12408,7 +12412,7 @@ vastheid der vezelen alleen in de
 
 35
 
-standigheid is zeker in de cerste plaats de v sing van deze soort van zolderingen toe te s Naast de gelijkmatige verdeeling der zolde waarbij het midden door regelmatige veelh vormige figuren wordt in straalsgewijze uitbreiden, kante of andere concentri bijzondere nadruk verdeeling en ontw
+standigheid is zeker in de eerste plaats de v sing van deze soort van zolderingen toe te s Naast de gelijkmatige verdeeling der zolde waarbij het midden door regelmatige veelh vormige figuren wordt in straalsgewijze uitbreiden, kante of andere concentri bijzondere nadruk verdeeling en ontw
 
 rij uitgebreide toepaschrijven.
 
@@ -13074,7 +13078,7 @@ De verschillende typen van eenvoudige en rijkere wandverdeelingen op deze plaat 
 
 In Fig. 1 is de wand beneden door eene plint en boven door eene kroonlijst afgesloten. Evenals bij den vloer bestaat het meest voor de hand liggende motief van versiering in de begrenzing van het wandvlak door een rondloopenden rand of zoom. Trouwens ook bij de meest eenvoudige toepassing van kleuren komt zulk een rand, die met het fond in kleur verschilt, in de eerste plaats in aanmerking, om door de samenstemming of tegenstelling van vlakke tinten de werking van het koloriet te versterken en te verfijnen. Fig. 2 toont een rijkere stoffeering door verdere verdeeling van den wand door middel van vertikale banden. Deze laatste sluiten zich geheel aan bij de symmetrische verdeling van het wandvlak door deuren en stookplaats, waarvan deze in de eenvoudigo gedaante eener nis met daarvoor geplaatste kachel — als voornaamste bestanddeel der ordonnantie — in de symmetrie-as is geplaatst. Soberder is de soortgelijke verdeeling in Fig. 3; de eenvoudige lambrizeering is uit strooken met plint en zoomlijst samengesteld. Zeer eenvoudig is ook de verdeeling in Fig. 4 door middel van lijstwerken. 5
 
-In Fig. 5 en 6 heeft alleen eene verdeeling volgens de hoogte — plaats: door aanzienlijke lambrizeeringen met uitspringende lijsten en eonsolen beneden, door kroonlijst met fries van boven.
+In Fig. 5 en 6 heeft alleen eene verdeeling volgens de hoogte — plaats: door aanzienlijke lambrizeeringen met uitspringende lijsten en consolen beneden, door kroonlijst met fries van boven.
 
 Fig. 7 toont een eenvoudige en deftige verdeeling van het wandvlak in drie groote compartimenten, waarvan het middenste geheel door de deur is ingenomen.
 
@@ -13464,7 +13468,7 @@ ert eenige jaren eigendom van den Staat. Twee
 
 elimmeringen bevatten NO, 74 en 76 van hetzelfde plaatwerk. De
 
-Cerste dezer Platen geeft de teekening der wandbetimmering met schoorsteen van de ‚ Voormalige Weeskamer van het stadhuis te Leiden; de tweede een meer eenvoudig type van een burgerwoonhuis te Amsterdam,
+Eerste dezer Platen geeft de teekening der wandbetimmering met schoorsteen van de ‚ Voormalige Weeskamer van het stadhuis te Leiden; de tweede een meer eenvoudig type van een burgerwoonhuis te Amsterdam,
 
 uit het werk: La Renaissance de Francois T à
 

@@ -32,7 +32,7 @@ Lees-
 
 [Scan 003](../../../L.%20Zwiers%20Houtconstructies%20Handboek/L.%20Zwiers%20Houtconstructies%20Handboek-002.png)
 
-HoOUTCONSTRUCTIES.
+HOUTCONSTRUCTIES.
 
 ## 004L · L. Zwiers Houtconstructies Handboek-003.png · links
 
@@ -10514,7 +10514,7 @@ lijntje op het eerste stootbord trekt men door tot den binnenkant van den buiten
 
 366
 
-dus tot punt k, uit welk punt als middelpunt de boog AC wordt beschreven, welke nu den vorm der eerste trede aangeeft. Op overeenkomstige wijze worden de stralen der afronding van de overige treden gevonden. (Zie in de figuur: de middelpunten 7, m, enz). Blijkt het dat de straten -te groot worden, dan kan men ook zeer goed bij benadering de grootte der pijlen. bepalen. Men neemt daartoe de grootte der pijl-van de tweede trede bij eene trap met: bijv. 8 aantreden. gelijk van die der eerste; die van de derde trede gelijk % der pijl van de cerste trede enz. en trekt de bogen op ‘de bekende wijze.
+dus tot punt k, uit welk punt als middelpunt de boog AC wordt beschreven, welke nu den vorm der eerste trede aangeeft. Op overeenkomstige wijze worden de stralen der afronding van de overige treden gevonden. (Zie in de figuur: de middelpunten 7, m, enz). Blijkt het dat de straten -te groot worden, dan kan men ook zeer goed bij benadering de grootte der pijlen. bepalen. Men neemt daartoe de grootte der pijl-van de tweede trede bij eene trap met: bijv. 8 aantreden. gelijk van die der eerste; die van de derde trede gelijk % der pijl van de eerste trede enz. en trekt de bogen op ‘de bekende wijze.
 
 SPILTRAT Hieronder worden verstaan alle trappen, waarvan enkele of alle treden aan het eene einde opgesloten worden in eene spil. Zij worden iu 't algemeen dáár aangebracht, waar de ruimte beperkt is waardoor eene kwart, halve of heele omwenteling gemaakt moet worden.
 
@@ -10692,7 +10692,7 @@ dat bij het vastspijkeren der boomen de nesten der treden beter worden dichtgekl
 
 als hoofdbaluster, wa:
 
-een de leuning wordtop zooals de fig 72 geven
+een de leuning wordt op zooals de fig 72 geven
 
 Aangezien de binnenboom
 
@@ -11090,7 +11090,7 @@ De middelpunten der afrondingsstralen van het wrongstuk zijn gelegen in de loodl
 
 De loodlijnen tusschen de punten H en N (fig. B) snijden de eerstgenoemde kromme lijn in de punten: a’, b’, c° enz- Elk dezer punten geeft nu de hoogte boven de treden aan van de overeenkomstige punten a, b, e‚ enz. in fi A.
 
-“hans kunnen we overgaan tot het teekenen der figuur C. Daartoe laat men uit A (fig. A) eene loonlijn vallen en trekt uit A, ( B) eene horizontale lijn. Beide lijnen ontmoeten elkaar in A,. Dit is het cerste punt van de lijn aar gevende de binnenboven-
+“hans kunnen we overgaan tot het teekenen der figuur C. Daartoe laat men uit A (fig. A) eene loonlijn vallen en trekt uit A, ( B) eene horizontale lijn. Beide lijnen ontmoeten elkaar in A,. Dit is het eerste punt van de lijn aar gevende de binnenboven-
 
 kant der wrong.
 
@@ -14158,7 +14158,7 @@ snede in B.
 
 Derde geval
 
-Aan beide einden onderhet Gevaarlijke door-
+Aan beide einden onder het Gevaarlijke door-
 
 steund. Belasting in midden.
 

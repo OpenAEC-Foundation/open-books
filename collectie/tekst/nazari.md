@@ -8,7 +8,7 @@ Lara Nazari
 
 [Scan 001](../../../collectie/bron/001.png)
 
-S t a g e p e r i o d e 2 0 2 1 - 2 0 2 2
+Stageperiode 2021-2022
 
 Bedrijf 3BM Bouwtechniek
 Begeleider M.D. Vroegindeweij

@@ -66,21 +66,21 @@ Gp OenDam FM Wekeren Hit
 
 [Scan 004](../../../Stadssteenhouwer%20Symon%20Bosboom%20Cort%20onderwys%20VANDE%20VYF%20COLOMMEN/Stadssteenhouwer%20Symon%20Bosboom%20Cort%20onderwijs%20van%20de%20vijf%20Colommen003.png)
 
-LOFDICHT
+LOF-DICHT
 
 DER
 
 DISCIPULEN,
 
-Gefongen ter eeren van aren MEESTER
+Gesongen ter eeren van haren MEESTER
 
-SYMON BOSBOOM:
+SYMON BOSBOOM,
 
-Ophet verlichten van dewijf O rders der Architeture.
+Op het verlichten van de vijf Orders der Architecture.
 
-S® En Reyvan Diénftbaer-Volck komt by malkander dringen,
+EEn Rey van Dienstbaer-Volck komt by malkander dringen,
 
-Elk van een vreemt Geweft, om juychgende re fingen;
+Elk van een vreemt Gewest, om juychgende te singen;
 
 In 't Scheeprijek Amfterdam, aen die haer heeft geleert
 

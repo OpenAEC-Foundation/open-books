@@ -86,13 +86,13 @@ Bij het afmaken van het derde en laatste deel van dit werk wil ik niet nalaten
 
 nogmaals hartelijk allen te bedanken die worden genoemd in het „Woord vooraf”
 
-in de delen I en Il, maar zeer in het bijzonder:
+in de delen I en II, maar zeer in het bijzonder:
 
 mijn vrouw en onze drie zonen voor hun hulp, hun geduld en hun begrip,
 
 mijn medewerkers en voormalige medewerkers die onder meer de vele, soms omvangrijke, rekenprogramma’s hebben samengesteld welke nodig waren om ontelbare berekeningen tot een goed einde te brengen,
 
-alsmede de Wetenschappelijke Uitgeverij E. Srory-Scienmia voor de grote zorg die zij heeft besteed aan de uitvoering van de drie lijvige boekdelen.
+alsmede de Wetenschappelijke Uitgeverij E. STORY-SCIENTIA voor de grote zorg die zij heeft besteed aan de uitvoering van de drie lijvige boekdelen.
 
 Gent, september 1981 D. VANDEPITTE
 
@@ -166,7 +166,7 @@ of als doorlopende liggers.
 
 re 2) qd 2%) qe 8 mn Zim ©
 
-€ — 0.1464/. In het midden van alle overspanningen, behalve de cerste en de laatste, en boven alle
+€ — 0.1464/. In het midden van alle overspanningen, behalve de eerste en de laatste, en boven alle
 
 kraaglengte c voort uit de voorwaarde |M, Ms ol of
 
@@ -2582,7 +2582,7 @@ op die plaatsen n +1 vergelijkingen. waaruit we A,
 
 [Scan 077](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20III/3_076.jpg)
 
-Dan slechts is de berekende A de juiste bezwijkparameter à,. Is A,[M| > M, voor een doorsnede, dan ligt het voor de hand bij een nieuwe berekening uit te gaan van de onderstelling dateen van den + 1 doorsneden i zich daar bevindt.
+Dan slechts is de berekende A de juiste bezwijkparameter à,. Is A,[M| > M, voor een doorsnede, dan ligt het voor de hand bij een nieuwe berekening uit te gaan van de onderstelling dat een van den + 1 doorsneden i zich daar bevindt.
 
 35.17. Voor ingewikkelder bouwwerken is het niet doenlijk het bovengenoemde stelsel van n +1 vergelijkingen op te lossen voor ieder van de C2’* verschillende combinaties van n + 1 onder de m denkbare posities van de plastische scharnieren en gaan we als volgt te werk. We bereke-
 
@@ -6066,7 +6066,7 @@ Daar de doorsneden niet haaks staan op de vervormde staafas, moeten we een onder
 
 tussen de plaatselijke rotatie —— van de staafas en de rotatie 0 — — 4 y —— } — van di
 
-en ISEEN hd == dx dx GA, dv dv … EE ee
+en IS EEN hd == dx dx GA, dv dv … EE ee
 
 doorsnede. Bovendien vertonen d Len EE discontinuiteiten, namelijk op de plaatsen waar v
 
@@ -7008,7 +7008,7 @@ Ms — —132,3 kKNm Me — 58,8 kNm Mp — 73,5 kNm.
 
 42. VOORSPANNING VAN DE LIGGER VAN EEN PORTAAL
 
-Stel datde ligger van een monolithisch portaal (fig. 46) na verharding van het beton wordt voorgespannen door middel van een symmetrische kabel (fig. 47.a) waarvan elke helft de vorm heeft van een parabool van de derde graad met excentriciteit eg in het midden en —(eo + e;) aan het eind en met helling nul aan het eind. De vergelijking van de hartlijn van de rechterhelft van de kabel is e — eo — (Zeo + er) (352 — 2E).
+Stel dat de ligger van een monolithisch portaal (fig. 46) na verharding van het beton wordt voorgespannen door middel van een symmetrische kabel (fig. 47.a) waarvan elke helft de vorm heeft van een parabool van de derde graad met excentriciteit eg in het midden en —(eo + e;) aan het eind en met helling nul aan het eind. De vergelijking van de hartlijn van de rechterhelft van de kabel is e — eo — (Zeo + er) (352 — 2E).
 
 De voorspankracht P, tot stand gebracht in de van de kolommen losgemaakt gedachte ligger, veroorzaakt tegengestelde hoekverdraaiingen van de liggereinden. Voor het rechtereind C is de rotatie Fig. 46
 
@@ -11622,7 +11622,7 @@ fi zE IP | 42 od KS arten Wi Fon kon le \
 
 De formule =d oÛ OW (43)
 
-van MERCHANT-RANKINE iseen veralgemening, voor ongeschoorde raamwerken, van de formule (#2) voor een excentrisch samengedrukte staaf en is van oudere datum dan (#2). In (43) is y‚ de bezwijkbelastingsparameter, bepaald met de star-plastische theorie van de eerste orde, en is Yer de laagste parameter waarmee vertakking van het evenwicht van het elastisch onderstelde stavensysteem overeenstemt. De eerste term in het tweede lid van de eerste formule (#3) vertegenwoordigt de invloed van de plasticiteit en de laatste term vertegenwoordigt de effecten van de tweede orde.
+van MERCHANT-RANKINE is een veralgemening, voor ongeschoorde raamwerken, van de formule (#2) voor een excentrisch samengedrukte staaf en is van oudere datum dan (#2). In (43) is y‚ de bezwijkbelastingsparameter, bepaald met de star-plastische theorie van de eerste orde, en is Yer de laagste parameter waarmee vertakking van het evenwicht van het elastisch onderstelde stavensysteem overeenstemt. De eerste term in het tweede lid van de eerste formule (#3) vertegenwoordigt de invloed van de plasticiteit en de laatste term vertegenwoordigt de effecten van de tweede orde.
 
 ## 318L · 3_318.jpg
 
@@ -24270,7 +24270,7 @@ referentiedoorsnede x—x® gaat ermee gepaard het buigend moment M$ gegeven doo
 
 Xx mi. 5 En ‚ Ì metk=ti= nl Bin Een 1?-ijs — — — —. De ribbelastingen 1 a; Ati Ajer in andere doorsneden dan x — x® zijn v‚(x)/v? maal de vorenstaande. We bestuderen de toestand j, verder op dezelfde wijze als de toestand jl en berekenen namelijk achtereenvolgens. pf, oP Mo mo co vo ATi EM 5 0 Mi = ed MEAG nors Mi WINE Ajaî. Daar we al deze grootheden Ps Eb; MS
 
-moeten becijferen voor een aantal waarden van s, dat we hieronder m zullen noemen, en telkens voor j; — 2,3, …‚n —2,ishet praktischde berekening te verrichten in een tabel gelijk tabel 3. Om Aja? te berekenen passen we (26) en (27) toe voor de doorsnede x—x° in plaats van x— 1/2 en met vervanging van m; door m;,- Van wezenlijk belang is dat in (26) en (27),
+moeten becijferen voor een aantal waarden van s, dat we hieronder m zullen noemen, en telkens voor j; — 2,3, …‚n —2,is het praktischde berekening te verrichten in een tabel gelijk tabel 3. Om Aja? te berekenen passen we (26) en (27) toe voor de doorsnede x—x° in plaats van x— 1/2 en met vervanging van m; door m;,- Van wezenlijk belang is dat in (26) en (27),
 
 geschreven voor een doorsnede met willekeurige abscis x, zowel de termen in m als de termen in w
 

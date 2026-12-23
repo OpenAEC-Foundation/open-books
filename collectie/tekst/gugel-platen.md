@@ -14,6 +14,14 @@ Eerste deel. De vormen der buiten-ordonnantiën.
 
 Lijstwerken, Vensters, Deuren, Poorten, Zuilgangen en Arcaden, Pilasters en Lisenen, Frontons, Puntgevels, Top- en Dakversieringen enz.
 
+ZESTIG PLATEN IN PHOTOLITHOGRAPHIE.
+
+MET BESCHRIJVING.
+
+AMSTERDAM,
+C. L. BRINKMAN.
+1880.
+
 ## 002L · E. Gugel VORMENLEER2.JPG
 
 [Scan 002](../../../Prof.%20E.H.%20Gugel%20Architectonische%20Vormenleer%201880/E.%20Gugel%20VORMENLEER2.JPG)

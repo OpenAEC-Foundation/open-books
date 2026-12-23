@@ -105,3 +105,7 @@ De [controlelijst](ifc-cad/register.csv) bevat per bestand een SHA-256-controles
 
 # Paneeldeuren
 ![Image](OpeningImagePaneeldeur.png)
+
+## OCR-correcties van 23 december 2026
+
+Het [wijzigingenregister](correcties-leesuitgave.tsv) beschrijft 550 tekstwijzigingen op 461 leesbladen in de 24 uitgaven. De categorie `scan` omvat 43 gerichte ingrepen, waaronder het herstellen van het voorwoord van Wattjes II en titelpagina's. De categorie `woord` bevat 507 vervangingen van herkenningsfouten en aan elkaar geplakte woorden. Bij deze woordcorrecties is de context steekproefsgewijs bekeken. De overige inhoud van een aangepast blad kan nog fouten bevatten. Nummering in het register volgt de lokale bron-ID's. In de tekstkolommen staat `\n` voor een regeleinde.

@@ -24,7 +24,11 @@ Vervangt NEN 3861 t.m. NEN 3867, ontwerp tussentijdse wijzigingen, ontwerp NEN 3
 
 Stichting voor Onderzoek, Voorschriften en Kwaliteitseisen op het gebied van beton (CUR-VB)
 
-NEDERLANDS NORMALISATIE- 8 INSTITUUT 1e druk, juni 1984
+NEN 3880
+
+NEDERLANDS NORMALISATIE-INSTITUUT
+
+1e druk, juni 1984
 
 ## 002L · VB 1974-002.png · links
 
@@ -3976,7 +3980,7 @@ it betekent dat A,, dimensieloos wordt ingevoerd.
 
 [Scan 026](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-026.png)
 
-NEN 3880 — Deel A — Blz TOELICHTINC
+NEN 3880 — Deel A — Blz TOELICHTING
 
 b. De in tabel A-6 gegeven waarden van g, voor t — c zijn berekend uit-
 
@@ -4052,7 +4056,7 @@ NEN 3880 — Deel A — Blz. 53
 
 [Scan 027](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-027.png)
 
-NEN 3880 — Deel A — Blz TOELICHTINC
+NEN 3880 — Deel A — Blz TOELICHTING
 
 b. De in tabel A-6 gegeven waarden van @; voor t > « zijn berekend uitgaande van het volgende: ke _= 1,0 in water, 1,4 in een zeer vochtig klimaat, 1,9 in buitenlucht, 2,6 in droge lucht;
 
@@ -4136,7 +4140,7 @@ b. De waarde van de kruipcoëfficiënt p; mag voor t — « eenvoudigheidshalve 
 
 [Scan 028](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-028.png)
 
-NEN 3880 — Deel A — Blz. 5: TOELICHTINC
+NEN 3880 — Deel A — Blz. 5: TOELICHTING
 
 De waarden van de coëfficiënten zijn afgeleid uit R 12.32 van de „Principles and Recommendations CEB-FIP june 1970”. Hierbij zijn enkele vereenvoudigingen toegepast Voor meer gedetailleerde berekeningen, zie de genoemde R 1 „Principles and Recommendations CEB-FIP june 1970”
 
@@ -4762,7 +4766,7 @@ In de afzonderlijke delen zal nader worden aangegeven waar bij de dimensionering
 
 205.1
 
-NEN 3880 — Deel A — Blz. 7 TOELICHTINC
+NEN 3880 — Deel A — Blz. 7 TOELICHTING
 
 Het voor de berekening aan te houden o-E-diagram
 
@@ -5304,7 +5308,7 @@ Bij de afzonderlijke behandeling van de in de delen D en E genoemde constructies
 
 [Scan 045](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-045.png)
 
-NEN 3880 — Deel A — Blz. 8 TOELICHTINC
+NEN 3880 — Deel A — Blz. 8 TOELICHTING
 
 Voor de evenwichtsmethode wordt uitgegaan van een niet nader gespecificeerd materiaalgedrag, waarbij de herverdeling van de momenten door vormveranderingsvermogen (plasticiteit) behoudens de evenwichtsvoorwaarden willekeurig wordt gekozen.
 
@@ -6130,7 +6134,7 @@ Figuur A-17 Figuur A-18
 
 603.6
 
-NEN 3880 — Deel A — Blz. 106 TOELICHTINC
+NEN 3880 — Deel A — Blz. 106 TOELICHTING
 
 Gehalte aan fijn materiaal
 
@@ -6622,7 +6626,7 @@ b. De bepaling van het luchtgehalte volgens de volumetrische methode kan
 
 geschieden overeenkomstig de Belgische norm NBN B 15-207. Deze norm is in principe gelijk aan de Amerikaanse norm ASTM C 173
 
-Bij de bepaling volgens deze methode wordt de in de betonspecie aanwezige unt verdrongen door water. Hiertoe vult men het onderste meervan, dateen inhoud van ten minste 5 liter heeft, met betonspecie, die men verdicht. Vervolgens wordt het bovengedeelte waterdicht op het meetvat bevestigd, waarna men voorzichtig water bijvult tot de nulstreep van het peilglas. Nadat de huls waterdicht is afgesloten met behulp van een schroefstop, wordt het apparaat het zo lang geschud en gekanteld tot alle lucht uit de betonspecie is verdreven.
+Bij de bepaling volgens deze methode wordt de in de betonspecie aanwezige unt verdrongen door water. Hiertoe vult men het onderste meervan, dat een inhoud van ten minste 5 liter heeft, met betonspecie, die men verdicht. Vervolgens wordt het bovengedeelte waterdicht op het meetvat bevestigd, waarna men voorzichtig water bijvult tot de nulstreep van het peilglas. Nadat de huls waterdicht is afgesloten met behulp van een schroefstop, wordt het apparaat het zo lang geschud en gekanteld tot alle lucht uit de betonspecie is verdreven.
 
 Op het peilglas kan nu het luchtgehalte worden afgelezen.
 
@@ -6918,7 +6922,7 @@ de gemiddelde waarde varieert. Een dergelijk uitgangspunt wordt ook reëel ge-
 
 cht bij de vervaardiging van beton volgens klasse 1. De standaardafwijking 0 is voor de verschillende betonkwaliteiten bekend verondersteld. De exacte indruk,
 
-Nie deze waarden maken, ishet gevolg van het streven naar ‘afgeronde cijfers voor
+Nie deze waarden maken, is het gevolg van het streven naar ‘afgeronde cijfers voor
 
 de gemiddelde kubusdruksterkte fam = fat 1,64 0 (zie tabel A-24).
 
@@ -9130,7 +9134,7 @@ h, In het algemeen zal grindbeton dat verhardt binnen een omhulde ruimte waar ee
 
 Maatregelen bij weerfase 0 en 1
 
-Im het algemeen behoeven bij deze weerfasen geen maatregelen ie worden genomen. Onder ongunstige omstandigheden, bij voorbeeld voor ‘onbeschutte plaat- Meridien nachtvorst kan worden verwacht, wordt aanbevolen om ook onderdeze eerfasen één of meer van dein art. B-810.3.1 genoemde maatregelen te nemen
+Im het algemeen behoeven bij deze weerfasen geen maatregelen ie worden genomen. Onder ongunstige omstandigheden, bij voorbeeld voor ‘onbeschutte plaat- Meridien nachtvorst kan worden verwacht, wordt aanbevolen om ook onder deze eerfasen één of meer van dein art. B-810.3.1 genoemde maatregelen te nemen
 
 Maatregelen bij weerfase 2 tm. 5)
 
@@ -10914,7 +10918,7 @@ Figuur C-16
 
 [Scan 114](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-114.png)
 
-NEN 3880 — Deel C — Blz. 22 TOELICHTINC
+NEN 3880 — Deel C — Blz. 22 TOELICHTING
 
 717.42 De wenselijkheid om wapening aan te brengen zal uiteraard afnemen naarmate VN3 + Täkleiner is dan 0,5 C,- Of de ophangwapening dan geheel kan worden weggelaten, hangt mede af van de gevolgen, die bezwijken zal veroorzaken.
 
@@ -13008,7 +13012,7 @@ De in art. E-304, gegeven berekeningsmethoden gelden voor vlakke raamwerken — 
 
 NEN 3880 — Deel E — Blz. 28
 
-TOELICHTINC
+TOELICHTING
 
 Lel Le. 5 ALS
 
@@ -13132,7 +13136,7 @@ De vormverandering van de fundering mag hierbij worden verwaarloosd.
 
 [Scan 143](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-143.png)
 
-NEN 3880 — Deel E — Blz. 284 TOELICHTINC
+NEN 3880 — Deel E — Blz. 284 TOELICHTING
 
 De maatafwijkingen volgens tabel E-1 worden geacht te zijn verdisconteerd in de veiligheidsmarge.
 
@@ -13398,7 +13402,7 @@ Figuur E-18
 
 304,4.2
 
-NEN 3880 — Deel E — Blz. 29: TOELICHTINC
+NEN 3880 — Deel E — Blz. 29: TOELICHTING
 
 Totale excentriciteiten
 
@@ -14164,7 +14168,7 @@ Indien een eindoplegging in de berekening als een vrije oplegging wordt aangenom
 
 [Scan 158](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-158.png)
 
-NEN 3880 — Deel E — Blz. 31: TOELICHTINC
+NEN 3880 — Deel E — Blz. 31: TOELICHTING
 
 di 305.25 _ Verschuiving van de momentenlijnen
 
@@ -15778,7 +15782,7 @@ den aangenomen, dat de scheur een hoek van ten minste 45° met de liggeras maakt
 
 [Scan 183](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-183.png)
 
-NEN 3880 — Deel E — Blz. 36 ü TOELICHTINC
+NEN 3880 — Deel E — Blz. 36 ü TOELICHTING
 
 504.2.2 _ Statisch bepaalde gedrongen constructies Voor gedrongen constructies, zoals relatief korte liggers, wandliggers, consolesen poeren, alsmede bij statisch bepaalde liggers met geconcentreerde belastingen dichtbij de oplegging, wordt onder bepaalde voorwaarden een verhoging van de Tr-waarde toegestaan (zie CUR-rapport 47: „„Gedrongen balken en korte consoles”).
 
@@ -16280,7 +16284,7 @@ Voor de overige bepalingen betreffende het minimumwapeningspercentage van de hoo
 
 [Scan 189](../../../1974%20VB%20Voorschriften%20Beton/VB%201974-189.png)
 
-TOELICHTINC
+TOELICHTING
 
 NEN 3880 — Deel E — Blz. 37
 

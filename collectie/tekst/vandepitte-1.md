@@ -82,7 +82,7 @@ Addenda Boekdeel 2
 
 WOORD VOORAF
 
-Dit driedelige werk is in de eerste plaats geschreven om te dienen als leerboek. Het bevat veel meer dan ik voor mijn studenten kan uiteenzetten in de beschikbare collegetijd. Naar het voorbeeld van wijlen Prof. ir. G. MAGNEL, mijn leermeester en voorganger, heb jk gestreefd naar duidelijkheid en praktische bruikbaarheid en getracht alle werkwijzen zo goed mogelijk te verantwoorden. Ik heb de lezer raadseltjes willen besparen en aan nauwkeurigheid en volledigheid in de formuleringen voorrang verleend boven lichtvoetigheid. Talrijke rekenvoorbeelden verduidelijken de toepassing van de theorie. Betreurend dat sommige woorden ook in de schrijftaal in onbruik dreigen te geraken, heb ik bij gelegenheid bewust zulke woorden gebruikt.
+Dit driedelige werk is in de eerste plaats geschreven om te dienen als leerboek. Het bevat veel meer dan ik voor mijn studenten kan uiteenzetten in de beschikbare collegetijd. Naar het voorbeeld van wijlen Prof. ir. G. MAGNEL, mijn leermeester en voorganger, heb ik gestreefd naar duidelijkheid en praktische bruikbaarheid en getracht alle werkwijzen zo goed mogelijk te verantwoorden. Ik heb de lezer raadseltjes willen besparen en aan nauwkeurigheid en volledigheid in de formuleringen voorrang verleend boven lichtvoetigheid. Talrijke rekenvoorbeelden verduidelijken de toepassing van de theorie. Betreurend dat sommige woorden ook in de schrijftaal in onbruik dreigen te geraken, heb ik bij gelegenheid bewust zulke woorden gebruikt.
 
 Uit gesprekken met ingenieurs, die in de uitoefening van hun beroep moeite hebben met de versnippering van de literatuur en met de evolutie van de opvattingen omtrent standzekerheid, sterkte, stijfheid en stabiliteit, is mij gebleken dat er behoefte bestaat aan een overzichtelijk werk waarin de berekening van de belangrijkste typen van bouwkundige en civieltechnische constructies op een samenhangende manier wordt uiteengezet. Het was mijn bedoeling met dit boek eveneens aan die behoefte tegemoet te komen en ik hoop dan ook dat het de constructeurs diensten zal kunnen bewijzen.
 
@@ -308,7 +308,7 @@ met coördinaten x + dx, y + dy, z + dz. We hebbenvalleen de eerste drie krachte
 
 21.1. BEPALING VAN EEN LINEAIRE VERPLAATSING Ei
 
-Een vlak lichaam L vervormt zich onder de invloed van een willekeurige ode e vervormingen. kunnen door belastingskrachten worden teweeggebracht, of van thermische oorsprong zijn, of voortvloeien: uit de zetting van een steunpunt of uit een ingreep door de ‘buitenwereld, bij voorbeeld uit de verlenging, met een centimeter, van een staaf van een driehoeksvakwerk. De enige eisen zijn dat alle vervormingen en verplaatsingen kinematisch verenigbaar zijn, voldoen aan de randvoorwaarden voor de verplaatsingen, en zeer klein zijn ten aanzien van de afmetingen van L. We nemen aan dat we alle plaatselijke vervormingen kennen over de gehele uitgestrektheid van het lichaam: Het is daarbij van geen belang of het materiaal zich elastisch of plastisch of. nog anders gedraagt (zie ook.de opmerking 2,1.4.1). Het vraagstuk, dat we nu met behulp van het beginsel van de virtuele arbeid willen oplossen, luidt: hoe groot is de orthogonale projectie a, op de as u, van de verplaatsing, van een punt U van L tenopzichte van een rechte, die de punten Aen B van het vervormde lichaam, verbindt, en bepaaldelijk ten opzichte van het punt A (fig. 4,2)? E) Anders geformuleerd: hoe groot zou de projectie a op de u-as van de verplaatsing van U zijn, indien het punt A van L onbeweeglijk en de richting van de rechte door de stoffelijke punten A en B van L onveranderlijk werd’ gehouden gedurende de blie. van het tian ) r Re we gebruik van een. deakbeeldie lichaam. r (fig. 4D) dat grondig verschillend mag zijn van het echte
+Een vlak lichaam L vervormt zich onder de invloed van een willekeurige ode e vervormingen. kunnen door belastingskrachten worden teweeggebracht, of van thermische oorsprong zijn, of voortvloeien: uit de zetting van een steunpunt of uit een ingreep door de ‘buitenwereld, bij voorbeeld uit de verlenging, met een centimeter, van een staaf van een driehoeksvakwerk. De enige eisen zijn dat alle vervormingen en verplaatsingen kinematisch verenigbaar zijn, voldoen aan de randvoorwaarden voor de verplaatsingen, en zeer klein zijn ten aanzien van de afmetingen van L. We nemen aan dat we alle plaatselijke vervormingen kennen over de gehele uitgestrektheid van het lichaam: Het is daarbij van geen belang of het materiaal zich elastisch of plastisch of. nog anders gedraagt (zie ook.de opmerking 2,1.4.1). Het vraagstuk, dat we nu met behulp van het beginsel van de virtuele arbeid willen oplossen, luidt: hoe groot is de orthogonale projectie a, op de as u, van de verplaatsing, van een punt U van L ten opzichte van een rechte, die de punten Aen B van het vervormde lichaam, verbindt, en bepaaldelijk ten opzichte van het punt A (fig. 4,2)? E) Anders geformuleerd: hoe groot zou de projectie a op de u-as van de verplaatsing van U zijn, indien het punt A van L onbeweeglijk en de richting van de rechte door de stoffelijke punten A en B van L onveranderlijk werd’ gehouden gedurende de blie. van het tian ) r Re we gebruik van een. deakbeeldie lichaam. r (fig. 4D) dat grondig verschillend mag zijn van het echte
 
 lichaam maar dat zeker de volgende voorwaarde moet vervullen: als hét in A scharnierend met de buitenwereld is verbonden en in. B ondersteund is door een rol die zich in de richting AB kan bewegen, moet het in staat zijn een kracht P — 1 te weerstaan die in U aangrijpt in de richting en in de zin van de u-as. We doen eerst de kracht P — 1 aangrijpen op L/ en bepalen alle door P veroorzaakte inwendige krachten R; dit “zijn de spanningsresultanten: normaalkrachten, dwarskrachten, buigende momenten, enz: Het is niet nodig de stijfheid van de onderdelen van L/ vast te leggen. Als L’ geen of niet alle onderdelen van E omvat, lassen we in gedachten aan het reeds door P belaste lichaam L’ de ontbrekende onderdelen van L vast. Deze and uliende onderdelen zijn vrij van van de krachten R.
 
@@ -740,7 +740,7 @@ den zijn door drie gewrichten, waarin grote wrijving bestaat. De puntlast 1 in A
 
 [Scan 024](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20I/1_019.jpg)
 
-Jichaam L/ virtuele rekken, die gelijk zijn aan de ware rekken in het vakwerk IL, maar geen virtuele krommingen: we verwaarlozen weer het effect van de stijfheid van de knopen van L. Omdat n overal nul is in L’ gaat er met de virtuele rekken òe zelf geen arbeid gepaard. De momenten m in de vier delen van BC verrichten ook geen virtuele arbeid, omdat de virtuele krommingen nul „zijn. De virtuele verlengingen van de staven veranderen echter de hoeken tussen de staven. Er ontstaan virtuele hoekverdraaiüingen Öx in de drie gewrichten en het ‘buigend moment m in elk gewricht verricht een virtuele arbeid m.8c. In dit geval neemt de formule (7) de volgende vor aan: a — som van de hoeveelheden, virtuele arbeid m.ô4 verricht in de drie gewrichten.
+Lichaam L/ virtuele rekken, die gelijk zijn aan de ware rekken in het vakwerk IL, maar geen virtuele krommingen: we verwaarlozen weer het effect van de stijfheid van de knopen van L. Omdat n overal nul is in L’ gaat er met de virtuele rekken òe zelf geen arbeid gepaard. De momenten m in de vier delen van BC verrichten ook geen virtuele arbeid, omdat de virtuele krommingen nul „zijn. De virtuele verlengingen van de staven veranderen echter de hoeken tussen de staven. Er ontstaan virtuele hoekverdraaiüingen Öx in de drie gewrichten en het ‘buigend moment m in elk gewricht verricht een virtuele arbeid m.8c. In dit geval neemt de formule (7) de volgende vor aan: a — som van de hoeveelheden, virtuele arbeid m.ô4 verricht in de drie gewrichten.
 
 3) De'becijfering van a via de berekening van de toeneming van de afstand BD (fig. 19.a) of van de
 
@@ -1222,7 +1222,7 @@ miët-mogen verbreken, en moeten voldoen aan de opgelegde voorwaarden betreffend
 
 De voorwaarde 8(U == V) = Ovis noodzakelijk en voldoende opdat ieder deeltje van het lichaam in’ statisch evenwicht zou verkeren onder de invloed van de uitwendige krachten en van de spankrachten, maar ze leert ons niets omtrent de natuur van de evenwichtstoestand, en met name omtrent het stabiele, onverschillige of labiele karakter van het evenwicht.
 
-Bij onderstelling iseen zekere toestand 1 van een belast en vervormd lichaam een evenwichtstoestand, We noemen W. de stationaire waarde van de totale potentiële energie in die toestand.
+Bij onderstelling is een zekere toestand 1 van een belast en vervormd lichaam een evenwichtstoestand, We noemen W. de stationaire waarde van de totale potentiële energie in die toestand.
 
 ## 038L · 1_033.jpg
 
@@ -2290,7 +2290,7 @@ Elke functie v‚ die voldoet aan’ (85). vervult de voorwaarde (82), waarvan h
 
 wordt — | eav.de, en deze integraal is nul blijkens (84).
 
-In de variatierekening drukt men uit dateen functionaal | E(xy;y/)dx stationair is, met inacht-
+In de variatierekening drukt men uit dat een functionaal | E(xy;y/)dx stationair is, met inacht-
 
 neming van een nevenvoorwaarde van de vorm | Gíx.y.y/)dx = constante K‚ door té schrijven
 
@@ -4132,7 +4132,7 @@ onderscheidenlijk 0,5595 en 3,507 zijn. Voor kleine waarden van m of grote waard
 
 el Ee ee: zl pef - = gee te berekenen. Voor m — Oof p — oo convergeert de coëfficiënt
 
-van (py)? in de vergelijking D-— O naar nulen heeft die vergelijking enkel de ene oplossing pv — 3, hetgeen strookt met het feit dateen massa m/dan het eind van een massaloze staaf slechts de ene eigenfrequentie gegeven-door (157) heeft. Voor p — oo convergeert w, naar nul, pf, naar de voornoemde waarde 3, \y, naar 238,74 en en naar 2,459.
+van (py)? in de vergelijking D-— O naar nulen heeft die vergelijking enkel de ene oplossing pv — 3, hetgeen strookt met het feit dat een massa m/dan het eind van een massaloze staaf slechts de ene eigenfrequentie gegeven-door (157) heeft. Voor p — oo convergeert w, naar nul, pf, naar de voornoemde waarde 3, \y, naar 238,74 en en naar 2,459.
 
 Voor een constante waarde van m en'een’ afnemende waarde van m vinden we dus:
 
@@ -4344,7 +4344,7 @@ waaruit qed + or Ee = det ee 5
 
 De dikten t van het lijf en t; van de flenzen van het =| d
 
-kanaalprofiel zijn constant Î mk We onderstellen dat het bn " belastingsvlak evenwijdig is hi 4d met het lijf: V, is vertikaal. Z Gh hj = eld Ln: Gz = GZ iseen symmetrie- Z x| t Zp asen bijgevolg een hoofdas. l L is een hoofdtraagheids- Is ze Te moment. Het belastings- 5 q q d b 7 vlak is evenwijdig met de EE el FP andere hoofdas Gy = GY. Je 5 EE J ep
+kanaalprofiel zijn constant Î mk We onderstellen dat het bn " belastingsvlak evenwijdig is hi 4d met het lijf: V, is vertikaal. Z Gh hj = eld Ln: Gz = GZ is een symmetrie- Z x| t Zp asen bijgevolg een hoofdas. l L is een hoofdtraagheids- Is ze Te moment. Het belastings- 5 q q d b 7 vlak is evenwijdig met de EE el FP andere hoofdas Gy = GY. Je 5 EE J ep
 
 Derhalve is GZ de neutrale tt el I 7 r lijn. « = Oen V = V. ab}= 5, tb 3
 
@@ -7226,7 +7226,7 @@ Uit langdurige metingen van het Britse „Transport and Road Research Laboratory
 
 Voorlopig onderscheidt men in België nog de „matige” en de buitengewone” windbelasting (zie het hoofdst. 6). Men neemt aan:
 
-— bij gebruik van de figuur 6-17 datde voertuigen 2 meter hoog zijn, — dat er zich geen voertuigen op de brug bevinden als de hoge stuwdruk 1250 N/m² bereikt.
+— bij gebruik van de figuur 6-17 dat de voertuigen 2 meter hoog zijn, — dat er zich geen voertuigen op de brug bevinden als de hoge stuwdruk 1250 N/m² bereikt.
 
 De windbelasting is een belangrijke factor bij de berekening van zekere onderdelen, onder meer de bewegingswerken. van beweegbare bruggen, in het bijzonder van klepbruggen. Zie dienaangaande [32, blz. 8]. ne
 
@@ -8074,7 +8074,7 @@ vertikale constructies in horizontale moten j en langwerpige horizontale constru
 
 moten j, en past men (20) toe in een andere vorm:
 
-GENE 9\2 E voor gene: S= q, Y vii; (&) Aj. voordeze: S= q, (5) X TA; 2 7 \ Vo 7 e
+GENE 9\2 E voor gene: S= q, Y vii; (&) Aj. voor deze: S= q, (5) X TA; 2 7 \ Vo 7 e
 
 Als de windkrachtcoëfficiënt p bekend is kan men S voor langwerpige vertikale en horizontale
 
@@ -8918,7 +8918,7 @@ fzo En) Fe
 
 De formule geldt niët voor licht beton. Ze levert een gemiddelde waarde van de verhouding jg 5
 
-tenopzichte van het gemiddelde kunnen zich uiteraard aanzienlijke schommelingen voordoen.
+ten opzichte van het gemiddelde kunnen zich uiteraard aanzienlijke schommelingen voordoen.
 
 Volgens (l) is de verhouding van de cilindersterkte f,, gemeten aan cilinders met diameter d= 15 cm, dus met A = 176,7. em?, tot fzo gelijk aan! flfwzo — 1,02 0,92 0,83 0,77 0,74 0,72 voor h(em)= 15 20 30 45 60 15 De verhouding 0,83 overeenstemmend met h = 30 cm is belangrijk omdat enerzijds kubussen met 20 cm kantlengte zeer gebruikelijk zijn en anderzijds het „Comité Euro-International du Béton” als\standaardproef heeft gekozen de drukproef op cilinders met d = 15 cm en h —= 30 cm.
 
@@ -10976,7 +10976,7 @@ Natuurlijk kunnen alle vier de hierboven in 4,2 vermelde euvelen ook worden best
 
 4.3. REKENVOORBEELD
 
-43.1. Te midden van een uitgestrekt stedelijk en industrieel gebied iseen /= 30 m hoge schoorsteen, waarvan de wand gemaakt is van zacht staal en een middellijn 2r = 1,2m en een dikte
+43.1. Te midden van een uitgestrekt stedelijk en industrieel gebied is een /= 30 m hoge schoorsteen, waarvan de wand gemaakt is van zacht staal en een middellijn 2r = 1,2m en een dikte
 
 ## 294L · 1_293.jpg
 
@@ -12720,7 +12720,7 @@ Indien de doorsnede van een ingegraven U-vormig betonnen kanaal in de dwarsricht
 
 die de afstand tussen de bovenranden van de twee wanden ten minste met vermindert, Js
 
-Als de ontwerper vermoedt dat de grond na een wijkbeweging van de kering zijn lossere pakking zal behouden, maar dienaangaande toch twijfel koestert, handelt hijswijs door ervoor te waken, op de wijze uiteengezet in de delen 7 en 8 van dit hoofdstuk, datde druk voor niet-wijkende wanden, waarvan sprake in deel 5, de kering ten minste niet doet bezwijken.
+Als de ontwerper vermoedt dat de grond na een wijkbeweging van de kering zijn lossere pakking zal behouden, maar dienaangaande toch twijfel koestert, handelt hijswijs door ervoor te waken, op de wijze uiteengezet in de delen 7 en 8 van dit hoofdstuk, dat de druk voor niet-wijkende wanden, waarvan sprake in deel 5, de kering ten minste niet doet bezwijken.
 
 De gevallen, waarin men de actieve en alleen de actieve gronddruk terecht ten grondslag legt aan de dimensionering, zijn uitzonderingen. In 5.1 worden een aantal constructies opgesomd die fegen een grotere gronddruk dan de actieve bestand dienen. te wezen. Door in die gevallen, die de courante gevallen zijn, enkel rekening te houden met de actieve gronddruk loopt men het zisico dat de ontworpen kering tekenen van zwakheid zal vertonen. Mede omdat men in het verleden allerlei constructies ten onrechte alleen op actieve gronddruk heeft berekend heeft men er talloze narigheden mee beleefd en zijn vele kade- en keermuren opyallend gaan vooroverhellen, met het gevolg dat hun zwaartepunt zich naar voren verplaatste, wat de toestand nog verergerde, in sommige gevallen in die mate dat zij ten slotte omvielen.
 
@@ -13834,7 +13834,7 @@ Daar de kade vele malen kan worden belast en de scheepstrossen de bolders aan sc
 
 8.3,3.1. We plaatsen de bovenbelasting q, rechts van L. De gronddruk “op het vlak LE, beschouwd als een niet-wijkende wand, kan. worden geschat voor het deel LM op:
 
-aac + Aha = 05502259 + 0516 x z5gt)e 64265 voorhet deel ME
+aac + Aha = 05502259 + 0516 x z5gt)e 64265 voor het deel ME
 
 op: 0,5[50+ (16 × 2,55)1 15,93 + (5 × 05 × 10 × 1593) = 23 + 634.
 
@@ -15374,7 +15374,7 @@ dus te worden vervangen door de volgende : Bes 20) 0, <0
 
 9,42. RESULTANTE VAN DE SPANNINGEN OR. EEN WILLEKEURIG OPPERVLAK AB
 
-We nemen in alle gevallen aan datde grens X, van hèt belaste gebied niet rechts ligt van de boven» tand B van het oppervlak.
+We nemen in alle gevallen aan dat de grens X, van hèt belaste gebied niet rechts ligt van de boven» tand B van het oppervlak.
 
 9.121. OPPERVLAK MET ONDERRAND A NIET GELE- dl Ef GEN ONDER HET BELASTE GEBIED (Fig. 27) xii De resultante van de spanningen op het oppervlak 15 Xx 8 id \R AB is samengesteld uitde krachten R, en R,, Ee R \ 5 Ì met de formules (31), (32) en (33) voor de loodlijn 0 mn Baande door de onderrand A van het oppervlak. Er wer: zl oiv
 
@@ -15772,7 +15772,7 @@ Fig. 11
 
 [Scan 439](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20I/1_441.jpg)
 
-liggen. Men, merkt trouwens datde ankerlichamen dan de spiraal 5 ook nog snijden, indien hun helling niet te klein is. Een zekere helling is overigens wenselijk omdat de hechtzone dan omringd is door sterker samengedrukte grond en daardoor een grotere belasting kan opnemen. Het anker te steil in de grond brengen heeft aan de andere kant het nadeel dat de nuttige ontbondene van de kracht uitgeoefend op de kering, de horizontale, heel wat kleiner is dan de ankertrekkracht zelf en. dat de vertikale ontbondene de wand in een ongewenste mate kan belasten.
+liggen. Men, merkt trouwens dat de ankerlichamen dan de spiraal 5 ook nog snijden, indien hun helling niet te klein is. Een zekere helling is overigens wenselijk omdat de hechtzone dan omringd is door sterker samengedrukte grond en daardoor een grotere belasting kan opnemen. Het anker te steil in de grond brengen heeft aan de andere kant het nadeel dat de nuttige ontbondene van de kracht uitgeoefend op de kering, de horizontale, heel wat kleiner is dan de ankertrekkracht zelf en. dat de vertikale ontbondene de wand in een ongewenste mate kan belasten.
 
 Een bovenbelasting op. het maaiveld of een hogere waterstand achter dan voor de keerwand. zouden langere grondankers vergen.
 
@@ -16360,7 +16360,7 @@ De regel uit 2.11.3 geeft een druk p'> 2p, die kennelijk te hoog is voor een zee
 
 Overeenkomstig 2.7 bepalen we de horizontale druk q ter hoogte van C, op de diepte Ee onder
 
-de bovenrand van de trechter (fig. 12). qc is een ordinaat van de qj-kromme in de figuur 8 ais het aftapgat in het midden geplaatst is. qe iseen ordinaat van de rechte CG als het aftapgat excentrisch is;
+de bovenrand van de trechter (fig. 12). qc is een ordinaat van de qj-kromme in de figuur 8 ais het aftapgat in het midden geplaatst is. qe is een ordinaat van de rechte CG als het aftapgat excentrisch is;
 
 Yoor de druk p‚, op de steile wand BD (fig. 12) interpoleren we lineair tussen p’ en qe:
 
@@ -16438,7 +16438,7 @@ dat verandert het laatste lid van (/8) niet. De hoeken van de
 
 cel, waar meestal het grootste buigend moment ontstaat, Peen E; kunnen worden versterkt met afschuiningen (fig. 14.2), waarvan men de invloed op de momentenverdeling buiten beschou- Í wing mag laten indien hun lengte klein is met betrekking tot bof c. Het is van groot belang er door een passende vorm en.
 
-schikking of door middel van beugels of ankers voor te zorgen A datde horizontale wapening aan de inspringende hoeken niet
+schikking of door middel van beugels of ankers voor te zorgen A dat de horizontale wapening aan de inspringende hoeken niet
 
 Fig. 14,2 Fig. Mb uit het beton wordt gerukt.
 
@@ -17134,7 +17134,7 @@ natuurlijk sterk de doorsnede en de schikking van de vereiste wapening. Praktisc
 
 3.4.1.3.3. De horizontale ontbondene bips cosp = Jbeipa (lig. 28) van de totale hellende
 
-trekkracht in de trechterwand iseen volgensveen driehoek (fig. 32.b) verdeelde, horizontale belasting van de staaf AB van het rechthoekige raam gevormd door de samenloop van de vier trechterwanden met de vier silowanden. We plaatsen de top van de driehoek in het midden van AB, ook
+trekkracht in de trechterwand is een volgensveen driehoek (fig. 32.b) verdeelde, horizontale belasting van de staaf AB van het rechthoekige raam gevormd door de samenloop van de vier trechterwanden met de vier silowanden. We plaatsen de top van de driehoek in het midden van AB, ook
 
 ## 477L · 1_480.jpg
 
@@ -20630,7 +20630,7 @@ kabel geeft ze natuurlijk een hogere waarde: K = 4705 kN/m.
 
 3.16.12. Onderstel nu dat de tuiligger vanuit de in 3.1.6.1.1 beschouwde ganvangstoestand zwaarder
 
-3 wordt belast, zodat H toeneemt tot 22000 kN. De configuratie verandert. We berekenen de nieuwe helling « van de koorde van de tui door cosx op te lossen uit (30), waarin we H — 22 000 kN stellen, maar-a, g, EA-en / ongewijzigd laten. We vinden a — 20,652°. De nieuwe waardevan l=aseca is213,734 men dievan h=atgx is75,382 men het ophangpunt A is 0,382 m gezakt. De doorhang van de tui, gemeten haaks op de koorde, is blijkens (28) afgenomen tot
+3 wordt belast, zodat H toeneemt tot 22000 kN. De configuratie verandert. We berekenen de nieuwe helling « van de koorde van de tui door cosx op te lossen uit (30), waarin we H — 22 000 kN stellen, maar-a, g, EA-en / ongewijzigd laten. We vinden a — 20,652°. De nieuwe waardevan l=aseca is213,734 men die van h=atgx is75,382 men het ophangpunt A is 0,382 m gezakt. De doorhang van de tui, gemeten haaks op de koorde, is blijkens (28) afgenomen tot
 
 #20 5,382 — 3,886 S Ex2200g — Om, en tga’ is toegenomen tot te ad = De = 0,3575,
 

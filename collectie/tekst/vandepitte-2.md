@@ -82,9 +82,9 @@ Addenda Boekdeel 2
 
 WOORD VOORAF
 
-Benevens de heren, die worden genoemd in het “Woord vooraf” in Boekdeel I, betuig ik Prof. ir. AL. Bouma, van de Technische Hogeschool te Delft, en ir. W.J. BERANEK, van het Instituut voor Technisch en Natuurwetenschappelijk Onderzoek te Rijswijk, mijn erkentelijkheid, met name voor het nalezen van het tekstgedeelte betreffende de Nederlandse variant van de raamwerkmethode ter berekening van balkloze vloeren (32-4.2.2.2).
+Benevens de heren, die worden genoemd in het “Woord vooraf” in Boekdeel I, betuig ik Prof. ir. A. L. BOUMA, van de Technische Hogeschool te Delft, en ir. W.J. BERANEK, van het Instituut voor Technisch en Natuurwetenschappelijk Onderzoek te Rijswijk, mijn erkentelijkheid, met name voor het nalezen van het tekstgedeelte betreffende de Nederlandse variant van de raamwerkmethode ter berekening van balkloze vloeren (32-4.2.2.2).
 
-Ik ben ook nog dank verschuldigd aan de heren ir. L. DE WINNE, ir. E. TAELMAN. ir. B, VERHEGGHE en ir. C‚ VERSCHAEVE, voor het samenstellen van rekenprogramma’s,
+Ik ben ook nog dank verschuldigd aan de heren ir. L. DE WINNE, ir. E. TAELMAN, ir. B. VERHEGGHE en ir. C. VERSCHAEVE, voor het samenstellen van rekenprogramma’s,
 
 het uitvoeren van berekeningen en het opsporen van fouten.
 
@@ -2384,7 +2384,7 @@ en we moeten n’=6 en n’ =4 behouden.
 
 We vullen de passende getalwaarden in om na te gaan of aan (8) voldaan is :
 
-13,5x520 0,4 520 Gass = e) Sn voorhet brede been en 115,7 × 360 6 360
+13,5x520 0,4 520 Gass = e) Sn voor het brede been en 115,7 × 360 6 360
 
 voor het smalle been, en merken dat de taaïheidsvoorwaarde voor beide vervuld is. We mogen dus definitief stellen :
 
@@ -4298,7 +4298,7 @@ Ere ze) er KES (a) (races se
 
 waarin de eigenschappen van het beton in de volgende eenheden zijn uitgedrukt : de massa p per eenheid van volume in kg/m² „en de gemiddelde cilindersterkte f‚ ‚de karakteristieke cilindersterkte f‚ en E, alle drie in N/mm².
 
-fp wordt uit Te afgeleid door middel van (5-2), met «= 1,64, en blijkt empirisch ongeveer gelijk te zijnaan f‚—8.Voorgewoon grind- of steenslagbeton is p= 2 400 kg/m², maar (35) geldt ook voor licht beton. Als de gemiddelde kubussterkte f, bekend is geeft F0 og (36) een benadering voor de gemiddelde cilindersterkte (7-1.3.2). Voor grindbeton met een gemiddelde kubussterkte foo =35 N/mm² bij voorbeeld geven (36) en (35) : f, =29 N/mm² en
+fp wordt uit Te afgeleid door middel van (5-2), met «= 1,64, en blijkt empirisch ongeveer gelijk te zijn aan f‚—8.Voorgewoon grind- of steenslagbeton is p= 2 400 kg/m², maar (35) geldt ook voor licht beton. Als de gemiddelde kubussterkte f, bekend is geeft F0 og (36) een benadering voor de gemiddelde cilindersterkte (7-1.3.2). Voor grindbeton met een gemiddelde kubussterkte foo =35 N/mm² bij voorbeeld geven (36) en (35) : f, =29 N/mm² en
 
 29 200 N/mm² ‚en mag men rekenen met v BIE =A
 
@@ -6404,7 +6404,7 @@ In het onderstaande zullen we het-gedrag van een staaf met rechthoekige doorsned
 
 5) dat de absolute waarde van een eenmaal in een vezel opgetreden, positieve of negatieve rek nadien nooit afneemt.
 
-u ie vowel, De onderstelling 5 impliceert dateen plastisch geworden zone haar rekstijfheid blijvend heeft verloren. Vermindering van de absolute waarde van een rek zou integendeel een elastische ontspanning, met elasticiteitsmodulus E‚ ten gevolge hebben (20-1.1). Uit de onderstellingen 2 en 3 vloeit voort dat we de
+u ie vowel, De onderstelling 5 impliceert dat een plastisch geworden zone haar rekstijfheid blijvend heeft verloren. Vermindering van de absolute waarde van een rek zou integendeel een elastische ontspanning, met elasticiteitsmodulus E‚ ten gevolge hebben (20-1.1). Uit de onderstellingen 2 en 3 vloeit voort dat we de
 
 kromming x mogen berekenen met de formules uit 2.3.2.
 
@@ -7588,7 +7588,7 @@ RT rÂ dA= [ver +2? )dA — woe |= 2Yo + ra sor +2°)dA CI)
 
 == 2dA=— 2e p mjs dA rie +2)dA (5)
 
-Io sE, Ty En p Zijn kenmerken van de staafdoorsnede. I, „r, en r, hebben onderscheidenlijk de dimensie (lengte)® „lengte en lengte. p is dimensieloos. 1, ishet polaire traagheidsmoment van de doorsnede om het dwarskrachtmiddelpunt D.
+Io sE, Ty En p Zijn kenmerken van de staafdoorsnede. I, „r, en r, hebben onderscheidenlijk de dimensie (lengte)® „lengte en lengte. p is dimensieloos. 1, is het polaire traagheidsmoment van de doorsnede om het dwarskrachtmiddelpunt D.
 
 Het stelsel van vier differentiaalvergelijkingen (61), (62), (63) en (64) wordt gebruikt om de verplaatsingscomponenten u, v,‚ w en y te bepalen. Behalve de termen die de uitwendige belasting p‚ „ Py Pis m,, my, m, van het staafelement vertegenwoordigen, en behalve de eerste term in elke vergelijking en de term T, in (64) bevatten alle termen een van de grootheden u, v, w‚ p of een van hun afgeleiden. De oplossingsmethode bestaat erin de eerste term in elke differentiaalvergelijking door middel van (67) ook uit te drukken in die grootheden en T, te vervangen door GCy' (4-2.1.4 en betrekking 4-6), waarin GC de torsiestijfheid is van de staaf. We drukken de spanningsresultanten in de termen, waarin u,v, w of p reeds optreedt, niet uit in u, v‚ w of p, maar berekenen ze in de grondtoestand, met de statica, als spanningsresultanten van de eerste orde, met verwaarlozing van de betrekkelijk kleine invloed van de vervorming van de staaf op die resultanten. Dientengevolge verschijnen er geen producten van verplaatsingscomponenten in de differentiaalvergelijkingen. We lineariseren dus de evenwichtsvoorwaarden, wat fneteen insluit dat de methode slechts geldt voor Kleine verplaatsingen en ter behandeling van bifur- f catieproblemen.
 
@@ -7682,7 +7682,7 @@ erin bestaat de effectieve wringstijfheid GC van de staaf te verminderen met N. 
 
 tuitief toe aan de hand van een staaf met lengte 1 en met dubbelsymmetrische doorsnede (fig. 28). Stel voorshands dat de staaf eigenlijk een bos evenwijdige, bij elkaar gepakte en onderling niet verbonden vezels is en-dus geen echte torsiestijfheid bezit. We onderwerpen de bos aan een trekkracht N. In een
 
-„vezel met elementaire doorsnede dA bestaat daneen trek odA A dA. We geven nu een kleine hoek-
+„vezel met elementaire doorsnede dA bestaat dan een trek odA A dA. We geven nu een kleine hoek-
 
 verdraaiing Ô, om G, aan een staafeind ten opzichte van het ander. Daarbij krijgt een uiteinde van een vezel BB, gelegen op de afstand r van G, een verplaatsing BB’ = Ör haaks op GB. De vezel BB vormt nu de hoek Or met de staafas en de trekkracht in de vezel heeft een ontbondene gdA.@r loodrecht op GB. De overeenkomstige ontbondenen voor alle vezels van de bos hebben het resulterend mo-
 
@@ -9662,7 +9662,7 @@ Alle aldus bepaalde verplaatsingen zijn fictieve verplaatsingen. Zo vinden we vo
 
 ZN | Zi
 
-We doen hetzelfde voor de andere knopen en verkrijgen dan weliswaar de juiste gedaante, maar niet de juiste stand van het vervormde vakwerk. Om de ware stand van het vervormde vakwerk en de ware verplaatsingen van alle knopen te vinden moeten. we aan de fi (‚F geven en ze dan wentelen om f tothet punt h, ten slotte terecht komt op de horizontale door h.
+We doen hetzelfde voor de andere knopen en verkrijgen dan weliswaar de juiste gedaante, maar niet de juiste stand van het vervormde vakwerk. Om de ware stand van het vervormde vakwerk en de ware verplaatsingen van alle knopen te vinden moeten. we aan de fi (‚F geven en ze dan wentelen om f tot het punt h, ten slotte terecht komt op de horizontale door h.
 
 guur h‚brerd,fierargrh, eerst de translatie
 
@@ -10734,7 +10734,7 @@ Wenst de ontwerper ook de langsverstijvers star te maken dan moet Y, > ny, met Y
 
 Zulke verstiijvers worden op buiging berekend voor de uitwendige krachten die er rechtstreeks op aan grijpen en die doorgaans belangrijk zijn in het geval van een bovenflens, maar bovendien voor een vertis kale belasting p‚ die per eenheid van lengte van de verstijver gelijk is aan 1% van de overlangse druk-
 
-Piskracht in een strook ter breedte 1 van de flens. Een ongewilde vertikale richtingsverandering van de flens ten bedrage van OOL radiaal ter plaatse van de verstijvers zou de genoemde belasting p teweegbrengen. Waar de langsdoorsnede van de drukflens, bij voorbeeld van een kokerligger met veranderlijke hoogte, gekromd is, moetaan p de overdwarse belasting worden toegevoegd die overeenstemt met de kromming van de flens.
+Piskracht in een strook ter breedte 1 van de flens. Een ongewilde vertikale richtingsverandering van de flens ten bedrage van OOL radiaal ter plaatse van de verstijvers zou de genoemde belasting p teweegbrengen. Waar de langsdoorsnede van de drukflens, bij voorbeeld van een kokerligger met veranderlijke hoogte, gekromd is, moet aan p de overdwarse belasting worden toegevoegd die overeenstemt met de kromming van de flens.
 
 Ja 7 Ne 4
 
@@ -11180,7 +11180,7 @@ y Fig. 33 De eerste term in het rechterlid van (29) ver-—
 
 tegenwoordigt de bijdrage van de plooispan-> ningen tot de schuifsteïkte, de tweede term de bijdrage van de buigsterkte van de flenzen, en de derde term de bijdrage van het schuine-trekspanningsveld. (29) geldtvoor O <c Sa envoor og, >0. ©
 
-De door (29) gegeven waarde van V iseen functie van fB, mede omdat o, blijkens (27) een func tie is van 8. Voor elke waarde van 9 is de hierboven beschreven spannings- en krachtverdeling statisch. toelaatbaar en veilig, waarbij we deze termen gebruiken met dezelfde betekenis als in de bezwijkanalyse
+De door (29) gegeven waarde van V is een functie van fB, mede omdat o, blijkens (27) een func tie is van 8. Voor elke waarde van 9 is de hierboven beschreven spannings- en krachtverdeling statisch. toelaatbaar en veilig, waarbij we deze termen gebruiken met dezelfde betekenis als in de bezwijkanalyse
 
 (24-2.13.2 en 38-2.11). Krachtens het statische theorema is het maximum van V, beschouwd als func. tie van B, de juiste waarde V,, van de bezwijkdwarskracht voor het samenstel lijfplaat-raam. Men bepaalt het maximum V,, van V ende overeenstemmende waarde 6, van B proberenderwijze. 6, ligt
 
@@ -12924,7 +12924,7 @@ baar is ten opzichte van de rotatie in de scharnieren (24-2.5). Een driescharnie
 
 [Scan 351](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20II/2_354.jpg)
 
-We kunnen het gedrag van bij voorbeeld een tweezijdig ingeklemde boog onder een stel evenredig met de parameter \ aangroeiende belastingskrachten AF volledig bestuderen als volgt. De momenten blijven elastisch verdeeld en vermeerderen evenredig met À tot de grootste absolute waarde van het buigend moment gelijk wordt aan M, voor een door die voorwaarde bepaalde grootte \, van À. Op dat ogenblik verschijnt het eerste plastisch scharnier in de doorsnede 1, waarin |M |= M, en waarin het moment nadien constant blijft, en hebben de momenten waarden die we M,(s) noemen. Een verdere aangroeiing (\ — X\j) F van de belasting veroorzaakt een rotatie in 1, wordt opgenomen door een tweevoudig statisch onbepaalde, elastische boog, met name de gegeven boog waarin een gewoon wrijvingsloos scharnier is aangebracht in 1, en wekt daarin momenten op, die we kunnen berekenen zoals uiteengezet in de leden 1 tot 4 van dit hoofdstuk en die we voorstellen door A; M(s) op het ogenblik dat IM, +42 MI ergens in een doorsnede 2 M‚ evenaart en dat het tweede plastisch scharnier daar ontstaat. We noemen À, de bijbehorende waarde van À. De bijkomende momenten teweeggebracht in de gegeven boog door een nieuwe aangroeïing (\ — As ) F van de belasting zijn dezelfde als in een elastische boog met, wrijvingsloze scharnieren in len 2. AzM(s) is hun waarde wanneer IM, + A>M +A3M | ergens in eel E doorsnede 3 gelijk wordt aan M‚ voor de waarde \3 van A. Ten slotte veroorzaakt (A4 — A3) F de mo menten A4 M(s) in de boog met gewone scharnieren in 1, 2 en 3 op het moment dat IM; + Ax M + Az M + A4 MI gelijk wordtaan M‚ in een doorsnede 4 waarin het vierde plastisch scharnie. optreedt. A, = 4 is de bezwijkwaarde van de belastingsparameter. In de bezwijktoestand is IM, +A2 M + A3 M +Aa MI =M,, in de doorsneden 1,2, 3 en 4.
+We kunnen het gedrag van bij voorbeeld een tweezijdig ingeklemde boog onder een stel evenredig met de parameter \ aangroeiende belastingskrachten AF volledig bestuderen als volgt. De momenten blijven elastisch verdeeld en vermeerderen evenredig met À tot de grootste absolute waarde van het buigend moment gelijk wordt aan M, voor een door die voorwaarde bepaalde grootte \, van À. Op dat ogenblik verschijnt het eerste plastisch scharnier in de doorsnede 1, waarin |M |= M, en waarin het moment nadien constant blijft, en hebben de momenten waarden die we M,(s) noemen. Een verdere aangroeiing (\ — X\j) F van de belasting veroorzaakt een rotatie in 1, wordt opgenomen door een tweevoudig statisch onbepaalde, elastische boog, met name de gegeven boog waarin een gewoon wrijvingsloos scharnier is aangebracht in 1, en wekt daarin momenten op, die we kunnen berekenen zoals uiteengezet in de leden 1 tot 4 van dit hoofdstuk en die we voorstellen door A; M(s) op het ogenblik dat IM, +42 MI ergens in een doorsnede 2 M‚ evenaart en dat het tweede plastisch scharnier daar ontstaat. We noemen À, de bijbehorende waarde van À. De bijkomende momenten teweeggebracht in de gegeven boog door een nieuwe aangroeïing (\ — As ) F van de belasting zijn dezelfde als in een elastische boog met, wrijvingsloze scharnieren in len 2. AzM(s) is hun waarde wanneer IM, + A>M +A3M | ergens in eel E doorsnede 3 gelijk wordt aan M‚ voor de waarde \3 van A. Ten slotte veroorzaakt (A4 — A3) F de mo menten A4 M(s) in de boog met gewone scharnieren in 1, 2 en 3 op het moment dat IM; + Ax M + Az M + A4 MI gelijk wordt aan M‚ in een doorsnede 4 waarin het vierde plastisch scharnie. optreedt. A, = 4 is de bezwijkwaarde van de belastingsparameter. In de bezwijktoestand is IM, +A2 M + A3 M +Aa MI =M,, in de doorsneden 1,2, 3 en 4.
 
 Deze berekening is bewerkelijk want ze omvat de bepaling van vier verschillende momentenverdes lingen voor vier verschillende elastische draagsystemen. waaronder drie statisch onbepaalde. Ze levert Ars Aas, Às, Às „de plaats en de volgorde van het ontstaan van de-
 
@@ -13512,7 +13512,7 @@ het ander draaibaar is (1-5.4.5). Wat gezegd is aan het end van 4.3.2 geldt ook 
 
 6. Knik van een willekeurige boog onder de inwerking van een evenwichtsbelasting
 
-We bekijken een tweezijdig ingeklemde, al of niet symmetrische boog, waarvan het traagheidsmoment constant of veranderlijk is, waarvan de onsamendrukbaar geachte as een willekeurige vorm heeft en waarvan de vertikale belasting \.p(x') een evenwichtsbelasting is voor die vorm. Zoals normaal is voor een gewichtsbelasting nemen we aan dat de grootte van de elementaire uitwendige krachten X.p(x’).dx’ niet verandert gedurende de knik, maar dat hun aangrijpingspunten zich verplaatsen met de boogelementen. À iseen van x/ onafhankelijke factor, waarvan we de kritieke waarde \,, willen bepalen door
+We bekijken een tweezijdig ingeklemde, al of niet symmetrische boog, waarvan het traagheidsmoment constant of veranderlijk is, waarvan de onsamendrukbaar geachte as een willekeurige vorm heeft en waarvan de vertikale belasting \.p(x') een evenwichtsbelasting is voor die vorm. Zoals normaal is voor een gewichtsbelasting nemen we aan dat de grootte van de elementaire uitwendige krachten X.p(x’).dx’ niet verandert gedurende de knik, maar dat hun aangrijpingspunten zich verplaatsen met de boogelementen. À is een van x/ onafhankelijke factor, waarvan we de kritieke waarde \,, willen bepalen door
 
 ## 367L · 2_370.jpg
 
@@ -13594,7 +13594,7 @@ uy
 
 ren in die configuratie. Met andere woorden : de momenten A, -M(s), die behoren bij de kritieke belasting A\.-p en bij de opgedrongen verplaatsingen v(s), zouden zelf vr Aer Vi (S) teweegbren-
 
-gen, die overal gelijk zijnaan v(s): A, = en … In de praktijk zal — niet constant blijken te wezen,
+gen, die overal gelijk zijn aan v(s): A, = en … In de praktijk zal — niet constant blijken te wezen,
 
 Vi Vi
 
@@ -14770,7 +14770,7 @@ In de figuur 8 is grafisch voorgesteld
 
 Px Ma
 
-als functie van E voor verschillende waarden van 4o| 5 = en … De rechte x =1l iseen asymptoot voor i XL | Ei
+als functie van E voor verschillende waarden van 4o| 5 = en … De rechte x =1l is een asymptoot voor i XL | Ei
 
 alle krommen &=ct®. Als voorbeeld onderstel- 8 KBL TE len wij : tga=40 en xj =0,5/ (£=0,5). De be- 7 Sutta "
 
@@ -14916,7 +14916,7 @@ Het mechanisme, waarvan sprake in de regel ontwikkeld in 3.1, bestaat steeds uit
 
 [Scan 405](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20II/2_410.jpg)
 
-latie of transfert iseen bijzonder geval, waarin de pool oneindig ver ligt in de richting haaks op de translatie.
+latie of transfert is een bijzonder geval, waarin de pool oneindig ver ligt in de richting haaks op de translatie.
 
 Onderstel dat P de pool is van de beweging van een recht of krom, star onderdeel AB van het mechanisme (fig. 15), dat de kleine hoekverdraaiïing om die pool g is, en dat de beweeglijke belastingskracht P„ vertikaal is. Dan interesseert ons de vertikale projectie vo, van de verplaatsingen van de punten 2 van AB. Daar p naar believen klein wordt gekozen, verschilt de cirkelvormige beweging van het punt 2 niet van de rechtlijnige verplaatsing 22’. Deze is gelijk aan pr en haar vertikale projectie is va, = 22"
 
@@ -16544,7 +16544,7 @@ De figuur 57.c en de betrekkingen (53) tot (58) blijven behouden. Invoering van 
 
 (61)
 
-(61) toont dat de top J van de invloedslijn BJC op de rechte D'B' ligt, die door C gaat en ter plaatse van D dezelfde ordinaat heeft als de parabool p. De meetkundige plaats van de top van de invloedslijn voor het buigend moment in een doorsnede tussen E en C isde rechte EC', diedoor B gaat.
+(61) toont dat de top J van de invloedslijn BJC op de rechte D'B' ligt, die door C gaat en ter plaatse van D dezelfde ordinaat heeft als de parabool p. De meetkundige plaats van de top van de invloedslijn voor het buigend moment in een doorsnede tussen E en C isde rechte EC', die door B gaat.
 
 De invloedsordinatenschaal U is echter niet onafhankelijk van £ voor doorsneden buiten DE. Voor de doorsnede J is
 
@@ -18540,7 +18540,7 @@ S do dea € 2) de eis dat v, en dus w, alsmede Ra en HE niet sprongsgewijs vera
 
 balken is daar immers continu;
 
-3) het feit datde effectieve dwarskrachten v‚…, en vier »
+3) het feit dat de effectieve dwarskrachten v‚…, en vier »
 
 balken, de lijnbelasting in evenwicht houden (fig. 20) :
 
@@ -22436,7 +22436,7 @@ Fig. 35 Ars
 
 afhankelijke langsbalk nemen buiten de belaste overspanning(en) in een constante verhouding oaf var een steunpunt tot het volgende, verder van de belasting verwijderde steunpunt. We schrijven de drie momentenvergelijking (19-3) voor de overspanningen 1-2 en 2-3 buiten de belaste zone (fig. 35 M; +4M, +M3 =0, enstellen daarin M‚ =wM;, en M; =wM; =w?M, : 1+4w +w? =0, waaruit
 
-w=2+V3= 02679. De doorbuigingslijn in het vak 1-2 iseen parabool van de derde graad en de
+w=2+V3= 02679. De doorbuigingslijn in het vak 1-2 is een parabool van de derde graad en de
 
 verhouding van de twee eindrotaties, beide positief gerekend in de uurwijzerzin, is
 
@@ -22686,7 +22686,7 @@ oplegging 0 doorbelastingendieinelkedwars- Se NZ _ x=Es x=Es x=ks
 
 doorsnede evenredig met sin En variëren, El
 
-ishet doorbuigingsvlak met ordinaten Fig. 42
+is het doorbuigingsvlak met ordinaten Fig. 42
 
 Invloedswaarden imo
 
@@ -23618,7 +23618,7 @@ begrepen gedeelte onderworpen is aan de drukkracht — —, met H de spatkracht 
 
 [Scan 646](../../../Prof.%20D.%20Vandepitte%20Berekening%20van%20Constructies%20Boekdeel%20II/2_654.jpg)
 
-de werkelijke helling van het bedoelde gedeelte. In de drie vermelde gevallen verandert N sprongsgewijze in elke knoop doordat de wandstaven van het vakwerk of de hangers van de verstijfde buigingsboog daar op de bovenrand een kracht uitoefenen,dieeen component Q in de richting van de ontwikkelde staafas heeft (fig. 2a). In de figuur 2 wordt de liggerbovenrand telkens van boven bekeken. Uit de krachtverdeling in de beschouwde belastingstoestand van de hoofdligger, die normaal de toestand van maximale totale gebruiksbelasting is, leiden we de hoegrootheid van de krachten Q, in de verschillende
+de werkelijke helling van het bedoelde gedeelte. In de drie vermelde gevallen verandert N sprongsgewijze in elke knoop doordat de wandstaven van het vakwerk of de hangers van de verstijfde buigingsboog daar op de bovenrand een kracht uitoefenen,die een component Q in de richting van de ontwikkelde staafas heeft (fig. 2a). In de figuur 2 wordt de liggerbovenrand telkens van boven bekeken. Uit de krachtverdeling in de beschouwde belastingstoestand van de hoofdligger, die normaal de toestand van maximale totale gebruiksbelasting is, leiden we de hoegrootheid van de krachten Q, in de verschillende
 
 5 knopen en die van de normaalkrachten N; tussen de verschillende knopen af. We 5 nemen aan dat de belastende krachten Q; hun oorspronkelijke richting, die van de x-as, behouden tijdens het knikken van de d bovenrand. Indien de hoofdligger volwandig is
 
@@ -24252,7 +24252,7 @@ belasting is het in 3.8 gezegde van toepassing.
 
 We voeren de eerste berekening uit met de normaalkrachten yN; = yN4=5 320 kN, yN,= Ns
 
-— x5320= 47289 kN, IN, =YNg= — X 5 320=2955.6kN, dusmet y= = 1,31, en met 9 9 4050 Ns N. 5 320 an ONE EBELEN, 2 de spanningen ele — Ln = —— =14kN/em?, LS 12,44 kN/em* en =7,78kN/em" A A 380 A A IN die zeer waarschijnlijk nog geen knik veroorzaken. We berekenen de bijbehorende waarden van (5 )
+— x5320= 47289 kN, IN, =YNg= — X 5 320=2955.6kN, dus met y= = 1,31, en met 9 9 4050 Ns N. 5 320 an ONE EBELEN, 2 de spanningen ele — Ln = —— =14kN/em?, LS 12,44 kN/em* en =7,78kN/em" A A 380 A A IN die zeer waarschijnlijk nog geen knik veroorzaken. We berekenen de bijbehorende waarden van (5 )
 
 met de formules (13) : rl ) =0,02258, Bee) = 003264, (5) =0,03703, en die van €
 
@@ -24982,7 +24982,7 @@ verdeling in het materiaal met de verhoudingen — en E bestudeerd langs theoret
 
 Tmax
 
-levert voor E‚ een waarde, diebij/=b 42% is van die bij / >> b, en voor * — een waarde, die
+levert voor E‚ een waarde, die bij/=b 42% is van die bij / >> b, en voor * — een waarde, die
 
 varieert van 4,55 bij /=b tot 3 bij / > b. Vaak houdt men bij benadering rekening met het drie-
 

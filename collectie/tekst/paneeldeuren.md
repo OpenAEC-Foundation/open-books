@@ -8,7 +8,7 @@ Voorbeelden en details
 
 [Scan 001](../../../Paneeldeuren/Paneeldeuren-000.png)
 
-148. VI, DEUREN EN POORTEN.
+148   VI. DEUREN EN POORTEN.
 
 de opstandteekening is geplaatst. Bij e en f is een der stijlen en bij d de bovendorpel op zijde en op zijn kant gezien voorgesteld. Deze deur is met vaste schaven bewerkt.
 
@@ -26,7 +26,7 @@ wel als minimum mag aangenomen worden. De breedte van het ringhout kan zeer vers
 
 [Scan 001](../../../Paneeldeuren/Paneeldeuren-000.png)
 
-ENKELE DEUR EN, 149
+ENKELE DEUREN.   149
 
 verkregen. De smalste stijlen en regels bij verschillende soorten van paneelwerk hebben een breedte van ongeveer 7 à 8 cM.
 
